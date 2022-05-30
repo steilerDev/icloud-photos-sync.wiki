@@ -10,7 +10,7 @@
 
 ### PACKAGE\_INFO
 
-• **PACKAGE\_INFO**: `Object`
+• `Const` **PACKAGE\_INFO**: `Object`
 
 #### Type declaration
 
@@ -22,4 +22,4 @@
 
 #### Defined in
 
-[package.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/0f15b7d/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L4)
+[package.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L4)

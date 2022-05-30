@@ -14,7 +14,7 @@
 
 ### colors
 
-• **colors**: `Object`
+• `Const` **colors**: `Object`
 
 Logger color definitions
 
@@ -30,7 +30,7 @@ Logger color definitions
 
 #### Defined in
 
-[logger.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/0f15b7d/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L8)
+[logger.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L8)
 
 ## Functions
 
@@ -44,7 +44,7 @@ Logger setup including the configuration of logger prefix
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `logLevel` | `string` | The log level for this application |
+| `logLevel` | `LogLevelDesc` | The log level for this application |
 
 #### Returns
 
@@ -52,4 +52,4 @@ Logger setup including the configuration of logger prefix
 
 #### Defined in
 
-[logger.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/0f15b7d/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L26)
+[logger.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L20)
