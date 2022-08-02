@@ -4,9 +4,6 @@
 
 This class holds the iCloud connection
 
-Emits:
-  * 'ready' when the instance is authenticated and ready to process requests
-
 ## Hierarchy
 
 - `EventEmitter`
@@ -25,32 +22,30 @@ Emits:
 - [logger](../wiki/lib.icloud.icloud.iCloud#logger)
 - [mfaServer](../wiki/lib.icloud.icloud.iCloud#mfaserver)
 - [photos](../wiki/lib.icloud.icloud.iCloud#photos)
-- [\_instance](../wiki/lib.icloud.icloud.iCloud#_instance)
+- [ready](../wiki/lib.icloud.icloud.iCloud#ready)
 
 ### Methods
 
 - [authenticate](../wiki/lib.icloud.icloud.iCloud#authenticate)
+- [getReady](../wiki/lib.icloud.icloud.iCloud#getready)
 - [getTokens](../wiki/lib.icloud.icloud.iCloud#gettokens)
 - [getiCloudCookies](../wiki/lib.icloud.icloud.iCloud#geticloudcookies)
 - [getiCloudPhotosReady](../wiki/lib.icloud.icloud.iCloud#geticloudphotosready)
 - [mfaReceived](../wiki/lib.icloud.icloud.iCloud#mfareceived)
-- [getInstance](../wiki/lib.icloud.icloud.iCloud#getinstance)
 
 ## Constructors
 
 ### constructor
 
-• `Private` **new iCloud**(`username`, `password`, `mfaPort`)
+• **new iCloud**(`cliOpts`)
 
-Creates a new iCloud Object - Can only be acquired as singleton
+Creates a new iCloud Object
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `username` | `string` | The iCloud username |
-| `password` | `string` | The iCloud password |
-| `mfaPort` | `number` | The port to start the MFA server on |
+| `cliOpts` | `OptionValues` | The read CLI options containing username, password and MFA server port |
 
 #### Overrides
 
@@ -58,84 +53,100 @@ EventEmitter.constructor
 
 #### Defined in
 
-[icloud/icloud.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L51)
+[lib/icloud/icloud.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L46)
 
 ## Properties
 
 ### auth
 
-• **auth**: [`iCloudAuth`](../wiki/lib.icloud.icloud.auth.iCloudAuth)
+• **auth**: [`iCloudAuth`](../wiki/lib.icloud.auth.iCloudAuth)
 
 Authentication object of the current iCloud session
 
 #### Defined in
 
-[icloud/icloud.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L28)
+[lib/icloud/icloud.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L25)
 
 ___
 
 ### logger
 
-• **logger**: `Logger`
+• `Private` **logger**: `Logger`
 
 Default logger for the class
 
 #### Defined in
 
-[icloud/icloud.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L43)
+[lib/icloud/icloud.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L20)
 
 ___
 
 ### mfaServer
 
-• **mfaServer**: [`MFAServer`](../wiki/lib.mfa-server.MFAServer)
+• **mfaServer**: [`MFAServer`](../wiki/lib.icloud.mfa-server.mfa-server.MFAServer)
 
 Server object to input MFA code
 
 #### Defined in
 
-[icloud/icloud.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L33)
+[lib/icloud/icloud.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L30)
 
 ___
 
 ### photos
 
-• **photos**: [`iCloudPhotos`](../wiki/lib.icloud.photos.icloud.photos.iCloudPhotos) = `null`
+• **photos**: [`iCloudPhotos`](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos) = `null`
 
 Access to the iCloud Photos service
 
 #### Defined in
 
-[icloud/icloud.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L38)
+[lib/icloud/icloud.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L35)
 
 ___
 
-### \_instance
+### ready
 
-▪ `Static` `Private` **\_instance**: [`iCloud`](../wiki/lib.icloud.icloud.iCloud)
+• **ready**: `Promise`<`void`\>
 
-Singleton
+A promise that will resolve, once the object is ready or reject, in case there is an error
 
 #### Defined in
 
-[icloud/icloud.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L23)
+[lib/icloud/icloud.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L40)
 
 ## Methods
 
 ### authenticate
 
-▸ **authenticate**(): `void`
+▸ **authenticate**(): `Promise`<`void`\>
 
 Initiatiates authentication flow
 Tries to directly login using trustToken, otherwise starts MFA flow
 
 #### Returns
 
-`void`
+`Promise`<`void`\>
 
 #### Defined in
 
-[icloud/icloud.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L94)
+[lib/icloud/icloud.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L93)
+
+___
+
+### getReady
+
+▸ **getReady**(): `Promise`<`void`\>
+
+#### Returns
+
+`Promise`<`void`\>
+
+- A promise, that will resolve once this objects emits 'READY' or reject if it emits 'ERROR'
+
+#### Defined in
+
+[lib/icloud/icloud.ts:82](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L82)
 
 ___
 
@@ -151,7 +162,7 @@ Acquires sessionToken and two factor trust token after succesfull authentication
 
 #### Defined in
 
-[icloud/icloud.ts:182](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L182)
+[lib/icloud/icloud.ts:187](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L187)
 
 ___
 
@@ -159,7 +170,7 @@ ___
 
 ▸ **getiCloudCookies**(): `void`
 
-Acquiring necessary cookies from trust and auth token for further processing
+Acquiring necessary cookies from trust and auth token for further processing & gets the user specific domain to interact with the Photos backend
 
 #### Returns
 
@@ -167,7 +178,7 @@ Acquiring necessary cookies from trust and auth token for further processing
 
 #### Defined in
 
-[icloud/icloud.ts:210](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L210)
+[lib/icloud/icloud.ts:215](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L215)
 
 ___
 
@@ -183,7 +194,7 @@ Creating iCloud Photos sub-class and linking it
 
 #### Defined in
 
-[icloud/icloud.ts:244](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L244)
+[lib/icloud/icloud.ts:249](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L249)
 
 ___
 
@@ -205,28 +216,4 @@ Enters and validates the MFA code in order to acquire necessary account tokens
 
 #### Defined in
 
-[icloud/icloud.ts:146](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L146)
-
-___
-
-### getInstance
-
-▸ `Static` **getInstance**(`username`, `password`, `mfaPort`): [`iCloud`](../wiki/lib.icloud.icloud.iCloud)
-
-Facilitator function for iCloud
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `username` | `string` | The iCloud username |
-| `password` | `string` | The iCloud password |
-| `mfaPort` | `number` | The port for the MFA receiving server |
-
-#### Returns
-
-[`iCloud`](../wiki/lib.icloud.icloud.iCloud)
-
-#### Defined in
-
-[icloud/icloud.ts:82](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L82)
+[lib/icloud/icloud.ts:151](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud.ts#L151)

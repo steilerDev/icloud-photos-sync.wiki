@@ -2,41 +2,40 @@
 
 ## Table of contents
 
-### Variables
-
-- [colors](../wiki/lib.logger#colors)
-
 ### Functions
 
+- [getLogger](../wiki/lib.logger#getlogger)
 - [setupLogger](../wiki/lib.logger#setuplogger)
-
-## Variables
-
-### colors
-
-• `Const` **colors**: `Object`
-
-Logger color definitions
-
-#### Type declaration
-
-| Name | Type |
-| :------ | :------ |
-| `DEBUG` | `ChalkInstance` |
-| `ERROR` | `ChalkInstance` |
-| `INFO` | `ChalkInstance` |
-| `TRACE` | `ChalkInstance` |
-| `WARN` | `ChalkInstance` |
-
-#### Defined in
-
-[logger.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L8)
 
 ## Functions
 
+### getLogger
+
+▸ **getLogger**(`instance`): `log.Logger`
+
+Returns the class specific logger
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `instance` | `any` | The instance asking for a logger |
+
+#### Returns
+
+`log.Logger`
+
+The class specific logger, unless it cannot be found, then the root logger is returned
+
+#### Defined in
+
+[lib/logger.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L68)
+
+___
+
 ### setupLogger
 
-▸ **setupLogger**(`logLevel`): `void`
+▸ **setupLogger**(`cliOpts`): `void`
 
 Logger setup including the configuration of logger prefix
 
@@ -44,7 +43,7 @@ Logger setup including the configuration of logger prefix
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `logLevel` | `LogLevelDesc` | The log level for this application |
+| `cliOpts` | `OptionValues` | The configuration options, read from the CLI |
 
 #### Returns
 
@@ -52,4 +51,4 @@ Logger setup including the configuration of logger prefix
 
 #### Defined in
 
-[logger.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L20)
+[lib/logger.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L25)

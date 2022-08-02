@@ -4,22 +4,36 @@
 
 ### Variables
 
-- [PACKAGE\_INFO](../wiki/lib.package#package_info)
+- [DESC](../wiki/lib.package#desc)
+- [NAME](../wiki/lib.package#name)
+- [VERSION](../wiki/lib.package#version)
 
 ## Variables
 
-### PACKAGE\_INFO
+### DESC
 
-• `Const` **PACKAGE\_INFO**: `Object`
-
-#### Type declaration
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `description` | `string` | Short description of the package |
-| `name` | `string` | Name of the package |
-| `version` | `string` | The current version string |
+• `Const` **DESC**: ``"One-way sync engine for iCloud Photos library within the native file system"``
 
 #### Defined in
 
-[package.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/bf495cd/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L4)
+[lib/package.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L4)
+
+___
+
+### NAME
+
+• `Const` **NAME**: ``"icloud-photos-sync"``
+
+#### Defined in
+
+[lib/package.ts:3](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L3)
+
+___
+
+### VERSION
+
+• `Const` **VERSION**: ``"0.1.0"``
+
+#### Defined in
+
+[lib/package.ts:2](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L2)

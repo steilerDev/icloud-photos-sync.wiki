@@ -1,0 +1,97 @@
+# Interface: PEntity<T\>
+
+[lib/photos-library/model/photos-entity](../wiki/lib.photos-library.model.photos-entity).PEntity
+
+A common interface across Albums & Assets in order to re-use some code snippets
+
+## Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+## Implemented by
+
+- [`Album`](../wiki/lib.photos-library.model.album.Album)
+- [`Asset`](../wiki/lib.photos-library.model.asset.Asset)
+
+## Table of contents
+
+### Methods
+
+- [equal](../wiki/lib.photos-library.model.photos-entity.PEntity#equal)
+- [getDisplayName](../wiki/lib.photos-library.model.photos-entity.PEntity#getdisplayname)
+- [getUUID](../wiki/lib.photos-library.model.photos-entity.PEntity#getuuid)
+- [unpack](../wiki/lib.photos-library.model.photos-entity.PEntity#unpack)
+
+## Methods
+
+### equal
+
+▸ **equal**(`entity`): `boolean`
+
+Compares this instance with a given enity
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `entity` | `T` | The entity to compare this instance to |
+
+#### Returns
+
+`boolean`
+
+True, if both enities are equal
+
+#### Defined in
+
+[lib/photos-library/model/photos-entity.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L18)
+
+___
+
+### getDisplayName
+
+▸ **getDisplayName**(): `string`
+
+Return the display name of this enity
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[lib/photos-library/model/photos-entity.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L12)
+
+___
+
+### getUUID
+
+▸ **getUUID**(): `string`
+
+Returns the UUID of this entity
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[lib/photos-library/model/photos-entity.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L8)
+
+___
+
+### unpack
+
+▸ **unpack**(): `T`
+
+Returns the object as the underlying type
+
+#### Returns
+
+`T`
+
+#### Defined in
+
+[lib/photos-library/model/photos-entity.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L22)
