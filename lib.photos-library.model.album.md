@@ -28,4 +28,4 @@ Key: getUUID, Value: Filename
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:16](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L16)
+[lib/photos-library/model/album.ts:16](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L16)

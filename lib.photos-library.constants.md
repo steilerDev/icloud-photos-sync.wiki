@@ -16,4 +16,4 @@ The directory, where the base assets (aka 'All Photos') are stored (within the p
 
 #### Defined in
 
-[lib/photos-library/constants.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/constants.ts#L4)
+[lib/photos-library/constants.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/constants.ts#L4)

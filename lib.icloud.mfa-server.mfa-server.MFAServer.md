@@ -49,7 +49,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[lib/icloud/mfa-server/mfa-server.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L30)
+[lib/icloud/mfa-server/mfa-server.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L30)
 
 ## Properties
 
@@ -61,7 +61,7 @@ Default logger for this class
 
 #### Defined in
 
-[lib/icloud/mfa-server/mfa-server.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L14)
+[lib/icloud/mfa-server/mfa-server.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L14)
 
 ___
 
@@ -73,7 +73,7 @@ Port to start server on
 
 #### Defined in
 
-[lib/icloud/mfa-server/mfa-server.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L24)
+[lib/icloud/mfa-server/mfa-server.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L24)
 
 ___
 
@@ -85,7 +85,7 @@ The server object
 
 #### Defined in
 
-[lib/icloud/mfa-server/mfa-server.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L19)
+[lib/icloud/mfa-server/mfa-server.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L19)
 
 ## Methods
 
@@ -108,7 +108,7 @@ Habdles incoming http requests
 
 #### Defined in
 
-[lib/icloud/mfa-server/mfa-server.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L57)
+[lib/icloud/mfa-server/mfa-server.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L57)
 
 ___
 
@@ -124,7 +124,7 @@ Starts the server and listens for incoming requests to perform MFA actions
 
 #### Defined in
 
-[lib/icloud/mfa-server/mfa-server.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L38)
+[lib/icloud/mfa-server/mfa-server.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L38)
 
 ___
 
@@ -140,4 +140,4 @@ Stops the server
 
 #### Defined in
 
-[lib/icloud/mfa-server/mfa-server.ts:78](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L78)
+[lib/icloud/mfa-server/mfa-server.ts:78](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/mfa-server.ts#L78)

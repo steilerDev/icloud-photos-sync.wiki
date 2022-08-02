@@ -40,7 +40,7 @@ Creates a new CLI interface based on the provided components
 
 #### Defined in
 
-[lib/cli.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L20)
+[lib/cli.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L20)
 
 ## Properties
 
@@ -50,7 +50,7 @@ Creates a new CLI interface based on the provided components
 
 #### Defined in
 
-[lib/cli.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L12)
+[lib/cli.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L12)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[lib/cli.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L13)
+[lib/cli.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L13)
 
 ## Methods
 
@@ -82,7 +82,7 @@ Listens to Sync Engine events and provides CLI output
 
 #### Defined in
 
-[lib/cli.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L165)
+[lib/cli.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L165)
 
 ___
 
@@ -104,7 +104,7 @@ Listens to iCloud events and provides CLI output
 
 #### Defined in
 
-[lib/cli.ts:126](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L126)
+[lib/cli.ts:126](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L126)
 
 ___
 
@@ -127,7 +127,7 @@ Initiates the CLI interface and connects it to the relevant components
 
 #### Defined in
 
-[lib/cli.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L51)
+[lib/cli.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L51)
 
 ___
 
@@ -149,7 +149,7 @@ Logs a fatal error and exits the application
 
 #### Defined in
 
-[lib/cli.ts:99](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L99)
+[lib/cli.ts:99](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L99)
 
 ___
 
@@ -167,7 +167,7 @@ The parsed values from the commandline/environment variables
 
 #### Defined in
 
-[lib/cli.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L61)
+[lib/cli.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L61)
 
 ___
 
@@ -183,7 +183,7 @@ A local date time string
 
 #### Defined in
 
-[lib/cli.ts:119](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L119)
+[lib/cli.ts:119](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L119)
 
 ___
 
@@ -199,4 +199,4 @@ A horizontal line
 
 #### Defined in
 
-[lib/cli.ts:111](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L111)
+[lib/cli.ts:111](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/cli.ts#L111)

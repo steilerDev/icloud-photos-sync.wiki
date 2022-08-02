@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[lib/package.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L4)
+[lib/package.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L4)
 
 ___
 
@@ -26,14 +26,14 @@ ___
 
 #### Defined in
 
-[lib/package.ts:3](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L3)
+[lib/package.ts:3](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L3)
 
 ___
 
 ### VERSION
 
-• `Const` **VERSION**: ``"0.1.0"``
+• `Const` **VERSION**: ``"0.1.1"``
 
 #### Defined in
 
-[lib/package.ts:2](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L2)
+[lib/package.ts:2](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/package.ts#L2)

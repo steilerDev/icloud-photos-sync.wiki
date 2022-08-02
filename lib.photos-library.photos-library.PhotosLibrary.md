@@ -40,7 +40,7 @@ Creates the local PhotoLibrary, based on the provided CLI options
 
 #### Defined in
 
-[lib/photos-library/photos-library.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L34)
+[lib/photos-library/photos-library.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L34)
 
 ## Properties
 
@@ -52,7 +52,7 @@ The full path to the sub-dir within 'photoDataDir', containing all assets
 
 #### Defined in
 
-[lib/photos-library/photos-library.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L28)
+[lib/photos-library/photos-library.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L28)
 
 ___
 
@@ -64,7 +64,7 @@ Default logger for the class
 
 #### Defined in
 
-[lib/photos-library/photos-library.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L18)
+[lib/photos-library/photos-library.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L18)
 
 ___
 
@@ -76,7 +76,7 @@ The full path to the data dir, where all information & data is persisted
 
 #### Defined in
 
-[lib/photos-library/photos-library.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L23)
+[lib/photos-library/photos-library.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L23)
 
 ## Methods
 
@@ -105,7 +105,7 @@ This function diffs two entity arrays (can be either Albums or Assets) and retur
 
 #### Defined in
 
-[lib/photos-library/photos-library.ts:166](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L166)
+[lib/photos-library/photos-library.ts:166](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L166)
 
 ___
 
@@ -129,7 +129,7 @@ An array of loaded albums, including the provided one and all its child items
 
 #### Defined in
 
-[lib/photos-library/photos-library.ts:86](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L86)
+[lib/photos-library/photos-library.ts:86](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L86)
 
 ___
 
@@ -147,7 +147,7 @@ A structured list of albums, as they are currently present on disk
 
 #### Defined in
 
-[lib/photos-library/photos-library.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L71)
+[lib/photos-library/photos-library.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L71)
 
 ___
 
@@ -165,7 +165,7 @@ A structured list of assets, as they are currently present on disk
 
 #### Defined in
 
-[lib/photos-library/photos-library.ts:52](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L52)
+[lib/photos-library/photos-library.ts:52](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L52)
 
 ___
 
@@ -189,4 +189,4 @@ The album type of the folder
 
 #### Defined in
 
-[lib/photos-library/photos-library.ts:134](https://github.com/steilerDev/icloud-photos-sync/blob/8e1c3de/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L134)
+[lib/photos-library/photos-library.ts:134](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/photos-library.ts#L134)
