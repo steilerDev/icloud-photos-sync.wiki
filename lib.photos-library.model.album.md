@@ -20,7 +20,8 @@
 
 Ƭ **AlbumAssets**: `Object`
 
-Key: getUUID, Value: Filename
+This type is mapping the filename in the asset folder, to the filename how the asset should be presented to the user
+Key: Asset.getAssetFilename, Value: Asset.getPrettyFilename
 
 #### Index signature
 
@@ -28,4 +29,4 @@ Key: getUUID, Value: Filename
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:16](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L16)
+[lib/photos-library/model/album.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L17)

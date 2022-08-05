@@ -31,15 +31,15 @@ A list of entities, keyed by their 'getUUID' function
 
 #### Defined in
 
-[lib/photos-library/model/photos-entity.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L28)
+[lib/photos-library/model/photos-entity.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L28)
 
 ___
 
 ### PLibraryProcessingQueues
 
-Ƭ **PLibraryProcessingQueues**<`T`\>: [toBeDeleted: T[], toBeAdded: T[]]
+Ƭ **PLibraryProcessingQueues**<`T`\>: [toBeDeleted: T[], toBeAdded: T[], toBeKept: T[]]
 
-A list of entities that need to be added or removed as part of the sync
+A list of entities that need to be added, removed or kept as part of the sync
 
 #### Type parameters
 
@@ -49,4 +49,4 @@ A list of entities that need to be added or removed as part of the sync
 
 #### Defined in
 
-[lib/photos-library/model/photos-entity.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L35)
+[lib/photos-library/model/photos-entity.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L35)

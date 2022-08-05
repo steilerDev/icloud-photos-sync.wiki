@@ -22,7 +22,7 @@ Should be 200, but in order to divide by 3 (for albums) and 2 (for all pictures)
 
 #### Defined in
 
-[lib/icloud/icloud-photos/constants.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/constants.ts#L33)
+[lib/icloud/icloud-photos/constants.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/constants.ts#L33)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 • `Const` **PATHS**: `Object`
 
-URL paths required to perofrm queries
+URL paths required to perform queries
 
 #### Type declaration
 
@@ -43,4 +43,4 @@ URL paths required to perofrm queries
 
 #### Defined in
 
-[lib/icloud/icloud-photos/constants.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/constants.ts#L18)
+[lib/icloud/icloud-photos/constants.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/constants.ts#L18)

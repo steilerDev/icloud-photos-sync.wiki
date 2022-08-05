@@ -38,7 +38,7 @@ The backend URL for this asset
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L34)
+[lib/icloud/icloud-photos/query-parser.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L34)
 
 ___
 
@@ -52,7 +52,7 @@ Unsure how this is computed
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L17)
+[lib/icloud/icloud-photos/query-parser.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L17)
 
 ___
 
@@ -65,7 +65,7 @@ Probably base64 encoded
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L30)
+[lib/icloud/icloud-photos/query-parser.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L30)
 
 ___
 
@@ -77,7 +77,7 @@ Filesize in bytes
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L21)
+[lib/icloud/icloud-photos/query-parser.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L21)
 
 ___
 
@@ -89,7 +89,7 @@ Probably base64 encoded
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L25)
+[lib/icloud/icloud-photos/query-parser.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L25)
 
 ## Methods
 
@@ -109,4 +109,4 @@ Probably base64 encoded
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L36)
+[lib/icloud/icloud-photos/query-parser.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L36)

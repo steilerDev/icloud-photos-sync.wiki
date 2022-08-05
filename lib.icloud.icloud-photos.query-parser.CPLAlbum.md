@@ -39,7 +39,7 @@ Base64 encoded album name
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:186](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L186)
+[lib/icloud/icloud-photos/query-parser.ts:186](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L186)
 
 ___
 
@@ -51,7 +51,7 @@ AlbumType represantion (e.g. Album or Folder)
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:182](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L182)
+[lib/icloud/icloud-photos/query-parser.ts:182](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L182)
 
 ___
 
@@ -63,7 +63,7 @@ A list of assets contained in this album
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L198)
+[lib/icloud/icloud-photos/query-parser.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L198)
 
 ___
 
@@ -75,7 +75,7 @@ Timestamp in nanoseconds since epoch
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:194](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L194)
+[lib/icloud/icloud-photos/query-parser.ts:194](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L194)
 
 ___
 
@@ -87,7 +87,7 @@ The UUID of the parent folder
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:190](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L190)
+[lib/icloud/icloud-photos/query-parser.ts:190](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L190)
 
 ___
 
@@ -99,7 +99,7 @@ UUID of the album
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:178](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L178)
+[lib/icloud/icloud-photos/query-parser.ts:178](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L178)
 
 ## Methods
 
@@ -120,4 +120,4 @@ UUID of the album
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:200](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L200)
+[lib/icloud/icloud-photos/query-parser.ts:200](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L200)

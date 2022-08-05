@@ -29,7 +29,7 @@ The class specific logger, unless it cannot be found, then the root logger is re
 
 #### Defined in
 
-[lib/logger.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L68)
+[lib/logger.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L76)
 
 ___
 
@@ -51,4 +51,4 @@ Logger setup including the configuration of logger prefix
 
 #### Defined in
 
-[lib/logger.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L25)
+[lib/logger.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/logger.ts#L26)

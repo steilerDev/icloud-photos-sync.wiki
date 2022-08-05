@@ -25,9 +25,12 @@ This class represents a photo album within the library
 
 ### Methods
 
+- [assetsEqual](../wiki/lib.photos-library.model.album.Album#assetsequal)
 - [equal](../wiki/lib.photos-library.model.album.Album#equal)
 - [getDisplayName](../wiki/lib.photos-library.model.album.Album#getdisplayname)
+- [getSanitizedFilename](../wiki/lib.photos-library.model.album.Album#getsanitizedfilename)
 - [getUUID](../wiki/lib.photos-library.model.album.Album#getuuid)
+- [hasAncestor](../wiki/lib.photos-library.model.album.Album#hasancestor)
 - [unpack](../wiki/lib.photos-library.model.album.Album#unpack)
 - [fromCPL](../wiki/lib.photos-library.model.album.Album#fromcpl)
 - [getRootAlbum](../wiki/lib.photos-library.model.album.Album#getrootalbum)
@@ -52,7 +55,7 @@ Constructs a new album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L57)
+[lib/photos-library/model/album.ts:58](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L58)
 
 ## Properties
 
@@ -64,7 +67,7 @@ The name of this album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L35)
+[lib/photos-library/model/album.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L36)
 
 ___
 
@@ -76,7 +79,7 @@ If this class is loaded from disk, the path will be populated
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L39)
+[lib/photos-library/model/album.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L40)
 
 ___
 
@@ -88,7 +91,7 @@ Album type of this album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L31)
+[lib/photos-library/model/album.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L32)
 
 ___
 
@@ -100,7 +103,7 @@ Assets, where the key is the uuid & the value the filename
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L43)
+[lib/photos-library/model/album.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L44)
 
 ___
 
@@ -112,7 +115,7 @@ UUID of parent folder
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L47)
+[lib/photos-library/model/album.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L48)
 
 ___
 
@@ -124,9 +127,33 @@ UUID of this album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L27)
+[lib/photos-library/model/album.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L28)
 
 ## Methods
+
+### assetsEqual
+
+▸ **assetsEqual**(`assets`): `boolean`
+
+Checks of the assets, attached to this album are equal to the provided assets
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `assets` | [`AlbumAssets`](../wiki/lib.photos-library.model.album#albumassets) | The list of assets to compare to |
+
+#### Returns
+
+`boolean`
+
+True, if the assets are equal (order does not matter)
+
+#### Defined in
+
+[lib/photos-library/model/album.ts:135](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L135)
+
+___
 
 ### equal
 
@@ -150,7 +177,7 @@ True if provided album is equal to this instance (based on UUID, AlbumType, Albu
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:112](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L112)
+[lib/photos-library/model/album.ts:121](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L121)
 
 ___
 
@@ -170,7 +197,23 @@ The display name of this album instance
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:70](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L70)
+[lib/photos-library/model/album.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L71)
+
+___
+
+### getSanitizedFilename
+
+▸ **getSanitizedFilename**(): `string`
+
+#### Returns
+
+`string`
+
+A valid filename, that will be used to store the album on disk
+
+#### Defined in
+
+[lib/photos-library/model/album.ts:79](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L79)
 
 ___
 
@@ -190,7 +233,32 @@ The UUID of this album instance
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:78](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L78)
+[lib/photos-library/model/album.ts:87](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L87)
+
+___
+
+### hasAncestor
+
+▸ **hasAncestor**(`potentialAncestor`, `fullQueue`): `boolean`
+
+Check if a given album is in the chain of ancestors
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `potentialAncestor` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The potential ancesotr for the given album |
+| `fullQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | - |
+
+#### Returns
+
+`boolean`
+
+True if potentialAncestor is part of this album's directory tree
+
+#### Defined in
+
+[lib/photos-library/model/album.ts:156](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L156)
 
 ___
 
@@ -212,7 +280,7 @@ Function to extract a plain Album from the PEntity interface
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:125](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L125)
+[lib/photos-library/model/album.ts:146](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L146)
 
 ___
 
@@ -236,7 +304,7 @@ An Album based on the CPL object
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:87](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L87)
+[lib/photos-library/model/album.ts:96](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L96)
 
 ___
 
@@ -260,4 +328,4 @@ The dummy album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:103](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L103)
+[lib/photos-library/model/album.ts:112](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L112)

@@ -20,4 +20,4 @@ Endpoint URI of MFA Server
 
 #### Defined in
 
-[lib/icloud/mfa-server/constants.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/9492d82/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/constants.ts#L11)
+[lib/icloud/mfa-server/constants.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/mfa-server/constants.ts#L11)
