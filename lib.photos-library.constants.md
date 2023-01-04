@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[src/lib/photos-library/constants.ts:5](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/constants.ts#L5)
+[src/lib/photos-library/constants.ts:5](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/constants.ts#L5)
 
 ___
 
@@ -29,7 +29,7 @@ The directory, where the base assets (aka 'All Photos') are stored (within the p
 
 #### Defined in
 
-[src/lib/photos-library/constants.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/constants.ts#L4)
+[src/lib/photos-library/constants.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/constants.ts#L4)
 
 ___
 
@@ -41,7 +41,7 @@ A list of files, that are safe to ignore for the application.
 
 #### Defined in
 
-[src/lib/photos-library/constants.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/constants.ts#L11)
+[src/lib/photos-library/constants.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/constants.ts#L11)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[src/lib/photos-library/constants.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/constants.ts#L6)
+[src/lib/photos-library/constants.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/constants.ts#L6)

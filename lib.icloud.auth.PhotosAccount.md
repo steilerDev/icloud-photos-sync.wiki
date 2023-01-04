@@ -21,7 +21,7 @@ Authentication information required to interact with the iCloud Photos backend
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:64](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/auth.ts#L64)
+[src/lib/icloud/auth.ts:64](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L64)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/auth.ts#L61)
+[src/lib/icloud/auth.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L61)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/auth.ts#L62)
+[src/lib/icloud/auth.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L62)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:63](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/auth.ts#L63)
+[src/lib/icloud/auth.ts:63](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L63)

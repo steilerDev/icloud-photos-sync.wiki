@@ -49,7 +49,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/app/event/error-handler.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/error-handler.ts#L32)
+[src/app/event/error-handler.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L32)
 
 ## Properties
 
@@ -61,7 +61,7 @@ The error reporting client - if activated
 
 #### Defined in
 
-[src/app/event/error-handler.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/error-handler.ts#L30)
+[src/app/event/error-handler.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L30)
 
 ## Methods
 
@@ -83,7 +83,7 @@ Handles a given error. Report fatal errors and provide appropriate output.
 
 #### Defined in
 
-[src/app/event/error-handler.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/error-handler.ts#L62)
+[src/app/event/error-handler.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L62)
 
 ___
 
@@ -109,7 +109,7 @@ Registers an event listener for `HANDLER_EVENT` on the provided object.
 
 #### Defined in
 
-[src/app/event/error-handler.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/error-handler.ts#L93)
+[src/app/event/error-handler.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L93)
 
 ___
 
@@ -133,7 +133,7 @@ Reports the provided error to the error reporting backend
 
 #### Defined in
 
-[src/app/event/error-handler.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/error-handler.ts#L106)
+[src/app/event/error-handler.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L106)
 
 ___
 
@@ -149,4 +149,4 @@ This function removes confidental data from the environment after parsing argume
 
 #### Defined in
 
-[src/app/event/error-handler.ts:130](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/error-handler.ts#L130)
+[src/app/event/error-handler.ts:130](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L130)

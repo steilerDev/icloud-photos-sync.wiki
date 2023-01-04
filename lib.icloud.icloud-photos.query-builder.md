@@ -25,7 +25,7 @@ Desired keys, requested in queries in order for this application to be functioni
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-builder.ts#L41)
+[src/lib/icloud/icloud-photos/query-builder.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud-photos/query-builder.ts#L41)
 
 ___
 
@@ -50,7 +50,7 @@ All relevant record types for this application
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-builder.ts#L8)
+[src/lib/icloud/icloud-photos/query-builder.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud-photos/query-builder.ts#L8)
 
 ## Functions
 
@@ -74,7 +74,7 @@ The filter required to perform a query
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:78](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-builder.ts#L78)
+[src/lib/icloud/icloud-photos/query-builder.ts:78](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud-photos/query-builder.ts#L78)
 
 ___
 
@@ -98,7 +98,7 @@ The filter object
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:110](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-builder.ts#L110)
+[src/lib/icloud/icloud-photos/query-builder.ts:110](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud-photos/query-builder.ts#L110)
 
 ___
 
@@ -122,7 +122,7 @@ The formatted field
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:137](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-builder.ts#L137)
+[src/lib/icloud/icloud-photos/query-builder.ts:137](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud-photos/query-builder.ts#L137)
 
 ___
 
@@ -146,7 +146,7 @@ The filter required to perform a query
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-builder.ts#L62)
+[src/lib/icloud/icloud-photos/query-builder.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud-photos/query-builder.ts#L62)
 
 ___
 
@@ -170,4 +170,4 @@ The filter object
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-builder.ts#L94)
+[src/lib/icloud/icloud-photos/query-builder.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud-photos/query-builder.ts#L94)

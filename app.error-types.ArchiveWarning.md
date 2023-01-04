@@ -50,7 +50,7 @@ Error class for warnings related to the archive program
 
 #### Defined in
 
-[src/app/error-types.ts:226](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L226)
+[src/app/error-types.ts:226](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L226)
 
 ## Properties
 
@@ -66,7 +66,7 @@ Optional cause of this error
 
 #### Defined in
 
-[src/app/error-types.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L18)
+[src/app/error-types.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L18)
 
 ___
 
@@ -82,7 +82,7 @@ Additional 'free form' context
 
 #### Defined in
 
-[src/app/error-types.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L23)
+[src/app/error-types.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L23)
 
 ___
 
@@ -98,7 +98,7 @@ Message of this error
 
 #### Defined in
 
-[src/app/error-types.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L13)
+[src/app/error-types.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L13)
 
 ___
 
@@ -114,7 +114,7 @@ The severity of this error
 
 #### Defined in
 
-[src/app/error-types.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L28)
+[src/app/error-types.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L28)
 
 ## Methods
 
@@ -142,7 +142,7 @@ This object for chaining convenience
 
 #### Defined in
 
-[src/app/error-types.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L48)
+[src/app/error-types.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L48)
 
 ___
 
@@ -171,7 +171,7 @@ This object for chaining convenience
 
 #### Defined in
 
-[src/app/error-types.ts:59](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L59)
+[src/app/error-types.ts:59](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L59)
 
 ___
 
@@ -191,7 +191,7 @@ The context for this object, including the context of optional causing errors
 
 #### Defined in
 
-[src/app/error-types.ts:86](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L86)
+[src/app/error-types.ts:86](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L86)
 
 ___
 
@@ -211,7 +211,7 @@ A description for this error, containing its cause chain's description
 
 #### Defined in
 
-[src/app/error-types.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L68)
+[src/app/error-types.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L68)
 
 ___
 
@@ -239,7 +239,7 @@ True if the provided error is an iCPS error with severity FATAL or any object
 
 #### Defined in
 
-[src/app/error-types.ts:99](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L99)
+[src/app/error-types.ts:99](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L99)
 
 ___
 
@@ -267,4 +267,4 @@ The error (if it already is an iCPSError), or a new iCPSError that attached the 
 
 #### Defined in
 
-[src/app/error-types.ts:108](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L108)
+[src/app/error-types.ts:108](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/error-types.ts#L108)

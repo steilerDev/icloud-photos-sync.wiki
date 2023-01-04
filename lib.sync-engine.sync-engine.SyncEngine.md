@@ -66,7 +66,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:59](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L59)
+[src/lib/sync-engine/sync-engine.ts:59](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L59)
 
 ## Properties
 
@@ -96,7 +96,7 @@ Writes the data structure of an album to disk. This includes:
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:234](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L234)
+[src/lib/sync-engine/sync-engine.ts:234](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L234)
 
 ___
 
@@ -125,7 +125,7 @@ A promise that resolves, once the file has been successfully written to disk
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L227)
+[src/lib/sync-engine/sync-engine.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L227)
 
 ___
 
@@ -137,7 +137,7 @@ The number of concurrent download threads
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L47)
+[src/lib/sync-engine/sync-engine.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L47)
 
 ___
 
@@ -150,7 +150,7 @@ Initialized in writeAssets()
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L43)
+[src/lib/sync-engine/sync-engine.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L43)
 
 ___
 
@@ -186,7 +186,7 @@ A processing queue, containing the entities that needs to be deleted, added and 
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:197](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L197)
+[src/lib/sync-engine/sync-engine.ts:197](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L197)
 
 ___
 
@@ -198,7 +198,7 @@ The iCloud connection
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L32)
+[src/lib/sync-engine/sync-engine.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L32)
 
 ___
 
@@ -210,7 +210,7 @@ Default logger for the class
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L27)
+[src/lib/sync-engine/sync-engine.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L27)
 
 ___
 
@@ -223,7 +223,7 @@ Set this to -1 if retry should happen infinitely
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L53)
+[src/lib/sync-engine/sync-engine.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L53)
 
 ___
 
@@ -235,7 +235,7 @@ The local PhotosLibrary
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L37)
+[src/lib/sync-engine/sync-engine.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L37)
 
 ___
 
@@ -263,7 +263,7 @@ Deletion will only happen if the album is 'empty'. This means it only contains s
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:235](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L235)
+[src/lib/sync-engine/sync-engine.ts:235](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L235)
 
 ___
 
@@ -292,7 +292,7 @@ A promise that resolves, once the file has been deleted
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:228](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L228)
+[src/lib/sync-engine/sync-engine.ts:228](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L228)
 
 ___
 
@@ -322,7 +322,7 @@ Updated processing queues with resolved hierarchical dependencies, ready for pro
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:196](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L196)
+[src/lib/sync-engine/sync-engine.ts:196](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L196)
 
 ___
 
@@ -352,7 +352,7 @@ A sorted queue
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:232](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L232)
+[src/lib/sync-engine/sync-engine.ts:232](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L232)
 
 ___
 
@@ -381,7 +381,7 @@ A promise that settles, once all album changes have been written to disk
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:231](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L231)
+[src/lib/sync-engine/sync-engine.ts:231](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L231)
 
 ___
 
@@ -410,7 +410,7 @@ A promise that settles, once all asset changes have been written to disk
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:226](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L226)
+[src/lib/sync-engine/sync-engine.ts:226](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L226)
 
 ___
 
@@ -440,7 +440,7 @@ Compares two queue elements, based on the specification of compareFn of Array.so
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:233](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L233)
+[src/lib/sync-engine/sync-engine.ts:233](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L233)
 
 ___
 
@@ -468,7 +468,7 @@ Once settled, a completely populated Album array
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:172](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L172)
+[src/lib/sync-engine/sync-engine.ts:172](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L172)
 
 ___
 
@@ -497,7 +497,7 @@ An array of all containing assets
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:173](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L173)
+[src/lib/sync-engine/sync-engine.ts:173](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L173)
 
 ## Methods
 
@@ -523,7 +523,7 @@ If a fatal error occurred that should NOT be retried
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L106)
+[src/lib/sync-engine/sync-engine.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L106)
 
 ___
 
@@ -550,7 +550,7 @@ A promise that, once resolved, will contain processing queues that can be used i
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:183](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L183)
+[src/lib/sync-engine/sync-engine.ts:183](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L183)
 
 ___
 
@@ -568,7 +568,7 @@ A promise that resolve once the fetch was completed, containing the remote & loc
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:156](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L156)
+[src/lib/sync-engine/sync-engine.ts:156](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L156)
 
 ___
 
@@ -584,7 +584,7 @@ Prepares the sync engine for a retry, by emptying the queue and refreshing iClou
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:131](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L131)
+[src/lib/sync-engine/sync-engine.ts:131](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L131)
 
 ___
 
@@ -602,7 +602,7 @@ A list of assets as fetched from the remote state. It can be assumed that this r
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L71)
+[src/lib/sync-engine/sync-engine.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L71)
 
 ___
 
@@ -627,4 +627,4 @@ A promise that will settle, once the state has been written to disk
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:205](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/sync-engine.ts#L205)
+[src/lib/sync-engine/sync-engine.ts:205](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/sync-engine.ts#L205)

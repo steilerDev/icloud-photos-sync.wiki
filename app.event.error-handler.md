@@ -22,7 +22,7 @@ Event emitted in case an error was handled. Error string provided as argument.
 
 #### Defined in
 
-[src/app/event/error-handler.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/error-handler.ts#L17)
+[src/app/event/error-handler.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L17)
 
 ___
 
@@ -34,7 +34,7 @@ The event emitted by classes of this application and picked up by the handler.
 
 #### Defined in
 
-[src/app/event/error-handler.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/error-handler.ts#L13)
+[src/app/event/error-handler.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L13)
 
 ___
 
@@ -46,4 +46,4 @@ Event emitted in case a warning was handled. Error string provided as argument.
 
 #### Defined in
 
-[src/app/event/error-handler.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/error-handler.ts#L21)
+[src/app/event/error-handler.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L21)

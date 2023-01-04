@@ -28,4 +28,4 @@ This function will parse the provided string array and environment variables and
 
 #### Defined in
 
-[src/app/factory.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/factory.ts#L38)
+[src/app/factory.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/factory.ts#L38)

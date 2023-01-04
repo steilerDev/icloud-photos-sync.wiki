@@ -46,7 +46,7 @@ This object for convenient
 
 #### Defined in
 
-[src/lib/photos-library/model/photos-entity.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/photos-entity.ts#L25)
+[src/lib/photos-library/model/photos-entity.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/photos-entity.ts#L25)
 
 ___
 
@@ -70,7 +70,7 @@ True, if both entities are equal
 
 #### Defined in
 
-[src/lib/photos-library/model/photos-entity.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/photos-entity.ts#L18)
+[src/lib/photos-library/model/photos-entity.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/photos-entity.ts#L18)
 
 ___
 
@@ -86,7 +86,7 @@ Return the display name of this entity
 
 #### Defined in
 
-[src/lib/photos-library/model/photos-entity.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/photos-entity.ts#L12)
+[src/lib/photos-library/model/photos-entity.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/photos-entity.ts#L12)
 
 ___
 
@@ -102,4 +102,4 @@ Returns the UUID of this entity
 
 #### Defined in
 
-[src/lib/photos-library/model/photos-entity.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/photos-entity.ts#L8)
+[src/lib/photos-library/model/photos-entity.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/photos-entity.ts#L8)

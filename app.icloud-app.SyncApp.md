@@ -52,7 +52,7 @@ Creates and sets up the necessary infrastructure for this app
 
 #### Defined in
 
-[src/app/icloud-app.ts:238](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L238)
+[src/app/icloud-app.ts:238](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L238)
 
 ## Properties
 
@@ -68,7 +68,7 @@ This sessions' iCloud object
 
 #### Defined in
 
-[src/app/icloud-app.ts:107](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L107)
+[src/app/icloud-app.ts:107](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L107)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[src/app/icloud-app.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L24)
+[src/app/icloud-app.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L24)
 
 ___
 
@@ -94,7 +94,7 @@ This sessions' Photos Library object
 
 #### Defined in
 
-[src/app/icloud-app.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L227)
+[src/app/icloud-app.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L227)
 
 ___
 
@@ -106,7 +106,7 @@ This sessions' Sync Engine object
 
 #### Defined in
 
-[src/app/icloud-app.ts:232](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L232)
+[src/app/icloud-app.ts:232](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L232)
 
 ## Methods
 
@@ -130,7 +130,7 @@ A Library Error, if the lock could not be acquired
 
 #### Defined in
 
-[src/app/icloud-app.ts:160](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L160)
+[src/app/icloud-app.ts:160](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L160)
 
 ___
 
@@ -150,7 +150,7 @@ Removes all established event listeners and releases the library lock
 
 #### Defined in
 
-[src/app/icloud-app.ts:268](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L268)
+[src/app/icloud-app.ts:268](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L268)
 
 ___
 
@@ -174,7 +174,7 @@ A Library Error, if the lock could not be released
 
 #### Defined in
 
-[src/app/icloud-app.ts:178](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L178)
+[src/app/icloud-app.ts:178](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L178)
 
 ___
 
@@ -206,4 +206,4 @@ A Promise that resolves to a tuple containing a list of assets as fetched from t
 
 #### Defined in
 
-[src/app/icloud-app.ts:250](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L250)
+[src/app/icloud-app.ts:250](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L250)

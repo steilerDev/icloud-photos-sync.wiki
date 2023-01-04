@@ -31,7 +31,7 @@ A promise that resolves, once the file has been successfully written to disk
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/write-assets-helpers.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/helpers/write-assets-helpers.ts#L30)
+[src/lib/sync-engine/helpers/write-assets-helpers.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/helpers/write-assets-helpers.ts#L30)
 
 ___
 
@@ -56,7 +56,7 @@ A promise that resolves, once the file has been deleted
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/write-assets-helpers.ts:49](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/helpers/write-assets-helpers.ts#L49)
+[src/lib/sync-engine/helpers/write-assets-helpers.ts:49](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/helpers/write-assets-helpers.ts#L49)
 
 ___
 
@@ -81,4 +81,4 @@ A promise that settles, once all asset changes have been written to disk
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/write-assets-helpers.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/helpers/write-assets-helpers.ts#L12)
+[src/lib/sync-engine/helpers/write-assets-helpers.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/helpers/write-assets-helpers.ts#L12)
