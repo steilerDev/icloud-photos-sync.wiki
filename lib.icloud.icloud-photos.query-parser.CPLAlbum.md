@@ -2,7 +2,7 @@
 
 [lib/icloud/icloud-photos/query-parser](../wiki/lib.icloud.icloud-photos.query-parser).CPLAlbum
 
-CPLAlbum is the represantation of either a folder or an album. It might contains a list of assets.
+CPLAlbum is the representation of either a folder or an album. It might contains a list of assets.
 
 ## Table of contents
 
@@ -39,7 +39,7 @@ Base64 encoded album name
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:186](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L186)
+[src/lib/icloud/icloud-photos/query-parser.ts:309](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L309)
 
 ___
 
@@ -47,23 +47,23 @@ ___
 
 • **albumType**: `number`
 
-AlbumType represantion (e.g. Album or Folder)
+AlbumType representation (e.g. Album or Folder)
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:182](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L182)
+[src/lib/icloud/icloud-photos/query-parser.ts:305](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L305)
 
 ___
 
 ### assets
 
-• **assets**: `Promise`<[`AlbumAssets`](../wiki/lib.photos-library.model.album#albumassets)\>
+• `Optional` **assets**: `Promise`<[`AlbumAssets`](../wiki/lib.photos-library.model.album#albumassets)\>
 
 A list of assets contained in this album
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L198)
+[src/lib/icloud/icloud-photos/query-parser.ts:321](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L321)
 
 ___
 
@@ -75,7 +75,7 @@ Timestamp in nanoseconds since epoch
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:194](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L194)
+[src/lib/icloud/icloud-photos/query-parser.ts:317](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L317)
 
 ___
 
@@ -87,7 +87,7 @@ The UUID of the parent folder
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:190](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L190)
+[src/lib/icloud/icloud-photos/query-parser.ts:313](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L313)
 
 ___
 
@@ -99,7 +99,7 @@ UUID of the album
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:178](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L178)
+[src/lib/icloud/icloud-photos/query-parser.ts:301](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L301)
 
 ## Methods
 
@@ -111,7 +111,7 @@ UUID of the album
 
 | Name | Type |
 | :------ | :------ |
-| `cplRecord` | `any` |
+| `cplRecord` | `unknown` |
 | `assets?` | `Promise`<[`AlbumAssets`](../wiki/lib.photos-library.model.album#albumassets)\> |
 
 #### Returns
@@ -120,4 +120,4 @@ UUID of the album
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:200](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L200)
+[src/lib/icloud/icloud-photos/query-parser.ts:323](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L323)

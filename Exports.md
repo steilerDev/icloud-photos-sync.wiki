@@ -4,7 +4,14 @@
 
 ### Modules
 
-- [lib/cli](../wiki/lib.cli)
+- [app/error-types](../wiki/app.error-types)
+- [app/event/cli](../wiki/app.event.cli)
+- [app/event/error-handler](../wiki/app.event.error-handler)
+- [app/event/event-handler](../wiki/app.event.event-handler)
+- [app/factory](../wiki/app.factory)
+- [app/icloud-app](../wiki/app.icloud-app)
+- [lib/archive-engine/archive-engine](../wiki/lib.archive-engine.archive-engine)
+- [lib/archive-engine/constants](../wiki/lib.archive-engine.constants)
 - [lib/icloud/auth](../wiki/lib.icloud.auth)
 - [lib/icloud/constants](../wiki/lib.icloud.constants)
 - [lib/icloud/icloud](../wiki/lib.icloud.icloud)
@@ -12,8 +19,9 @@
 - [lib/icloud/icloud-photos/icloud-photos](../wiki/lib.icloud.icloud-photos.icloud-photos)
 - [lib/icloud/icloud-photos/query-builder](../wiki/lib.icloud.icloud-photos.query-builder)
 - [lib/icloud/icloud-photos/query-parser](../wiki/lib.icloud.icloud-photos.query-parser)
-- [lib/icloud/mfa-server/constants](../wiki/lib.icloud.mfa-server.constants)
-- [lib/icloud/mfa-server/mfa-server](../wiki/lib.icloud.mfa-server.mfa-server)
+- [lib/icloud/mfa/constants](../wiki/lib.icloud.mfa.constants)
+- [lib/icloud/mfa/mfa-method](../wiki/lib.icloud.mfa.mfa-method)
+- [lib/icloud/mfa/mfa-server](../wiki/lib.icloud.mfa.mfa-server)
 - [lib/logger](../wiki/lib.logger)
 - [lib/package](../wiki/lib.package)
 - [lib/photos-library/constants](../wiki/lib.photos-library.constants)

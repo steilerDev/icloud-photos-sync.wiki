@@ -29,7 +29,7 @@ Once settled, a completely populated Album array
 
 #### Defined in
 
-[lib/sync-engine/helpers/fetchAndLoad-helpers.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts#L38)
+[src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts#L50)
 
 ___
 
@@ -54,4 +54,4 @@ An array of all containing assets
 
 #### Defined in
 
-[lib/sync-engine/helpers/fetchAndLoad-helpers.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts#L12)
+[src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts#L13)

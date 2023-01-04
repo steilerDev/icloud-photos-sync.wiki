@@ -38,7 +38,7 @@ The backend URL for this asset
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L34)
+[src/lib/icloud/icloud-photos/query-parser.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L35)
 
 ___
 
@@ -52,7 +52,7 @@ Unsure how this is computed
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L17)
+[src/lib/icloud/icloud-photos/query-parser.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L18)
 
 ___
 
@@ -65,7 +65,7 @@ Probably base64 encoded
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L30)
+[src/lib/icloud/icloud-photos/query-parser.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L31)
 
 ___
 
@@ -73,11 +73,11 @@ ___
 
 • **size**: `number`
 
-Filesize in bytes
+File size in bytes
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L21)
+[src/lib/icloud/icloud-photos/query-parser.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L22)
 
 ___
 
@@ -89,7 +89,7 @@ Probably base64 encoded
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L25)
+[src/lib/icloud/icloud-photos/query-parser.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L26)
 
 ## Methods
 
@@ -97,11 +97,13 @@ Probably base64 encoded
 
 ▸ `Static` **parseFromQuery**(`assetId`): [`AssetID`](../wiki/lib.icloud.icloud-photos.query-parser.AssetID)
 
+Parses from a record sourced through the API
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `assetId` | `any` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `assetId` | `unknown` | The plain JSON object, as returned by the API |
 
 #### Returns
 
@@ -109,4 +111,4 @@ Probably base64 encoded
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-parser.ts#L36)
+[src/lib/icloud/icloud-photos/query-parser.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L41)

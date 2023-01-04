@@ -1,125 +1,131 @@
-# iCloud Photos Sync
+<p align="center">
+  <a href="https://steilerdev.github.io/icloud-photos-sync/">
+    <img alt="icloud-photos-sync Logo" src="https://steilerdev.github.io/icloud-photos-sync/assets/icloud-photos-sync-open-graph.png">
+  </a>
+</p>
 
-**Work in progress, [current state and upcoming milestones below](#milestone-plan)**
+<h1 align="center"><strong>iCloud Photos Sync</strong></h1>
 
-![GitHub Workflow Status](https://img.shields.io/github/workflow/status/steilerdev/icloud-photos-sync/Build%20&%20Publish?label=GH%20Actions&style=for-the-badge)
-[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/steilerdev/icloud-photos-sync?include_prereleases&style=for-the-badge)](https://github.com/steilerDev/icloud-photos-sync/releases)
-[![npm](https://img.shields.io/npm/dm/icloud-photos-sync?label=npm%20downloads&style=for-the-badge)](https://www.npmjs.com/package/icloud-photos-sync)
-[![Docker Pulls](https://img.shields.io/docker/pulls/steilerdev/icloud-photos-sync?style=for-the-badge)](https://hub.docker.com/r/steilerdev/icloud-photos-sync)
+<p align="center">
+  <a href="https://github.com/steilerDev/icloud-photos-sync/releases">
+    <img alt="GitHub release (latest by date including pre-releases)" src="https://img.shields.io/github/v/release/steilerdev/icloud-photos-sync?include_prereleases&style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://www.npmjs.com/package/icloud-photos-sync">
+    <img alt="npm" src="https://img.shields.io/npm/dm/icloud-photos-sync?label=npm%20downloads&style=for-the-badge&logo=npm&logoColor=white">
+  </a>
+  <a href="https://hub.docker.com/r/steilerdev/icloud-photos-sync">
+    <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/steilerdev/icloud-photos-sync?style=for-the-badge&logo=docker&logoColor=white">
+  </a>
+</p>
+<hr>
+<p align="center">
+  <a href="https://steilerdev.github.io/icloud-photos-sync/get-started/">
+    <img alt="Get Started" src="https://img.shields.io/static/v1?label=&message=Get%20Started&color=important&style=for-the-badge&logo=readthedocs&logoColor=white" style="width: 50%;">
+  </a>
+</p>
+<p align="center">
+  <a href="https://steilerdev.github.io/icloud-photos-sync/user-guides/cli">
+    <img alt="CLI Reference" src="https://img.shields.io/static/v1?label=&message=CLI%20Reference&color=grey&style=for-the-badge" style="width: 30%;">
+  </a>
+</p>
+<hr>
+<p align="center">
+  <a href="https://github.com/steilerDev/icloud-photos-sync/actions/workflows/api-test.yml">
+    <img alt="API Status" src="https://img.shields.io/github/actions/workflow/status/steilerDev/icloud-photos-sync/api-test.yml?branch=main&label=API%20Status&style=for-the-badge&logo=githubactions&logoColor=white">
+  </a>
+  <a href="https://github.com/steilerDev/icloud-photos-sync/actions/workflows/dev-release.yml">
+    <img alt="Development Release Status" src="https://img.shields.io/github/actions/workflow/status/steilerDev/icloud-photos-sync/dev-release.yml?branch=dev&label=Dev%20Release&style=for-the-badge&logo=githubactions&logoColor=white">
+  </a>
+  <a href="https://github.com/steilerDev/icloud-photos-sync/actions/workflows/prod-release.yml">
+    <img alt="Production Release Status" src="https://img.shields.io/github/actions/workflow/status/steilerDev/icloud-photos-sync/prod-release.yml?branch=main&label=Prod%20Release&style=for-the-badge&logo=githubactions&logoColor=white">
+  </a>
+</p>
+<p align="center">
+  <a href="https://steilerdev.github.io/icloud-photos-sync/dev/coverage/">
+    <img alt="Test Coverage (Lines)" src="https://img.shields.io/badge/dynamic/json?color=success&label=Coverage%20%28Lines%29&style=for-the-badge&logo=jest&logoColor=white&query=%24.total.lines.pct&suffix=%25&url=https%3A%2F%2Fsteilerdev.github.io%2Ficloud-photos-sync%2Fdev%2Fcoverage%2Fcoverage-summary.json">
+  </a>
+  <a href="https://steilerdev.github.io/icloud-photos-sync/dev/coverage/">
+    <img alt="Test Coverage (Functions)" src="https://img.shields.io/badge/dynamic/json?color=success&label=Coverage%20%28Functions%29&style=for-the-badge&logo=jest&logoColor=white&query=%24.total.functions.pct&suffix=%25&url=https%3A%2F%2Fsteilerdev.github.io%2Ficloud-photos-sync%2Fdev%2Fcoverage%2Fcoverage-summary.json">
+  </a>
+</p>
+<hr>
 
-This project provides a one-way sync engine for the iCloud Photos Library. The intention behind this project is to provide an easy way, to natively backup the full iCloud Photos Library to the native filesystem (only tested on Linux Debian 10/buster).
+## Overview
+This project provides a one-way sync engine for the iCloud Photos Library. The intention behind this project is to provide an easy way, to backup the full iCloud Photos Library to the native filesystem.
 
-Currently, this can only be achived, by having a Mac continously run the Photos.app (with 'Keep originals' enabled). With this method the files cannot be easily viewed without the Photos.app.
+Currently, this can only be achieved, by having a Mac continuously run the *Photos.app* (with `Keep originals` enabled). With this method, the files cannot be easily viewed without the *Photos.app*.
 
-Albums can be archived ([currently an open milestone](#milestone-plan)). This will enable users to keep their favorite pictures in the iCloud Photos Library, while reducing iCloud storage needs. This is done by offloading them to the local server/NAS (where this script is running).
+This CLI Application offers the following high level functionality:
 
-Upon archiving an album the following will happen:
-- All assets currently in the album will be persisted in the respective folder on the machine running icloud-photos-sync
-- Future syncs will ignore the folder (so those assets will not be changed/deleted)
-- All photos from the archived folder will be deleted from the iCloud Photos Library, unless they are *Favorites*
+<details>
+  <summary><i>Continuously sync your remote iCloud Photos Library to your local file system efficiently</i></summary>
+  <p>
+    <ul>
+      <li>Support of MFA Authentication through trusted devices, SMS and Voice authentication</li>
+      <li>Enable autonomous operation, by caching of MFA trust token</li>
+      <li>Support of large libraries, through efficient diffing algorithm instead of full library pull</li>
+      <li>Full iCloud Photos Library Backup with all important files in their original state + edits</li>
+    </ul>
+  </p>
+</details>
 
-My personal use case / workflow is documented [below](#motivation), providing a real life example of this application.
+<details>
+  <summary><i>Efficient handling of local state</i></summary>
+  <p>
+    <ul>
+      <li>Each asset is only downloaded once and linked to its respective folders</li>
+      <li>No need track local state in database, since state is completely reflected in filesystem (through naming & linking)</li>
+    </ul>
+  </p>
+</details>
 
-## Usage
+<details>
+  <summary><i>Archiving of folders</i></summary>
+  <p>
+    <ul>
+      <li>All assets currently in the album will be persisted in the respective folder on the machine running icloud-photos-sync</li>
+      <li>Future syncs will ignore the folder (so those assets will not be changed/deleted)</li>
+      <li>If the remote album is moved, the archived folder will be moved to the same location</li>
+      <li>If the remote album is deleted, the archived folder will be put into a 'lost+found' type of folder</li>
+      <li>All photos from the archived folder can be deleted from the iCloud Photos Library, unless they are *Favorites* (Reducing cloud storage needs)</li>
+    </ul>
+  </p>
+</details>
 
-### Docker
-I recommend using the provided docker image to run the script. Running the container will perform a sync and then exit.
+<details>
+  <summary><i>Single purpose iCloud Photos application</i></summary>
+  <p>
+    <ul>
+      <li>No reliance on full fledged third-party libraries that provide access to iCloud</li>
+      <li>No configuration needed for continuous full backup</li>
+      <li>Quicker support of use-case specific needs</li>
+    </ul>
+  </p>
+</details>
 
-Using `docker-compose.yml`:
-```
-version: '2'
-services:
-  photo-sync:
-    image: icloud-photos-sync:latest
-    container_name: photo-sync
-    environment:
-       APPLE_ID_USER: "<iCloud Username>"
-       APPLE_ID_PWD: "<iCloud Password>"
-    volumes:
-      - <photos-dir>:/opt/icloud-photos-library
-```
+## Documentation
 
-A full list of configuration options (applied through environment variables) can be found by executing `docker run icloud-photos-sync:latest icloud-photos-sync --help`.
+A [*Get Started Guide* can be found on GH Pages](https://steilerdev.github.io/icloud-photos-sync/get-started/). Additional documentation and further resources - including my [personal use case / workflow](https://steilerdev.github.io/icloud-photos-sync/dev/motivation/) - are published there as well
 
-### CLI from npm
-The application can be installed from npm using:
-```
-npm install -g icloud-photos-sync
-```
+## OS Support
 
-How to run the application and a full list of configuration options can be found by executing `icloud-photos-sync --help`.
+<p align="center">
+  <img alt="OS Support Debian" src="https://img.shields.io/static/v1?label=Debian-11&message=Dev%20Platform&color=informational&style=for-the-badge&logo=debian&logoColor=white">
+  <a href="https://github.com/actions/runner-images#available-images">
+    <img alt="OS Support Ubuntu" src="https://img.shields.io/static/v1?label=Ubuntu-latest&message=Unit%20Test&color=success&style=for-the-badge&logo=ubuntu&logoColor=white">
+  </a>
+  <a href="https://github.com/actions/runner-images#available-images">
+    <img alt="OS Support MacOS" src="https://img.shields.io/static/v1?label=MacOS-latest&message=Unit%20Test&color=success&style=for-the-badge&logo=macos&logoColor=white">
+  </a>
+  <a href="https://github.com/actions/runner-images#available-images">
+    <img alt="OS Support Windows" src="https://img.shields.io/static/v1?label=Windows-latest&message=Not%20planned&color=inactive&style=for-the-badge&logo=windows&logoColor=white">
+  </a>
+</p>
 
-### Build from source
-To build the application from source, clone this repository, go to `rootfs/opt/icloud-photos-sync` and run
-```
-npm run build
-```
+## Contributing & Feedback
 
-Execute the program with
-```
-npm run execute
-```
+Please check [known issues](https://github.com/steilerDev/icloud-photos-sync/labels/known%20issue) before [opening an issue](https://github.com/steilerDev/icloud-photos-sync/issues/new?assignees=&labels=open&template=issue-template.md&title=). Always [enable crash and error reporting](https://steilerdev.github.io/icloud-photos-sync/user-guides/error-reporting/), so this crash and all required technical details are recorded and reported.
 
-How to run the application and a full list of configuration options can be found by executing `npm run execute -- --help`.
+Pull requests are always welcomed! I tried to make this codebase as maintainable and automated as possible, in order to make future releases and contributions quick and easy, including [unit](https://steilerdev.github.io/icloud-photos-sync/dev/coverage/) & [API](https://github.com/steilerDev/icloud-photos-sync/actions/workflows/api-test.yml) tests.
 
-## Enter MFA
-Once the MFA code is required, the tool will open up a webserver and listen on the specified port (Default: `80`). Provide the code by `POST`ing it to `/mfa` with parameter `code`. E.g. using `curl`:
-```
-curl -X POST localhost:80/mfa?code=<6-digit-code>
-```
-
-When using docker, you can use the following helper script:
-```
-docker exec photo-sync enter_mfa <6-digit-code>
-```
-There is currently no way to re-request it, besides quiting the application and re-running it.
-
-## Milestone Plan
-As I'm currently actively developing this tool, I'm looking for any and all feedback! Especially since the iCloud API was reverse engineered using my personal account, there might be edge cases, that I have not considered yet (especially the non-standard file types returned by Apple are limited to the file types I am using)
-
-The tool is not yet 'production ready', however I would like to ask the community to test the functionality and open issues, so we can get it there (please attach the `.icloud-photos-sync.log`, stored in the `DATA_DIR`).
-
-1. :white_check_mark: iCloud Authentication 
-2. :white_check_mark: State fetched from iCloud
-   - :white_check_mark: Asset state ('All photos')
-   - :white_check_mark: Album state (List of Albums)
-3. :white_check_mark: Parsing fetched state
-   - :white_check_mark: Parsing assets
-   - :white_check_mark: Parsing albums
-4. :white_check_mark: Loading local state
-   - :white_check_mark: Asset state
-   - :white_check_mark: Album state
-5. :white_check_mark: Diffing local / remote state
-6. :white_check_mark: Applying diff
-   - :white_check_mark: Asset diff
-   - :white_check_mark: Album diff
-7. :white_check_mark: Writing diff to disk
-   - :white_check_mark: Writing asset diff
-   - :white_check_mark: Writing album diff
-8. :x: Enable archiving
-9. :x: Improve MFA workflow (re-request code/send code through other means)
-10. :x: Provide WebUI
-    - :x: Archive folders through UI
-    - :x: Explore all pictures through UI
-11. :x: Figure out checksum algorithm to (properly) verify downloaded files
-
-## Motivation
-In this section, I want to provide some background on the intention for developing this tool and the use case it is adressing, as well as the workflow it is used in.
-
-### Problem Statement
-Currently there is no way, to backup the iCloud Photos Library and easily access it's organized content. The only solution is Apple's *Photos.app*, which will create a `.photoslibrary` file, which is not easily accessible. Additionally, a Mac needs to run sufficiently often and have 'Keep originals' turned on, in order to make sure the data is actually synced.
-
-I am a hobby photographer, who has been using Lightroom for quite a while. However I want to move to a full mobile workflow, leveraging iCloud Photos Library for cross device sync and the interoperability of cross platform editing tools.
-
-However I am not comfortable storing the only copy of my pictures on a third party cloud provider. Therefore I need a mechanism to sync those files to a local machine that can be backed up using any mechanism.
-
-Additionally, I am going to import pictures from my SLT camera, shot in raw format. Those will take up large amounts of cloud storage, however I do not want to fully remove them, in case they will be necessary in the future. Therefore I need a mechanism to move pictures from the iCloud Photos Library to my local system for 'long term storage', while keeping the most important ones in the iCloud Photos Library for easy access.
-
-### Workflow
-1. Pictures are taken on an iOS device or imported through an iOS device into the iCloud Photos Library
-2. Pictures are sorted into a dedicated album for this event
-3. Unwanted pictures are deleted, best pictures are edited (I'm currently using [Darkroom](https://darkroom.co/) for this)
-4. Pictures are exported/released
-5. Favorite pictures are marked as 'Favorites'
-6. `icloud-photos-sync` tool is run to have all pictures downloaded (or is running constantly in the background)
-7. Folder is marked as archived through `icloud-photos-sync`, which will persist them locally and remove non-favorite photos from the iCloud Photos Library
+I'm also looking for feedback on design, execution or oversights I had, when reverse engineering the API. Use the [discussions platform](https://github.com/steilerDev/icloud-photos-sync/discussions) to provide input on non-issue related topics.

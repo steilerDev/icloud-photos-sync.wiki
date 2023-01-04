@@ -11,7 +11,6 @@ Event lifecycle of Sync Engine class
 - [DIFF](../wiki/lib.sync-engine.constants.EVENTS#diff)
 - [DIFF\_COMPLETED](../wiki/lib.sync-engine.constants.EVENTS#diff_completed)
 - [DONE](../wiki/lib.sync-engine.constants.EVENTS#done)
-- [ERROR](../wiki/lib.sync-engine.constants.EVENTS#error)
 - [FETCH\_N\_LOAD](../wiki/lib.sync-engine.constants.EVENTS#fetch_n_load)
 - [FETCH\_N\_LOAD\_COMPLETED](../wiki/lib.sync-engine.constants.EVENTS#fetch_n_load_completed)
 - [RETRY](../wiki/lib.sync-engine.constants.EVENTS#retry)
@@ -20,6 +19,7 @@ Event lifecycle of Sync Engine class
 - [WRITE\_ALBUMS](../wiki/lib.sync-engine.constants.EVENTS#write_albums)
 - [WRITE\_ALBUMS\_COMPLETED](../wiki/lib.sync-engine.constants.EVENTS#write_albums_completed)
 - [WRITE\_ASSETS](../wiki/lib.sync-engine.constants.EVENTS#write_assets)
+- [WRITE\_ASSETS\_ABORTED](../wiki/lib.sync-engine.constants.EVENTS#write_assets_aborted)
 - [WRITE\_ASSETS\_COMPLETED](../wiki/lib.sync-engine.constants.EVENTS#write_assets_completed)
 - [WRITE\_ASSET\_COMPLETED](../wiki/lib.sync-engine.constants.EVENTS#write_asset_completed)
 - [WRITE\_COMPLETED](../wiki/lib.sync-engine.constants.EVENTS#write_completed)
@@ -32,7 +32,7 @@ Event lifecycle of Sync Engine class
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L8)
+[src/lib/sync-engine/constants.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L8)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:9](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L9)
+[src/lib/sync-engine/constants.ts:9](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L9)
 
 ___
 
@@ -52,17 +52,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L17)
-
-___
-
-### ERROR
-
-• **ERROR** = ``"error"``
-
-#### Defined in
-
-[lib/sync-engine/constants.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L19)
+[src/lib/sync-engine/constants.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L18)
 
 ___
 
@@ -72,7 +62,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L6)
+[src/lib/sync-engine/constants.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L6)
 
 ___
 
@@ -82,7 +72,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:7](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L7)
+[src/lib/sync-engine/constants.ts:7](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L7)
 
 ___
 
@@ -92,7 +82,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L18)
+[src/lib/sync-engine/constants.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L19)
 
 ___
 
@@ -102,7 +92,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:5](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L5)
+[src/lib/sync-engine/constants.ts:5](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L5)
 
 ___
 
@@ -112,7 +102,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L10)
+[src/lib/sync-engine/constants.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L10)
 
 ___
 
@@ -122,7 +112,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L14)
+[src/lib/sync-engine/constants.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L15)
 
 ___
 
@@ -132,7 +122,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L15)
+[src/lib/sync-engine/constants.ts:16](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L16)
 
 ___
 
@@ -142,7 +132,17 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L11)
+[src/lib/sync-engine/constants.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L11)
+
+___
+
+### WRITE\_ASSETS\_ABORTED
+
+• **WRITE\_ASSETS\_ABORTED** = ``"write-assets-aborted"``
+
+#### Defined in
+
+[src/lib/sync-engine/constants.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L12)
 
 ___
 
@@ -152,7 +152,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L13)
+[src/lib/sync-engine/constants.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L14)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L12)
+[src/lib/sync-engine/constants.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L13)
 
 ___
 
@@ -172,4 +172,4 @@ ___
 
 #### Defined in
 
-[lib/sync-engine/constants.ts:16](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/constants.ts#L16)
+[src/lib/sync-engine/constants.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/constants.ts#L17)

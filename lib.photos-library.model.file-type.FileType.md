@@ -37,7 +37,7 @@ Constructs a new FileType
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/file-type.ts#L27)
+[src/lib/photos-library/model/file-type.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L51)
 
 ## Properties
 
@@ -49,7 +49,7 @@ The descriptor, as provided by the backend
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/file-type.ts#L21)
+[src/lib/photos-library/model/file-type.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L45)
 
 ## Methods
 
@@ -73,7 +73,7 @@ True, if the given FileType is equal to this instance
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/file-type.ts#L77)
+[src/lib/photos-library/model/file-type.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L102)
 
 ___
 
@@ -89,13 +89,13 @@ The FileType as a file extension
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/file-type.ts#L68)
+[src/lib/photos-library/model/file-type.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L93)
 
 ___
 
 ### fromAssetType
 
-▸ `Static` **fromAssetType**(`descriptor`): [`FileType`](../wiki/lib.photos-library.model.file-type.FileType)
+▸ `Static` **fromAssetType**(`descriptor`, `ext`): [`FileType`](../wiki/lib.photos-library.model.file-type.FileType)
 
 Creates the file type from the backend
 
@@ -108,6 +108,7 @@ An Error, if the provided descriptor is unknown to the script
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `descriptor` | `string` | The descriptor as provided by the backend |
+| `ext` | `string` | The extension as provided by the encoded filename |
 
 #### Returns
 
@@ -117,7 +118,7 @@ The newly created FileType
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/file-type.ts#L37)
+[src/lib/photos-library/model/file-type.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L62)
 
 ___
 
@@ -145,4 +146,4 @@ The newly created FileType
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/file-type.ts#L51)
+[src/lib/photos-library/model/file-type.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L76)

@@ -10,7 +10,6 @@ Authentication information required to interact with the iCloud Photos backend
 
 - [ownerName](../wiki/lib.icloud.auth.PhotosAccount#ownername)
 - [photosDomain](../wiki/lib.icloud.auth.PhotosAccount#photosdomain)
-- [syncToken](../wiki/lib.icloud.auth.PhotosAccount#synctoken)
 - [zoneName](../wiki/lib.icloud.auth.PhotosAccount#zonename)
 - [zoneType](../wiki/lib.icloud.auth.PhotosAccount#zonetype)
 
@@ -22,7 +21,7 @@ Authentication information required to interact with the iCloud Photos backend
 
 #### Defined in
 
-[lib/icloud/auth.ts:63](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/auth.ts#L63)
+[src/lib/icloud/auth.ts:64](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/auth.ts#L64)
 
 ___
 
@@ -32,17 +31,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/auth.ts:60](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/auth.ts#L60)
-
-___
-
-### syncToken
-
-• `Optional` **syncToken**: `string`
-
-#### Defined in
-
-[lib/icloud/auth.ts:64](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/auth.ts#L64)
+[src/lib/icloud/auth.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/auth.ts#L61)
 
 ___
 
@@ -52,7 +41,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/auth.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/auth.ts#L61)
+[src/lib/icloud/auth.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/auth.ts#L62)
 
 ___
 
@@ -62,4 +51,4 @@ ___
 
 #### Defined in
 
-[lib/icloud/auth.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/auth.ts#L62)
+[src/lib/icloud/auth.ts:63](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/auth.ts#L63)

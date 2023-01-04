@@ -17,7 +17,6 @@ This class represents a photo album within the library
 ### Properties
 
 - [albumName](../wiki/lib.photos-library.model.album.Album#albumname)
-- [albumPath](../wiki/lib.photos-library.model.album.Album#albumpath)
 - [albumType](../wiki/lib.photos-library.model.album.Album#albumtype)
 - [assets](../wiki/lib.photos-library.model.album.Album#assets)
 - [parentAlbumUUID](../wiki/lib.photos-library.model.album.Album#parentalbumuuid)
@@ -25,21 +24,23 @@ This class represents a photo album within the library
 
 ### Methods
 
+- [apply](../wiki/lib.photos-library.model.album.Album#apply)
 - [assetsEqual](../wiki/lib.photos-library.model.album.Album#assetsequal)
 - [equal](../wiki/lib.photos-library.model.album.Album#equal)
 - [getDisplayName](../wiki/lib.photos-library.model.album.Album#getdisplayname)
 - [getSanitizedFilename](../wiki/lib.photos-library.model.album.Album#getsanitizedfilename)
 - [getUUID](../wiki/lib.photos-library.model.album.Album#getuuid)
 - [hasAncestor](../wiki/lib.photos-library.model.album.Album#hasancestor)
-- [unpack](../wiki/lib.photos-library.model.album.Album#unpack)
+- [distanceToRoot](../wiki/lib.photos-library.model.album.Album#distancetoroot)
 - [fromCPL](../wiki/lib.photos-library.model.album.Album#fromcpl)
 - [getRootAlbum](../wiki/lib.photos-library.model.album.Album#getrootalbum)
+- [getStashAlbum](../wiki/lib.photos-library.model.album.Album#getstashalbum)
 
 ## Constructors
 
 ### constructor
 
-• **new Album**(`uuid`, `albumType`, `albumName`, `parentAlbumUUID`, `albumPath?`)
+• **new Album**(`uuid`, `albumType`, `albumName`, `parentAlbumUUID`)
 
 Constructs a new album
 
@@ -50,12 +51,11 @@ Constructs a new album
 | `uuid` | `string` | The UUID of the album |
 | `albumType` | [`AlbumType`](../wiki/lib.photos-library.model.album.AlbumType) | The album type of the album |
 | `albumName` | `string` | The album name of the album |
-| `parentAlbumUUID` | `string` | - |
-| `albumPath?` | `string` | Optionally, the full path to the album on disk |
+| `parentAlbumUUID` | `string` | The UUID of the parent album |
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:58](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L58)
+[src/lib/photos-library/model/album.ts:55](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L55)
 
 ## Properties
 
@@ -67,19 +67,7 @@ The name of this album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L36)
-
-___
-
-### albumPath
-
-• `Optional` **albumPath**: `string`
-
-If this class is loaded from disk, the path will be populated
-
-#### Defined in
-
-[lib/photos-library/model/album.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L40)
+[src/lib/photos-library/model/album.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L38)
 
 ___
 
@@ -91,7 +79,7 @@ Album type of this album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L32)
+[src/lib/photos-library/model/album.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L34)
 
 ___
 
@@ -103,7 +91,7 @@ Assets, where the key is the uuid & the value the filename
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L44)
+[src/lib/photos-library/model/album.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L42)
 
 ___
 
@@ -115,7 +103,7 @@ UUID of parent folder
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L48)
+[src/lib/photos-library/model/album.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L46)
 
 ___
 
@@ -127,9 +115,37 @@ UUID of this album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L28)
+[src/lib/photos-library/model/album.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L30)
 
 ## Methods
+
+### apply
+
+▸ **apply**(`localEntity`): [`Album`](../wiki/lib.photos-library.model.album.Album)
+
+Should only be called on a 'remote' entity. Will apply the local entity's properties to the remote one
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `localEntity` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The local entity |
+
+#### Returns
+
+[`Album`](../wiki/lib.photos-library.model.album.Album)
+
+This object with the applied properties
+
+#### Implementation of
+
+[PEntity](../wiki/lib.photos-library.model.photos-entity.PEntity).[apply](../wiki/lib.photos-library.model.photos-entity.PEntity#apply)
+
+#### Defined in
+
+[src/lib/photos-library/model/album.ts:155](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L155)
+
+___
 
 ### assetsEqual
 
@@ -151,7 +167,7 @@ True, if the assets are equal (order does not matter)
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:135](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L135)
+[src/lib/photos-library/model/album.ts:143](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L143)
 
 ___
 
@@ -169,7 +185,7 @@ ___
 
 `boolean`
 
-True if provided album is equal to this instance (based on UUID, AlbumType, AlbumName, Parent UUID & list of associated assets)
+True if provided album is equal to this instance (based on UUID, AlbumType, AlbumName, Parent UUID & list of associated assets) - In case either of the albumTypes is archived, the list of assets will be ignored
 
 #### Implementation of
 
@@ -177,7 +193,7 @@ True if provided album is equal to this instance (based on UUID, AlbumType, Albu
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:121](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L121)
+[src/lib/photos-library/model/album.ts:124](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L124)
 
 ___
 
@@ -197,7 +213,7 @@ The display name of this album instance
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L71)
+[src/lib/photos-library/model/album.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L67)
 
 ___
 
@@ -213,7 +229,7 @@ A valid filename, that will be used to store the album on disk
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:79](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L79)
+[src/lib/photos-library/model/album.ts:75](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L75)
 
 ___
 
@@ -233,7 +249,7 @@ The UUID of this album instance
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:87](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L87)
+[src/lib/photos-library/model/album.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L83)
 
 ___
 
@@ -247,8 +263,8 @@ Check if a given album is in the chain of ancestors
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `potentialAncestor` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The potential ancesotr for the given album |
-| `fullQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | - |
+| `potentialAncestor` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The potential ancestor for the given album |
+| `fullQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | The full list of albums |
 
 #### Returns
 
@@ -258,29 +274,36 @@ True if potentialAncestor is part of this album's directory tree
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:156](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L156)
+[src/lib/photos-library/model/album.ts:170](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L170)
 
 ___
 
-### unpack
+### distanceToRoot
 
-▸ **unpack**(): [`Album`](../wiki/lib.photos-library.model.album.Album)
+▸ `Static` **distanceToRoot**(`album`, `fullQueue`): `number`
 
-Function to extract a plain Album from the PEntity interface
+Calculates the distance to the root folder in order to compare the album's order.
+
+**`Throws`**
+
+A LibraryError, in case there is no link from the given album to root
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `album` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The album, whose depth needs to be calculated |
+| `fullQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | The list of all albums |
 
 #### Returns
 
-[`Album`](../wiki/lib.photos-library.model.album.Album)
+`number`
 
-- The plain Album object
-
-#### Implementation of
-
-[PEntity](../wiki/lib.photos-library.model.photos-entity.PEntity).[unpack](../wiki/lib.photos-library.model.photos-entity.PEntity#unpack)
+The number of albums between the given album and the root album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:146](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L146)
+[src/lib/photos-library/model/album.ts:197](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L197)
 
 ___
 
@@ -304,28 +327,40 @@ An Album based on the CPL object
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:96](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L96)
+[src/lib/photos-library/model/album.ts:92](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L92)
 
 ___
 
 ### getRootAlbum
 
-▸ `Static` **getRootAlbum**(`photoDataDir`): [`Album`](../wiki/lib.photos-library.model.album.Album)
+▸ `Static` **getRootAlbum**(): [`Album`](../wiki/lib.photos-library.model.album.Album)
 
-Creates a dummy album that is used to load all other albums from disk
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `photoDataDir` | `string` | The folder path of all albums |
+Creates a dummy root album that is used to load all other albums from disk
 
 #### Returns
 
 [`Album`](../wiki/lib.photos-library.model.album.Album)
 
-The dummy album
+The dummy root album
 
 #### Defined in
 
-[lib/photos-library/model/album.ts:112](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/album.ts#L112)
+[src/lib/photos-library/model/album.ts:107](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L107)
+
+___
+
+### getStashAlbum
+
+▸ `Static` **getStashAlbum**(): [`Album`](../wiki/lib.photos-library.model.album.Album)
+
+Creates a dummy stash album tat is used to load all albums currently within the stash album
+
+#### Returns
+
+[`Album`](../wiki/lib.photos-library.model.album.Album)
+
+The dummy stash album
+
+#### Defined in
+
+[src/lib/photos-library/model/album.ts:115](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L115)

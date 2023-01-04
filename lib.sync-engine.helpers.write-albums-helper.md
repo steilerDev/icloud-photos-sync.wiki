@@ -5,10 +5,8 @@
 ### Functions
 
 - [addAlbum](../wiki/lib.sync-engine.helpers.write-albums-helper#addalbum)
-- [deleteAlbum](../wiki/lib.sync-engine.helpers.write-albums-helper#deletealbum)
-- [findAlbum](../wiki/lib.sync-engine.helpers.write-albums-helper#findalbum)
-- [findAlbumInPath](../wiki/lib.sync-engine.helpers.write-albums-helper#findalbuminpath)
-- [queueIsSorted](../wiki/lib.sync-engine.helpers.write-albums-helper#queueissorted)
+- [compareQueueElements](../wiki/lib.sync-engine.helpers.write-albums-helper#comparequeueelements)
+- [removeAlbum](../wiki/lib.sync-engine.helpers.write-albums-helper#removealbum)
 - [sortQueue](../wiki/lib.sync-engine.helpers.write-albums-helper#sortqueue)
 - [writeAlbums](../wiki/lib.sync-engine.helpers.write-albums-helper#writealbums)
 
@@ -36,13 +34,39 @@ Writes the data structure of an album to disk. This includes:
 
 #### Defined in
 
-[lib/sync-engine/helpers/write-albums-helper.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-albums-helper.ts#L38)
+[src/lib/sync-engine/helpers/write-albums-helper.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L39)
 
 ___
 
-### deleteAlbum
+### compareQueueElements
 
-▸ **deleteAlbum**(`this`, `album`): `void`
+▸ **compareQueueElements**(`fullQueue`, `a`, `b`): `number`
+
+Compares two queue elements, based on the specification of compareFn of Array.sort
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `fullQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | The full queue necessary to check for ancestors |
+| `a` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The first element |
+| `b` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The second element |
+
+#### Returns
+
+`number`
+
+- Returns a negative value if the first element is less than the second element, zero if they're equal, and a positive value otherwise.
+
+#### Defined in
+
+[src/lib/sync-engine/helpers/write-albums-helper.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L102)
+
+___
+
+### removeAlbum
+
+▸ **removeAlbum**(`this`, `album`): `void`
 
 This will delete an album from disk and remove all associated symlinks
 Deletion will only happen if the album is 'empty'. This means it only contains symlinks or 'safe' files. Any other folder or file will result in the folder not being deleted.
@@ -60,84 +84,7 @@ Deletion will only happen if the album is 'empty'. This means it only contains s
 
 #### Defined in
 
-[lib/sync-engine/helpers/write-albums-helper.ts:89](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-albums-helper.ts#L89)
-
-___
-
-### findAlbum
-
-▸ **findAlbum**(`this`, `albumUUID`): `string`
-
-Finds a given album within the photoDataDir
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `albumUUID` | `string` | The UUID of the album |
-
-#### Returns
-
-`string`
-
-The full path to the album, or the empty string, if the album was not found
-
-#### Defined in
-
-[lib/sync-engine/helpers/write-albums-helper.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-albums-helper.ts#L116)
-
-___
-
-### findAlbumInPath
-
-▸ **findAlbumInPath**(`this`, `albumUUID`, `rootPath`): `string`
-
-Finds a given album in a given path (as long as it is within the directory tree)
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `albumUUID` | `string` | The UUID of the album |
-| `rootPath` | `string` | The path in which the album should be searched |
-
-#### Returns
-
-`string`
-
-The path to the album, relative to the provided path, or the empty string if the album could not be found, or the full path including photoDataDir, if _rootPath was undefined
-
-#### Defined in
-
-[lib/sync-engine/helpers/write-albums-helper.ts:128](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-albums-helper.ts#L128)
-
-___
-
-### queueIsSorted
-
-▸ **queueIsSorted**(`this`, `albumQueue`): `boolean`
-
-This function checks, if the provided album queue is 'in order'
-Order is defined as follows: For every album in the array, its parent's index is always smaller than the index of the album (parent is 'in front' of all of its children)
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `albumQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | The album queue to check |
-
-#### Returns
-
-`boolean`
-
-True if for every album in the array, its parent's index is always smaller than the index of the album (parent is 'in front' of all of its children)
-
-#### Defined in
-
-[lib/sync-engine/helpers/write-albums-helper.ts:202](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-albums-helper.ts#L202)
+[src/lib/sync-engine/helpers/write-albums-helper.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L65)
 
 ___
 
@@ -145,15 +92,15 @@ ___
 
 ▸ **sortQueue**(`this`, `unsortedQueue`): [`Album`](../wiki/lib.photos-library.model.album.Album)[]
 
-This function will sort a given queue
-Order is defined as follows: For every album in the array, its parent's index is never bigger than the index of the album (parent is 'in front' of all of its children)
+This function will sort a given queue. The sort is performed on a copy of the array, referencing the same objects.
+Order is defined as follows: For every album in the array, its parent's index (if exists) is always smaller than the index of the album (parent is 'in front' of all of its children)
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `unsortedQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | The unsorted queue |
+| `unsortedQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | The unsorted queue. |
 
 #### Returns
 
@@ -163,7 +110,7 @@ A sorted queue
 
 #### Defined in
 
-[lib/sync-engine/helpers/write-albums-helper.ts:175](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-albums-helper.ts#L175)
+[src/lib/sync-engine/helpers/write-albums-helper.ts:91](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L91)
 
 ___
 
@@ -188,4 +135,4 @@ A promise that settles, once all album changes have been written to disk
 
 #### Defined in
 
-[lib/sync-engine/helpers/write-albums-helper.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-albums-helper.ts#L13)
+[src/lib/sync-engine/helpers/write-albums-helper.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L12)

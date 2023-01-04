@@ -29,7 +29,7 @@ Hard coded client id, extracted from previous requests
 
 #### Defined in
 
-[lib/icloud/constants.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L8)
+[src/lib/icloud/constants.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L8)
 
 ___
 
@@ -41,7 +41,7 @@ Client information shared with the iCloud backend
 
 #### Defined in
 
-[lib/icloud/constants.ts:16](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L16)
+[src/lib/icloud/constants.ts:16](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L16)
 
 ___
 
@@ -71,7 +71,7 @@ Header used for authentication flow
 
 #### Defined in
 
-[lib/icloud/constants.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L27)
+[src/lib/icloud/constants.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L27)
 
 ___
 
@@ -92,7 +92,7 @@ Default header for most iCloud requests
 
 #### Defined in
 
-[lib/icloud/constants.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L46)
+[src/lib/icloud/constants.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L46)
 
 ___
 
@@ -106,10 +106,12 @@ List of endpoints, required by the iCloud class
 
 | Name | Type |
 | :------ | :------ |
-| `AUTH` | { `BASE`: `string` ; `PATH`: { `MFA`: `string` ; `SIGNIN`: `string` ; `TRUST`: `string`  }  } |
+| `AUTH` | { `BASE`: `string` ; `PATH`: { `MFA`: { `DEVICE`: `string` ; `PHONE`: `string`  } ; `SIGNIN`: `string` ; `TRUST`: `string`  }  } |
 | `AUTH.BASE` | `string` |
-| `AUTH.PATH` | { `MFA`: `string` ; `SIGNIN`: `string` ; `TRUST`: `string`  } |
-| `AUTH.PATH.MFA` | `string` |
+| `AUTH.PATH` | { `MFA`: { `DEVICE`: `string` ; `PHONE`: `string`  } ; `SIGNIN`: `string` ; `TRUST`: `string`  } |
+| `AUTH.PATH.MFA` | { `DEVICE`: `string` ; `PHONE`: `string`  } |
+| `AUTH.PATH.MFA.DEVICE` | `string` |
+| `AUTH.PATH.MFA.PHONE` | `string` |
 | `AUTH.PATH.SIGNIN` | `string` |
 | `AUTH.PATH.TRUST` | `string` |
 | `SETUP` | { `BASE`: `string` ; `PATH`: { `ACCOUNT`: `string`  }  } |
@@ -119,7 +121,7 @@ List of endpoints, required by the iCloud class
 
 #### Defined in
 
-[lib/icloud/constants.ts:80](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L80)
+[src/lib/icloud/constants.ts:81](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L81)
 
 ___
 
@@ -129,7 +131,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/constants.ts:111](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L111)
+[src/lib/icloud/constants.ts:118](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L118)
 
 ___
 
@@ -141,7 +143,7 @@ Filename of persistent trust token file
 
 #### Defined in
 
-[lib/icloud/constants.ts:110](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L110)
+[src/lib/icloud/constants.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L117)
 
 ___
 
@@ -155,14 +157,17 @@ Pre-composing URLs, required by iCloud class
 
 | Name | Type |
 | :------ | :------ |
-| `MFA` | `string` |
+| `MFA_DEVICE` | `string` |
+| `MFA_DEVICE_ENTER` | `string` |
+| `MFA_PHONE` | `string` |
+| `MFA_PHONE_ENTER` | `string` |
 | `SETUP` | `string` |
 | `SIGNIN` | `string` |
 | `TRUST` | `string` |
 
 #### Defined in
 
-[lib/icloud/constants.ts:100](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L100)
+[src/lib/icloud/constants.ts:104](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L104)
 
 ___
 
@@ -174,4 +179,4 @@ User Agent this CLI is using. Emulating a Firefox Browser
 
 #### Defined in
 
-[lib/icloud/constants.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L12)
+[src/lib/icloud/constants.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L12)

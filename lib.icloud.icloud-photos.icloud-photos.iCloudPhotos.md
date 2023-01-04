@@ -19,17 +19,21 @@ This class holds connection and state with the iCloud Photos Backend and provide
 ### Properties
 
 - [auth](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#auth)
+- [axios](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#axios)
 - [logger](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#logger)
+- [ready](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#ready)
 
 ### Methods
 
 - [checkingIndexingStatus](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#checkingindexingstatus)
+- [deleteAssets](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#deleteassets)
 - [downloadAsset](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#downloadasset)
 - [fetchAlbumRecords](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#fetchalbumrecords)
 - [fetchAllAlbumRecords](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#fetchallalbumrecords)
 - [fetchAllPictureRecords](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#fetchallpicturerecords)
+- [getReady](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#getready)
 - [getServiceEndpoint](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#getserviceendpoint)
-- [performPromiseQuery](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#performpromisequery)
+- [performOperation](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#performoperation)
 - [performQuery](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#performquery)
 - [setup](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos#setup)
 
@@ -53,7 +57,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L30)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L42)
 
 ## Properties
 
@@ -65,7 +69,19 @@ Cookie required to authenticate against the iCloud Services
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L24)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L26)
+
+___
+
+### axios
+
+• **axios**: `AxiosInstance`
+
+Local axios instance to handle network requests
+
+#### Defined in
+
+[src/lib/icloud/icloud-photos/icloud-photos.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L31)
 
 ___
 
@@ -77,24 +93,60 @@ Default logger for this class
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L19)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L21)
+
+___
+
+### ready
+
+• **ready**: `Promise`<`void`\>
+
+A promise that will resolve, once the object is ready or reject, in case there is an error
+
+#### Defined in
+
+[src/lib/icloud/icloud-photos/icloud-photos.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L36)
 
 ## Methods
 
 ### checkingIndexingStatus
 
-▸ **checkingIndexingStatus**(): `void`
+▸ **checkingIndexingStatus**(): `Promise`<`void`\>
 
 Checking indexing state of photos service (sync should only safely be performed, after indexing is completed)
 Will emit READY, INDEX_IN_PROGRESS or ERROR
 
 #### Returns
 
-`void`
+`Promise`<`void`\>
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L77)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:111](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L111)
+
+___
+
+### deleteAssets
+
+▸ **deleteAssets**(`recordNames`): `Promise`<`void`\>
+
+Deletes the records in the remote library
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `recordNames` | `string`[] | A list of record names that need to be deleted |
+
+#### Returns
+
+`Promise`<`void`\>
+
+A Promise, that fulfils once the operation has been performed
+
+#### Defined in
+
+[src/lib/icloud/icloud-photos/icloud-photos.ts:467](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L467)
 
 ___
 
@@ -118,7 +170,7 @@ A promise, that -once resolved-, contains the Axios response
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:404](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L404)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:448](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L448)
 
 ___
 
@@ -142,7 +194,7 @@ An array of folder and album records. Unwanted folders and folder types are filt
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:216](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L216)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:271](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L271)
 
 ___
 
@@ -161,7 +213,7 @@ Since we are requesting them based on parent folder and are starting from the ro
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:185](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L185)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:240](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L240)
 
 ___
 
@@ -185,7 +237,23 @@ An array of CPLMaster and CPLAsset records
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:274](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L274)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:329](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L329)
+
+___
+
+### getReady
+
+▸ **getReady**(): `Promise`<`void`\>
+
+#### Returns
+
+`Promise`<`void`\>
+
+- A promise, that will resolve once this objects emits 'READY' or reject if it emits 'ERROR'
+
+#### Defined in
+
+[src/lib/icloud/icloud-photos/icloud-photos.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L57)
 
 ___
 
@@ -205,15 +273,43 @@ Builds the full service endpoint URL based on currently assigned iCP domain
 
 `string`
 
+The full URL to the current active service endpoint
+
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L40)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L69)
 
 ___
 
-### performPromiseQuery
+### performOperation
 
-▸ **performPromiseQuery**(`recordType`, `filterBy?`, `resultsLimit?`, `desiredKeys?`): `Promise`<`any`[]\>
+▸ **performOperation**(`operationType`, `fields`, `recordNames`): `Promise`<`any`[]\>
+
+Performs a single operation with the iCloud Backend
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `operationType` | `string` | The type of operation, that should be performed |
+| `fields` | `any` | The fields to be altered |
+| `recordNames` | `string`[] | The list of recordNames of the asset the operation should be performed on |
+
+#### Returns
+
+`Promise`<`any`[]\>
+
+An array of records that have been altered
+
+#### Defined in
+
+[src/lib/icloud/icloud-photos/icloud-photos.ts:196](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L196)
+
+___
+
+### performQuery
+
+▸ **performQuery**(`recordType`, `filterBy?`, `resultsLimit?`, `desiredKeys?`): `Promise`<`any`[]\>
 
 Performs a query against the iCloud Photos Service
 
@@ -234,44 +330,23 @@ An array of records as returned by the backend
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:137](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L137)
-
-___
-
-### performQuery
-
-▸ **performQuery**(`recordType`, `callback`): `void`
-
-Performs an arbitrary iCloud Photos Query
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `recordType` | `string` | The recordType requested in the query |
-| `callback` | (`res`: `AxiosResponse`<`any`, `any`\>) => `void` | A callback, executed upon sucessfull execution of the query |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[lib/icloud/icloud-photos/icloud-photos.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L102)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:147](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L147)
 
 ___
 
 ### setup
 
-▸ **setup**(): `void`
+▸ **setup**(): `Promise`<`void`\>
 
 Starting iCloud Photos service, acquiring all necessary account information stored in iCloudAuth.iCloudPhotosAccount
 Will emit SETUP_COMPLETE or ERROR
 
 #### Returns
 
-`void`
+`Promise`<`void`\>
+
+A promise, that will resolve once the service is available or reject in case of an error
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/icloud-photos.ts#L48)
+[src/lib/icloud/icloud-photos/icloud-photos.ts:82](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L82)

@@ -19,18 +19,42 @@ A common interface across Albums & Assets in order to re-use some code snippets
 
 ### Methods
 
+- [apply](../wiki/lib.photos-library.model.photos-entity.PEntity#apply)
 - [equal](../wiki/lib.photos-library.model.photos-entity.PEntity#equal)
 - [getDisplayName](../wiki/lib.photos-library.model.photos-entity.PEntity#getdisplayname)
 - [getUUID](../wiki/lib.photos-library.model.photos-entity.PEntity#getuuid)
-- [unpack](../wiki/lib.photos-library.model.photos-entity.PEntity#unpack)
 
 ## Methods
+
+### apply
+
+▸ **apply**(`localEntity`): `T`
+
+Applies properties of the local entity to this remote entity
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `localEntity` | `T` | The local entity's properties to be applied |
+
+#### Returns
+
+`T`
+
+This object for convenient
+
+#### Defined in
+
+[src/lib/photos-library/model/photos-entity.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/photos-entity.ts#L25)
+
+___
 
 ### equal
 
 ▸ **equal**(`entity`): `boolean`
 
-Compares this instance with a given enity
+Compares this instance with a given entity
 
 #### Parameters
 
@@ -42,11 +66,11 @@ Compares this instance with a given enity
 
 `boolean`
 
-True, if both enities are equal
+True, if both entities are equal
 
 #### Defined in
 
-[lib/photos-library/model/photos-entity.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L18)
+[src/lib/photos-library/model/photos-entity.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/photos-entity.ts#L18)
 
 ___
 
@@ -54,7 +78,7 @@ ___
 
 ▸ **getDisplayName**(): `string`
 
-Return the display name of this enity
+Return the display name of this entity
 
 #### Returns
 
@@ -62,7 +86,7 @@ Return the display name of this enity
 
 #### Defined in
 
-[lib/photos-library/model/photos-entity.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L12)
+[src/lib/photos-library/model/photos-entity.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/photos-entity.ts#L12)
 
 ___
 
@@ -78,20 +102,4 @@ Returns the UUID of this entity
 
 #### Defined in
 
-[lib/photos-library/model/photos-entity.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L8)
-
-___
-
-### unpack
-
-▸ **unpack**(): `T`
-
-Returns the object as the underlying type
-
-#### Returns
-
-`T`
-
-#### Defined in
-
-[lib/photos-library/model/photos-entity.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L22)
+[src/lib/photos-library/model/photos-entity.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/photos-entity.ts#L8)

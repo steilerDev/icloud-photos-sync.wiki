@@ -4,7 +4,6 @@
 
 ### Variables
 
-- [DESIRED\_KEYS](../wiki/lib.icloud.icloud-photos.query-builder#desired_keys)
 - [QUERY\_KEYS](../wiki/lib.icloud.icloud-photos.query-builder#query_keys)
 - [RECORD\_TYPES](../wiki/lib.icloud.icloud-photos.query-builder#record_types)
 
@@ -12,43 +11,11 @@
 
 - [getDirectionFilterForDirection](../wiki/lib.icloud.icloud-photos.query-builder#getdirectionfilterfordirection)
 - [getIndexCountFilter](../wiki/lib.icloud.icloud-photos.query-builder#getindexcountfilter)
-- [getParentFilterforParentId](../wiki/lib.icloud.icloud-photos.query-builder#getparentfilterforparentid)
+- [getIsDeletedField](../wiki/lib.icloud.icloud-photos.query-builder#getisdeletedfield)
+- [getParentFilterForParentId](../wiki/lib.icloud.icloud-photos.query-builder#getparentfilterforparentid)
 - [getStartRankFilterForStartRank](../wiki/lib.icloud.icloud-photos.query-builder#getstartrankfilterforstartrank)
 
 ## Variables
-
-### DESIRED\_KEYS
-
-• `Const` **DESIRED\_KEYS**: `Object`
-
-All relevant desired keys as provided to the backend
-
-#### Type declaration
-
-| Name | Type |
-| :------ | :------ |
-| `ADJUSTMENT_TYPE` | `string` |
-| `ALBUM_TYPE` | `string` |
-| `ENCODED_ALBUM_NAME` | `string` |
-| `ENCODED_FILE_NAME` | `string` |
-| `FAVORITE` | `string` |
-| `IS_DELETED` | `string` |
-| `IS_HIDDEN` | `string` |
-| `JPEG_RESOURCE` | `string` |
-| `JPEG_RESOURCE_FILE_TYPE` | `string` |
-| `MASTER_REF` | `string` |
-| `ORIGINAL_RESOURCE` | `string` |
-| `ORIGINAL_RESOURCE_FILE_TYPE` | `string` |
-| `PARENT_ID` | `string` |
-| `RECORD_NAME` | `string` |
-| `VIDEO_RESOURCE` | `string` |
-| `VIDEO_RESOURCE_FILE_TYPE` | `string` |
-
-#### Defined in
-
-[lib/icloud/icloud-photos/query-builder.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-builder.ts#L22)
-
-___
 
 ### QUERY\_KEYS
 
@@ -58,7 +25,7 @@ Desired keys, requested in queries in order for this application to be functioni
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-builder.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-builder.ts#L45)
+[src/lib/icloud/icloud-photos/query-builder.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-builder.ts#L41)
 
 ___
 
@@ -83,7 +50,7 @@ All relevant record types for this application
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-builder.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-builder.ts#L8)
+[src/lib/icloud/icloud-photos/query-builder.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-builder.ts#L8)
 
 ## Functions
 
@@ -107,7 +74,7 @@ The filter required to perform a query
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-builder.ts:82](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-builder.ts#L82)
+[src/lib/icloud/icloud-photos/query-builder.ts:78](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-builder.ts#L78)
 
 ___
 
@@ -131,13 +98,37 @@ The filter object
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-builder.ts:114](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-builder.ts#L114)
+[src/lib/icloud/icloud-photos/query-builder.ts:110](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-builder.ts#L110)
 
 ___
 
-### getParentFilterforParentId
+### getIsDeletedField
 
-▸ **getParentFilterforParentId**(`parentId`): `any`
+▸ **getIsDeletedField**(`value?`): `any`
+
+Creates the operations field for isDeleted
+
+#### Parameters
+
+| Name | Type | Default value |
+| :------ | :------ | :------ |
+| `value` | `number` | `1` |
+
+#### Returns
+
+`any`
+
+The formatted field
+
+#### Defined in
+
+[src/lib/icloud/icloud-photos/query-builder.ts:137](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-builder.ts#L137)
+
+___
+
+### getParentFilterForParentId
+
+▸ **getParentFilterForParentId**(`parentId`): `any`
 
 Builds a filter, that reduce the query based on the parentId
 
@@ -155,7 +146,7 @@ The filter required to perform a query
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-builder.ts:66](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-builder.ts#L66)
+[src/lib/icloud/icloud-photos/query-builder.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-builder.ts#L62)
 
 ___
 
@@ -179,4 +170,4 @@ The filter object
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-builder.ts:98](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/query-builder.ts#L98)
+[src/lib/icloud/icloud-photos/query-builder.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-builder.ts#L94)

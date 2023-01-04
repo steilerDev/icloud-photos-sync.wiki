@@ -9,7 +9,6 @@ Event lifecycle of iCloud-Photos class
 ### Enumeration Members
 
 - [ERROR](../wiki/lib.icloud.icloud-photos.constants.EVENTS#error)
-- [INDEX\_IN\_PROGRESS](../wiki/lib.icloud.icloud-photos.constants.EVENTS#index_in_progress)
 - [READY](../wiki/lib.icloud.icloud-photos.constants.EVENTS#ready)
 - [SETUP\_COMPLETE](../wiki/lib.icloud.icloud-photos.constants.EVENTS#setup_complete)
 
@@ -21,17 +20,7 @@ Event lifecycle of iCloud-Photos class
 
 #### Defined in
 
-[lib/icloud/icloud-photos/constants.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/constants.ts#L12)
-
-___
-
-### INDEX\_IN\_PROGRESS
-
-• **INDEX\_IN\_PROGRESS** = ``"index_in_progress"``
-
-#### Defined in
-
-[lib/icloud/icloud-photos/constants.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/constants.ts#L10)
+[src/lib/icloud/icloud-photos/constants.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/constants.ts#L11)
 
 ___
 
@@ -41,7 +30,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/icloud-photos/constants.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/constants.ts#L11)
+[src/lib/icloud/icloud-photos/constants.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/constants.ts#L10)
 
 ___
 
@@ -51,4 +40,4 @@ ___
 
 #### Defined in
 
-[lib/icloud/icloud-photos/constants.ts:9](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/icloud-photos/constants.ts#L9)
+[src/lib/icloud/icloud-photos/constants.ts:9](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/constants.ts#L9)

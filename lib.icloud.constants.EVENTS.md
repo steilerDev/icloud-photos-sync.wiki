@@ -15,6 +15,7 @@ Events lifecycle of the iCloud class
 - [MFA\_RECEIVED](../wiki/lib.icloud.constants.EVENTS#mfa_received)
 - [MFA\_REQUIRED](../wiki/lib.icloud.constants.EVENTS#mfa_required)
 - [READY](../wiki/lib.icloud.constants.EVENTS#ready)
+- [TOKEN](../wiki/lib.icloud.constants.EVENTS#token)
 - [TRUSTED](../wiki/lib.icloud.constants.EVENTS#trusted)
 
 ## Enumeration Members
@@ -25,7 +26,7 @@ Events lifecycle of the iCloud class
 
 #### Defined in
 
-[lib/icloud/constants.ts:72](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L72)
+[src/lib/icloud/constants.ts:72](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L72)
 
 ___
 
@@ -35,7 +36,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/constants.ts:70](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L70)
+[src/lib/icloud/constants.ts:70](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L70)
 
 ___
 
@@ -45,7 +46,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/constants.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L67)
+[src/lib/icloud/constants.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L67)
 
 ___
 
@@ -55,7 +56,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/constants.ts:74](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L74)
+[src/lib/icloud/constants.ts:74](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L74)
 
 ___
 
@@ -65,7 +66,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/constants.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L69)
+[src/lib/icloud/constants.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L69)
 
 ___
 
@@ -75,7 +76,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/constants.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L68)
+[src/lib/icloud/constants.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L68)
 
 ___
 
@@ -85,7 +86,17 @@ ___
 
 #### Defined in
 
-[lib/icloud/constants.ts:73](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L73)
+[src/lib/icloud/constants.ts:73](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L73)
+
+___
+
+### TOKEN
+
+• **TOKEN** = ``"token"``
+
+#### Defined in
+
+[src/lib/icloud/constants.ts:75](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L75)
 
 ___
 
@@ -95,4 +106,4 @@ ___
 
 #### Defined in
 
-[lib/icloud/constants.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/icloud/constants.ts#L71)
+[src/lib/icloud/constants.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/constants.ts#L71)

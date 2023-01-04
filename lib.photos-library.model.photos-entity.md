@@ -31,7 +31,7 @@ A list of entities, keyed by their 'getUUID' function
 
 #### Defined in
 
-[lib/photos-library/model/photos-entity.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L28)
+[src/lib/photos-library/model/photos-entity.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/photos-entity.ts#L31)
 
 ___
 
@@ -49,4 +49,4 @@ A list of entities that need to be added, removed or kept as part of the sync
 
 #### Defined in
 
-[lib/photos-library/model/photos-entity.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/photos-entity.ts#L35)
+[src/lib/photos-library/model/photos-entity.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/photos-entity.ts#L38)

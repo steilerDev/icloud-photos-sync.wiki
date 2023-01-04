@@ -5,8 +5,7 @@
 ### Functions
 
 - [addAsset](../wiki/lib.sync-engine.helpers.write-assets-helpers#addasset)
-- [deleteAsset](../wiki/lib.sync-engine.helpers.write-assets-helpers#deleteasset)
-- [verifyAsset](../wiki/lib.sync-engine.helpers.write-assets-helpers#verifyasset)
+- [removeAsset](../wiki/lib.sync-engine.helpers.write-assets-helpers#removeasset)
 - [writeAssets](../wiki/lib.sync-engine.helpers.write-assets-helpers#writeassets)
 
 ## Functions
@@ -28,17 +27,17 @@ Downloads and stores a given asset, unless file is already present on disk
 
 `Promise`<`void`\>
 
-A promise that resolves, once the file has been sucesfully written to disk
+A promise that resolves, once the file has been successfully written to disk
 
 #### Defined in
 
-[lib/sync-engine/helpers/write-assets-helpers.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-assets-helpers.ts#L33)
+[src/lib/sync-engine/helpers/write-assets-helpers.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-assets-helpers.ts#L30)
 
 ___
 
-### deleteAsset
+### removeAsset
 
-▸ **deleteAsset**(`this`, `asset`): `Promise`<`void`\>
+▸ **removeAsset**(`this`, `asset`): `Promise`<`void`\>
 
 Deletes a given asset
 
@@ -57,38 +56,13 @@ A promise that resolves, once the file has been deleted
 
 #### Defined in
 
-[lib/sync-engine/helpers/write-assets-helpers.ts:63](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-assets-helpers.ts#L63)
-
-___
-
-### verifyAsset
-
-▸ **verifyAsset**(`this`, `asset`): `boolean`
-
-Verifies if a given Asset object is present on disk
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `asset` | [`Asset`](../wiki/lib.photos-library.model.asset.Asset) | The asset to verify |
-
-#### Returns
-
-`boolean`
-
-True, if the Asset object is present on disk
-
-#### Defined in
-
-[lib/sync-engine/helpers/write-assets-helpers.ts:74](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-assets-helpers.ts#L74)
+[src/lib/sync-engine/helpers/write-assets-helpers.ts:49](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-assets-helpers.ts#L49)
 
 ___
 
 ### writeAssets
 
-▸ **writeAssets**(`this`, `processingQueue`): `Promise`<`void`[]\>
+▸ **writeAssets**(`this`, `processingQueue`): `Promise`<`void`\>
 
 Writes the asset changes defined in the processing queue to to disk (by downloading the asset or deleting it)
 
@@ -101,10 +75,10 @@ Writes the asset changes defined in the processing queue to to disk (by download
 
 #### Returns
 
-`Promise`<`void`[]\>
+`Promise`<`void`\>
 
 A promise that settles, once all asset changes have been written to disk
 
 #### Defined in
 
-[lib/sync-engine/helpers/write-assets-helpers.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/sync-engine/helpers/write-assets-helpers.ts#L15)
+[src/lib/sync-engine/helpers/write-assets-helpers.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-assets-helpers.ts#L12)

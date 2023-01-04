@@ -9,6 +9,7 @@ Representing the possible asset types
 ### Enumeration Members
 
 - [EDIT](../wiki/lib.photos-library.model.asset.AssetType#edit)
+- [LIVE](../wiki/lib.photos-library.model.asset.AssetType#live)
 - [ORIG](../wiki/lib.photos-library.model.asset.AssetType#orig)
 
 ## Enumeration Members
@@ -21,7 +22,19 @@ Shows that this is the latest edit
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/asset.ts#L18)
+[src/lib/photos-library/model/asset.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/asset.ts#L18)
+
+___
+
+### LIVE
+
+• **LIVE** = ``2``
+
+Shows that this is a live photo
+
+#### Defined in
+
+[src/lib/photos-library/model/asset.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/asset.ts#L22)
 
 ___
 
@@ -33,4 +46,4 @@ Shows that this is the original file
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/2552339/rootfs/opt/icloud-photos-sync/src/lib/photos-library/model/asset.ts#L14)
+[src/lib/photos-library/model/asset.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/asset.ts#L14)
