@@ -29,4 +29,4 @@ Key: Asset.getAssetFilename, Value: Asset.getPrettyFilename
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/album.ts#L19)
+[src/lib/photos-library/model/album.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/album.ts#L19)

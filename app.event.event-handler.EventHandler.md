@@ -35,4 +35,4 @@ Registers listeners to act on the provided events
 
 #### Defined in
 
-[src/app/event/event-handler.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/app/event/event-handler.ts#L11)
+[src/app/event/event-handler.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/event/event-handler.ts#L11)

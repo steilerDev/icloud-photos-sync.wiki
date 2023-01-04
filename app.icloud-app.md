@@ -26,4 +26,4 @@ Filename for library lock file located in DATA_DIR
 
 #### Defined in
 
-[src/app/icloud-app.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/app/icloud-app.ts#L21)
+[src/app/icloud-app.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/icloud-app.ts#L21)

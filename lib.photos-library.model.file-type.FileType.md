@@ -37,7 +37,7 @@ Constructs a new FileType
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L51)
+[src/lib/photos-library/model/file-type.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/file-type.ts#L51)
 
 ## Properties
 
@@ -49,7 +49,7 @@ The descriptor, as provided by the backend
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L45)
+[src/lib/photos-library/model/file-type.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/file-type.ts#L45)
 
 ## Methods
 
@@ -73,7 +73,7 @@ True, if the given FileType is equal to this instance
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L102)
+[src/lib/photos-library/model/file-type.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/file-type.ts#L102)
 
 ___
 
@@ -89,7 +89,7 @@ The FileType as a file extension
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L93)
+[src/lib/photos-library/model/file-type.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/file-type.ts#L93)
 
 ___
 
@@ -118,7 +118,7 @@ The newly created FileType
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L62)
+[src/lib/photos-library/model/file-type.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/file-type.ts#L62)
 
 ___
 
@@ -146,4 +146,4 @@ The newly created FileType
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/model/file-type.ts#L76)
+[src/lib/photos-library/model/file-type.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/model/file-type.ts#L76)

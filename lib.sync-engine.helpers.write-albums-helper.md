@@ -34,7 +34,7 @@ Writes the data structure of an album to disk. This includes:
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/write-albums-helper.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L39)
+[src/lib/sync-engine/helpers/write-albums-helper.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L39)
 
 ___
 
@@ -60,7 +60,7 @@ Compares two queue elements, based on the specification of compareFn of Array.so
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/write-albums-helper.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L102)
+[src/lib/sync-engine/helpers/write-albums-helper.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L102)
 
 ___
 
@@ -84,7 +84,7 @@ Deletion will only happen if the album is 'empty'. This means it only contains s
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/write-albums-helper.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L65)
+[src/lib/sync-engine/helpers/write-albums-helper.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L65)
 
 ___
 
@@ -110,7 +110,7 @@ A sorted queue
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/write-albums-helper.ts:91](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L91)
+[src/lib/sync-engine/helpers/write-albums-helper.ts:91](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L91)
 
 ___
 
@@ -135,4 +135,4 @@ A promise that settles, once all album changes have been written to disk
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/write-albums-helper.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L12)
+[src/lib/sync-engine/helpers/write-albums-helper.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/sync-engine/helpers/write-albums-helper.ts#L12)

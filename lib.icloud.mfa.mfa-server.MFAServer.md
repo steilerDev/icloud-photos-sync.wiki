@@ -53,7 +53,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L39)
+[src/lib/icloud/mfa/mfa-server.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L39)
 
 ## Properties
 
@@ -65,7 +65,7 @@ Default logger for this class
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L18)
+[src/lib/icloud/mfa/mfa-server.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L18)
 
 ___
 
@@ -77,7 +77,7 @@ Holds the MFA method used for this server
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L33)
+[src/lib/icloud/mfa/mfa-server.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L33)
 
 ___
 
@@ -89,7 +89,7 @@ Port to start server on
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L28)
+[src/lib/icloud/mfa/mfa-server.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L28)
 
 ___
 
@@ -101,7 +101,7 @@ The server object
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L23)
+[src/lib/icloud/mfa/mfa-server.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L23)
 
 ## Methods
 
@@ -124,7 +124,7 @@ This function will handle requests send to the MFA Code Input Endpoint
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L94)
+[src/lib/icloud/mfa/mfa-server.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L94)
 
 ___
 
@@ -147,7 +147,7 @@ This function will handle the request send to the MFA Code Resend Endpoint
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:113](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L113)
+[src/lib/icloud/mfa/mfa-server.ts:113](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L113)
 
 ___
 
@@ -170,7 +170,7 @@ Handles incoming http requests
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L67)
+[src/lib/icloud/mfa/mfa-server.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L67)
 
 ___
 
@@ -194,7 +194,7 @@ This function will send a response, based on its input variables
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:141](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L141)
+[src/lib/icloud/mfa/mfa-server.ts:141](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L141)
 
 ___
 
@@ -210,7 +210,7 @@ Starts the server and listens for incoming requests to perform MFA actions
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L53)
+[src/lib/icloud/mfa/mfa-server.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L53)
 
 ___
 
@@ -226,4 +226,4 @@ Stops the server
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:149](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/mfa/mfa-server.ts#L149)
+[src/lib/icloud/mfa/mfa-server.ts:149](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/mfa/mfa-server.ts#L149)

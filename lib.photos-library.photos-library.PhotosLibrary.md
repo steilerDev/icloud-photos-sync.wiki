@@ -67,7 +67,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L50)
+[src/lib/photos-library/photos-library.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L50)
 
 ## Properties
 
@@ -79,7 +79,7 @@ The full path to the sub-dir within 'photoDataDir', containing all archived fold
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L39)
+[src/lib/photos-library/photos-library.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L39)
 
 ___
 
@@ -91,7 +91,7 @@ The full path to the sub-dir within 'photoDataDir', containing all assets
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L34)
+[src/lib/photos-library/photos-library.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L34)
 
 ___
 
@@ -103,7 +103,7 @@ Default logger for the class
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L24)
+[src/lib/photos-library/photos-library.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L24)
 
 ___
 
@@ -115,7 +115,7 @@ The full path to the data dir, where all information & data is persisted
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L29)
+[src/lib/photos-library/photos-library.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L29)
 
 ___
 
@@ -127,7 +127,7 @@ The full path to the sub-dir within 'archiveDir', containing temporarily stashed
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L44)
+[src/lib/photos-library/photos-library.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L44)
 
 ## Methods
 
@@ -143,7 +143,7 @@ This function will look for orphaned albums and remove the unnecessary UUID link
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:499](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L499)
+[src/lib/photos-library/photos-library.ts:499](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L499)
 
 ___
 
@@ -165,7 +165,7 @@ Deletes the given album. The folder will only be deleted, if it contains no 'rea
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:412](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L412)
+[src/lib/photos-library/photos-library.ts:412](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L412)
 
 ___
 
@@ -189,7 +189,7 @@ A promise, that resolves once the asset was deleted from disk
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:257](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L257)
+[src/lib/photos-library/photos-library.ts:257](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L257)
 
 ___
 
@@ -214,7 +214,7 @@ The path to the album, relative to the provided path, or the empty string if the
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:318](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L318)
+[src/lib/photos-library/photos-library.ts:318](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L318)
 
 ___
 
@@ -243,7 +243,7 @@ A tuple containing the albumNamePath, uuidPath
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:281](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L281)
+[src/lib/photos-library/photos-library.ts:281](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L281)
 
 ___
 
@@ -267,7 +267,7 @@ A PathTuple containing the name based and UUID based path (not validated)
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:306](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L306)
+[src/lib/photos-library/photos-library.ts:306](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L306)
 
 ___
 
@@ -291,7 +291,7 @@ The full path
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:63](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L63)
+[src/lib/photos-library/photos-library.ts:63](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L63)
 
 ___
 
@@ -314,7 +314,7 @@ Links the assets for the given album
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:384](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L384)
+[src/lib/photos-library/photos-library.ts:384](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L384)
 
 ___
 
@@ -339,7 +339,7 @@ An array of loaded albums, including the provided one and all its child items
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:115](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L115)
+[src/lib/photos-library/photos-library.ts:115](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L115)
 
 ___
 
@@ -357,7 +357,7 @@ A structured list of albums, as they are currently present on disk
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:100](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L100)
+[src/lib/photos-library/photos-library.ts:100](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L100)
 
 ___
 
@@ -375,7 +375,7 @@ A structured list of assets, as they are currently present on disk
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L77)
+[src/lib/photos-library/photos-library.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L77)
 
 ___
 
@@ -398,7 +398,7 @@ Moves & re-links the path tuple - if named path cannot be found, unlinking will 
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:467](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L467)
+[src/lib/photos-library/photos-library.ts:467](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L467)
 
 ___
 
@@ -422,7 +422,7 @@ The album type of the folder
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:201](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L201)
+[src/lib/photos-library/photos-library.ts:201](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L201)
 
 ___
 
@@ -448,7 +448,7 @@ The shallow Album and its path
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:187](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L187)
+[src/lib/photos-library/photos-library.ts:187](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L187)
 
 ___
 
@@ -475,7 +475,7 @@ A LibraryError in case the provided path is NOT a dead symlink
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:166](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L166)
+[src/lib/photos-library/photos-library.ts:166](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L166)
 
 ___
 
@@ -497,7 +497,7 @@ Tries to retrieve a previously stashed archived album
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:454](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L454)
+[src/lib/photos-library/photos-library.ts:454](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L454)
 
 ___
 
@@ -519,7 +519,7 @@ Stashes an archived album in case it was deleted/moved in the remote library
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:442](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L442)
+[src/lib/photos-library/photos-library.ts:442](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L442)
 
 ___
 
@@ -543,7 +543,7 @@ True, if the Asset object is present on disk
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:267](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L267)
+[src/lib/photos-library/photos-library.ts:267](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L267)
 
 ___
 
@@ -565,7 +565,7 @@ Writes a given album to disk & links the necessary assets
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:360](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L360)
+[src/lib/photos-library/photos-library.ts:360](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L360)
 
 ___
 
@@ -590,4 +590,4 @@ A promise, that resolves once this asset was written to disk and verified
 
 #### Defined in
 
-[src/lib/photos-library/photos-library.ts:235](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/photos-library/photos-library.ts#L235)
+[src/lib/photos-library/photos-library.ts:235](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/photos-library/photos-library.ts#L235)

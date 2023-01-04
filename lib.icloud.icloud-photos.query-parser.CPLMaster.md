@@ -38,7 +38,7 @@ Base64 encoded filename
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:223](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L223)
+[src/lib/icloud/icloud-photos/query-parser.ts:223](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-parser.ts#L223)
 
 ___
 
@@ -50,7 +50,7 @@ Timestamp in nanoseconds since epoch
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L227)
+[src/lib/icloud/icloud-photos/query-parser.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-parser.ts#L227)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:211](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L211)
+[src/lib/icloud/icloud-photos/query-parser.ts:211](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-parser.ts#L211)
 
 ___
 
@@ -74,7 +74,7 @@ The master asset attached to this record
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:215](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L215)
+[src/lib/icloud/icloud-photos/query-parser.ts:215](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-parser.ts#L215)
 
 ___
 
@@ -86,7 +86,7 @@ The type of asset attached to this record
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:219](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L219)
+[src/lib/icloud/icloud-photos/query-parser.ts:219](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-parser.ts#L219)
 
 ## Methods
 
@@ -108,4 +108,4 @@ Parses from a record sourced through the API
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:244](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/icloud/icloud-photos/query-parser.ts#L244)
+[src/lib/icloud/icloud-photos/query-parser.ts:244](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/icloud/icloud-photos/query-parser.ts#L244)

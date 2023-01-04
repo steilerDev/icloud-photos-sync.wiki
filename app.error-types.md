@@ -33,4 +33,4 @@ Type definition for this class' severity level
 
 #### Defined in
 
-[src/app/error-types.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/app/error-types.ts#L4)
+[src/app/error-types.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/app/error-types.ts#L4)

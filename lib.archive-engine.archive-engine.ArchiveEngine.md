@@ -47,7 +47,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/archive-engine/archive-engine.ts#L39)
+[src/lib/archive-engine/archive-engine.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/archive-engine/archive-engine.ts#L39)
 
 ## Properties
 
@@ -59,7 +59,7 @@ The remote iCloud connection
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/archive-engine/archive-engine.ts#L33)
+[src/lib/archive-engine/archive-engine.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/archive-engine/archive-engine.ts#L33)
 
 ___
 
@@ -71,7 +71,7 @@ Default logger for the class
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/archive-engine/archive-engine.ts#L18)
+[src/lib/archive-engine/archive-engine.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/archive-engine/archive-engine.ts#L18)
 
 ___
 
@@ -83,7 +83,7 @@ The local photos library
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/archive-engine/archive-engine.ts#L28)
+[src/lib/archive-engine/archive-engine.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/archive-engine/archive-engine.ts#L28)
 
 ___
 
@@ -95,7 +95,7 @@ True if remote assets should be deleted upon archiving
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/archive-engine/archive-engine.ts#L23)
+[src/lib/archive-engine/archive-engine.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/archive-engine/archive-engine.ts#L23)
 
 ## Methods
 
@@ -120,7 +120,7 @@ A Promise, that resolves once the path has been archived
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:52](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/archive-engine/archive-engine.ts#L52)
+[src/lib/archive-engine/archive-engine.ts:52](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/archive-engine/archive-engine.ts#L52)
 
 ___
 
@@ -145,7 +145,7 @@ A Promise that resolves, once the file has been copied
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:122](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/archive-engine/archive-engine.ts#L122)
+[src/lib/archive-engine/archive-engine.ts:122](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/archive-engine/archive-engine.ts#L122)
 
 ___
 
@@ -174,4 +174,4 @@ A string containing the asset's recordName or undefined, if the asset should not
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:134](https://github.com/steilerDev/icloud-photos-sync/blob/ea69a0e/app/src/lib/archive-engine/archive-engine.ts#L134)
+[src/lib/archive-engine/archive-engine.ts:134](https://github.com/steilerDev/icloud-photos-sync/blob/0ca1c11/app/src/lib/archive-engine/archive-engine.ts#L134)
