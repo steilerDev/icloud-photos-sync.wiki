@@ -37,7 +37,7 @@ A processing queue, containing the entities that needs to be deleted, added and 
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/diff-helpers.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/helpers/diff-helpers.ts#L17)
+[src/lib/sync-engine/helpers/diff-helpers.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/helpers/diff-helpers.ts#L15)
 
 ___
 
@@ -63,4 +63,4 @@ Updated processing queues with resolved hierarchical dependencies, ready for pro
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/diff-helpers.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/helpers/diff-helpers.ts#L48)
+[src/lib/sync-engine/helpers/diff-helpers.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/helpers/diff-helpers.ts#L46)

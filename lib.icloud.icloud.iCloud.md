@@ -29,11 +29,11 @@ The authentication flow -followed by this class- is documented in a [Miro Board]
 ### Methods
 
 - [authenticate](../wiki/lib.icloud.icloud.iCloud#authenticate)
+- [getPhotosReady](../wiki/lib.icloud.icloud.iCloud#getphotosready)
 - [getReady](../wiki/lib.icloud.icloud.iCloud#getready)
 - [getTokens](../wiki/lib.icloud.icloud.iCloud#gettokens)
-- [getiCloudCookies](../wiki/lib.icloud.icloud.iCloud#geticloudcookies)
-- [getiCloudPhotosReady](../wiki/lib.icloud.icloud.iCloud#geticloudphotosready)
 - [resendMFA](../wiki/lib.icloud.icloud.iCloud#resendmfa)
+- [setupAccount](../wiki/lib.icloud.icloud.iCloud#setupaccount)
 - [submitMFA](../wiki/lib.icloud.icloud.iCloud#submitmfa)
 
 ## Constructors
@@ -56,7 +56,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L53)
+[src/lib/icloud/icloud.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L54)
 
 ## Properties
 
@@ -68,7 +68,7 @@ Authentication object of the current iCloud session
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L27)
+[src/lib/icloud/icloud.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L28)
 
 ___
 
@@ -80,7 +80,7 @@ Local axios instance to handle network requests
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L47)
+[src/lib/icloud/icloud.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L48)
 
 ___
 
@@ -92,7 +92,7 @@ Default logger for the class
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L22)
+[src/lib/icloud/icloud.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L23)
 
 ___
 
@@ -104,7 +104,7 @@ Server object to input MFA code
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L32)
+[src/lib/icloud/icloud.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L33)
 
 ___
 
@@ -116,7 +116,7 @@ Access to the iCloud Photos service
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L37)
+[src/lib/icloud/icloud.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L38)
 
 ___
 
@@ -128,7 +128,7 @@ A promise that will resolve, once the object is ready or reject, in case there i
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L42)
+[src/lib/icloud/icloud.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L43)
 
 ## Methods
 
@@ -145,7 +145,23 @@ Tries to directly login using trustToken, otherwise starts MFA flow
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L116)
+[src/lib/icloud/icloud.ts:119](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L119)
+
+___
+
+### getPhotosReady
+
+▸ **getPhotosReady**(): `Promise`<`void`\>
+
+Creating iCloud Photos sub-class and linking it
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/lib/icloud/icloud.ts:320](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L320)
 
 ___
 
@@ -161,7 +177,7 @@ ___
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:105](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L105)
+[src/lib/icloud/icloud.ts:108](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L108)
 
 ___
 
@@ -177,40 +193,7 @@ Acquires sessionToken and two factor trust token after successful authentication
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:257](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L257)
-
-___
-
-### getiCloudCookies
-
-▸ **getiCloudCookies**(): `Promise`<`void`\>
-
-Acquiring necessary cookies from trust and auth token for further processing & gets the user specific domain to interact with the Photos backend
-If trustToken has recently been acquired, this function can be used to reset the iCloud Connection
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Defined in
-
-[src/lib/icloud/icloud.ts:282](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L282)
-
-___
-
-### getiCloudPhotosReady
-
-▸ **getiCloudPhotosReady**(): `Promise`<`void`\>
-
-Creating iCloud Photos sub-class and linking it
-
-#### Returns
-
-`Promise`<`void`\>
-
-#### Defined in
-
-[src/lib/icloud/icloud.ts:308](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L308)
+[src/lib/icloud/icloud.ts:271](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L271)
 
 ___
 
@@ -234,7 +217,24 @@ A promise that resolves once all activity has been completed
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:193](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L193)
+[src/lib/icloud/icloud.ts:208](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L208)
+
+___
+
+### setupAccount
+
+▸ **setupAccount**(): `Promise`<`void`\>
+
+Acquiring necessary cookies from trust and auth token for further processing & gets the user specific domain to interact with the Photos backend
+If trustToken has recently been acquired, this function can be used to reset the iCloud Connection
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/lib/icloud/icloud.ts:296](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L296)
 
 ___
 
@@ -257,4 +257,4 @@ Enters and validates the MFA code in order to acquire necessary account tokens
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:230](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/icloud.ts#L230)
+[src/lib/icloud/icloud.ts:244](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L244)

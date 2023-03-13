@@ -39,7 +39,7 @@ This class handles the input/output to the command line
 
 ### constructor
 
-• **new CLIInterface**(`options`, `errorHandler`)
+• **new CLIInterface**(`options`)
 
 Creates a new CLI interface based on the provided components
 
@@ -47,12 +47,11 @@ Creates a new CLI interface based on the provided components
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `options` | `OptionValues` | Parsed CLI Options |
-| `errorHandler` | [`ErrorHandler`](../wiki/app.event.error-handler.ErrorHandler) | Optionally a error handler to listen for events |
+| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) | Parsed CLI Options |
 
 #### Defined in
 
-[src/app/event/cli.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L44)
+[src/app/event/cli.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L43)
 
 ## Properties
 
@@ -64,7 +63,7 @@ Indicates if this class should write to the console or the log file
 
 #### Defined in
 
-[src/app/event/cli.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L33)
+[src/app/event/cli.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L33)
 
 ___
 
@@ -76,7 +75,7 @@ Default logger for the class
 
 #### Defined in
 
-[src/app/event/cli.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L24)
+[src/app/event/cli.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L24)
 
 ___
 
@@ -88,7 +87,7 @@ The progress bar, shown while fetching remote assets
 
 #### Defined in
 
-[src/app/event/cli.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L29)
+[src/app/event/cli.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L29)
 
 ___
 
@@ -100,7 +99,7 @@ Indicates, if non-critical warnings should be shown in the UI
 
 #### Defined in
 
-[src/app/event/cli.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L37)
+[src/app/event/cli.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L37)
 
 ## Methods
 
@@ -122,7 +121,7 @@ A local date time string
 
 #### Defined in
 
-[src/app/event/cli.ts:112](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L112)
+[src/app/event/cli.ts:109](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L109)
 
 ___
 
@@ -138,7 +137,7 @@ A horizontal line
 
 #### Defined in
 
-[src/app/event/cli.ts:104](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L104)
+[src/app/event/cli.ts:101](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L101)
 
 ___
 
@@ -160,7 +159,7 @@ Listens to Archive Engine events and provides CLI output
 
 #### Defined in
 
-[src/app/event/cli.ts:262](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L262)
+[src/app/event/cli.ts:259](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L259)
 
 ___
 
@@ -182,7 +181,7 @@ Handles events emitted from the daemon app
 
 #### Defined in
 
-[src/app/event/cli.ts:302](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L302)
+[src/app/event/cli.ts:299](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L299)
 
 ___
 
@@ -204,7 +203,7 @@ Listens to Error Handler events and provides CLI output
 
 #### Defined in
 
-[src/app/event/cli.ts:286](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L286)
+[src/app/event/cli.ts:283](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L283)
 
 ___
 
@@ -226,7 +225,7 @@ Listens to iCloud events and provides CLI output
 
 #### Defined in
 
-[src/app/event/cli.ts:147](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L147)
+[src/app/event/cli.ts:148](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L148)
 
 ___
 
@@ -248,7 +247,7 @@ Listens to Sync Engine events and provides CLI output
 
 #### Defined in
 
-[src/app/event/cli.ts:186](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L186)
+[src/app/event/cli.ts:187](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L187)
 
 ___
 
@@ -270,7 +269,7 @@ Will print the message to the correct target (console or log file)
 
 #### Defined in
 
-[src/app/event/cli.ts:72](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L72)
+[src/app/event/cli.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L69)
 
 ___
 
@@ -292,7 +291,7 @@ Prints a fatal error
 
 #### Defined in
 
-[src/app/event/cli.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L94)
+[src/app/event/cli.ts:91](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L91)
 
 ___
 
@@ -314,7 +313,7 @@ Prints a warning
 
 #### Defined in
 
-[src/app/event/cli.ts:86](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L86)
+[src/app/event/cli.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L83)
 
 ___
 
@@ -340,4 +339,4 @@ Starts listening on class specific events on the provided object for status prin
 
 #### Defined in
 
-[src/app/event/cli.ts:120](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/cli.ts#L120)
+[src/app/event/cli.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/cli.ts#L117)

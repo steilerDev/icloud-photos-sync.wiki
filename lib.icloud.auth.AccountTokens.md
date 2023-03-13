@@ -21,7 +21,7 @@ Session Token
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L50)
+[src/lib/icloud/auth.ts:52](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L52)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L54)
+[src/lib/icloud/auth.ts:56](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L56)

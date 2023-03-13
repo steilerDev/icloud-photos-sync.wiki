@@ -21,7 +21,7 @@ Apple ID Password
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L40)
+[src/lib/icloud/auth.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L42)
 
 ___
 
@@ -33,4 +33,4 @@ Apple ID username
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L36)
+[src/lib/icloud/auth.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L38)

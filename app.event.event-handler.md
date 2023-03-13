@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[src/app/event/event-handler.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/event-handler.ts#L14)
+[src/app/event/event-handler.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/event-handler.ts#L14)
 
 ___
 
@@ -52,4 +52,4 @@ This function will remove all event listeners from all provided objects
 
 #### Defined in
 
-[src/app/event/event-handler.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/event-handler.ts#L24)
+[src/app/event/event-handler.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/event-handler.ts#L24)

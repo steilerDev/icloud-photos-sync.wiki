@@ -11,7 +11,7 @@
 
 ### convertCPLAlbums
 
-▸ **convertCPLAlbums**(`cplAlbums`): `Promise`<[`Album`](../wiki/lib.photos-library.model.album.Album)[]\>
+▸ **convertCPLAlbums**(`cplAlbums`): [`Album`](../wiki/lib.photos-library.model.album.Album)[]
 
 Transforms a CPLAlbum into an array of Albums
 
@@ -23,13 +23,13 @@ Transforms a CPLAlbum into an array of Albums
 
 #### Returns
 
-`Promise`<[`Album`](../wiki/lib.photos-library.model.album.Album)[]\>
+[`Album`](../wiki/lib.photos-library.model.album.Album)[]
 
 Once settled, a completely populated Album array
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts#L50)
+[src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts#L51)
 
 ___
 
@@ -54,4 +54,4 @@ An array of all containing assets
 
 #### Defined in
 
-[src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts#L13)
+[src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/helpers/fetchAndLoad-helpers.ts#L14)

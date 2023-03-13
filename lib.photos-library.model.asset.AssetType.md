@@ -22,7 +22,7 @@ Shows that this is the latest edit
 
 #### Defined in
 
-[src/lib/photos-library/model/asset.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/asset.ts#L18)
+[src/lib/photos-library/model/asset.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/asset.ts#L23)
 
 ___
 
@@ -34,7 +34,7 @@ Shows that this is a live photo
 
 #### Defined in
 
-[src/lib/photos-library/model/asset.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/asset.ts#L22)
+[src/lib/photos-library/model/asset.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/asset.ts#L27)
 
 ___
 
@@ -46,4 +46,4 @@ Shows that this is the original file
 
 #### Defined in
 
-[src/lib/photos-library/model/asset.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/asset.ts#L14)
+[src/lib/photos-library/model/asset.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/asset.ts#L19)

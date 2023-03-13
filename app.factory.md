@@ -2,9 +2,47 @@
 
 ## Table of contents
 
+### Type Aliases
+
+- [iCPSAppOptions](../wiki/app.factory#icpsappoptions)
+
 ### Functions
 
 - [appFactory](../wiki/app.factory#appfactory)
+
+## Type Aliases
+
+### iCPSAppOptions
+
+Ƭ **iCPSAppOptions**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `dataDir` | `string` |
+| `downloadThreads` | `number` |
+| `enableCrashReporting` | `boolean` |
+| `exportMetrics` | `boolean` |
+| `failOnMfa` | `boolean` |
+| `force` | `boolean` |
+| `logLevel` | `string` |
+| `logToCli` | `boolean` |
+| `maxRetries` | `number` |
+| `metadataRate` | [`number`, `number`] |
+| `password` | `string` |
+| `port` | `number` |
+| `refreshToken` | `boolean` |
+| `remoteDelete` | `boolean` |
+| `schedule` | `string` |
+| `silent` | `boolean` |
+| `suppressWarnings` | `boolean` |
+| `trustToken` | `string` |
+| `username` | `string` |
+
+#### Defined in
+
+[src/app/factory.ts:84](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/factory.ts#L84)
 
 ## Functions
 
@@ -28,4 +66,4 @@ This function will parse the provided string array and environment variables and
 
 #### Defined in
 
-[src/app/factory.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/factory.ts#L38)
+[src/app/factory.ts:111](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/factory.ts#L111)

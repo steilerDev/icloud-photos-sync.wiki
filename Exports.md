@@ -4,10 +4,20 @@
 
 ### Modules
 
-- [app/error-types](../wiki/app.error-types)
+- [app/error/codes/app](../wiki/app.error.codes.app)
+- [app/error/codes/archive](../wiki/app.error.codes.archive)
+- [app/error/codes/icloud-auth](../wiki/app.error.codes.icloud-auth)
+- [app/error/codes/icloud-photos](../wiki/app.error.codes.icloud-photos)
+- [app/error/codes/icloud-query-parser](../wiki/app.error.codes.icloud-query-parser)
+- [app/error/codes/library](../wiki/app.error.codes.library)
+- [app/error/codes/mfa](../wiki/app.error.codes.mfa)
+- [app/error/codes/sync](../wiki/app.error.codes.sync)
+- [app/error/error](../wiki/app.error.error)
+- [app/error/error-codes](../wiki/app.error.error-codes)
 - [app/event/cli](../wiki/app.event.cli)
 - [app/event/error-handler](../wiki/app.event.error-handler)
 - [app/event/event-handler](../wiki/app.event.event-handler)
+- [app/event/metrics-exporter](../wiki/app.event.metrics-exporter)
 - [app/factory](../wiki/app.factory)
 - [app/icloud-app](../wiki/app.icloud-app)
 - [lib/archive-engine/archive-engine](../wiki/lib.archive-engine.archive-engine)

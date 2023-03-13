@@ -8,6 +8,7 @@ A generic class that can be supplied at runtime to listen for events emitted by 
 
 - [`CLIInterface`](../wiki/app.event.cli.CLIInterface)
 - [`ErrorHandler`](../wiki/app.event.error-handler.ErrorHandler)
+- [`MetricsExporter`](../wiki/app.event.metrics-exporter.MetricsExporter)
 
 ## Table of contents
 
@@ -35,4 +36,4 @@ Registers listeners to act on the provided events
 
 #### Defined in
 
-[src/app/event/event-handler.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/event-handler.ts#L11)
+[src/app/event/event-handler.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/event-handler.ts#L11)

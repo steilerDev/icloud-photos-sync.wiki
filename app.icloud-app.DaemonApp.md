@@ -39,7 +39,7 @@ Builds the app
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `options` | `OptionValues` | CLI Options for the app |
+| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) | CLI Options for the app |
 
 #### Overrides
 
@@ -47,7 +47,7 @@ Builds the app
 
 #### Defined in
 
-[src/app/icloud-app.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L65)
+[src/app/icloud-app.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L67)
 
 ## Properties
 
@@ -59,7 +59,7 @@ EventEmitter to notify EventHandlers
 
 #### Defined in
 
-[src/app/icloud-app.ts:59](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L59)
+[src/app/icloud-app.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L61)
 
 ___
 
@@ -71,13 +71,13 @@ Holds the cron job
 
 #### Defined in
 
-[src/app/icloud-app.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L54)
+[src/app/icloud-app.ts:56](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L56)
 
 ___
 
 ### options
 
-• **options**: `OptionValues`
+• **options**: [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions)
 
 #### Inherited from
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[src/app/icloud-app.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L24)
+[src/app/icloud-app.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L25)
 
 ## Methods
 
@@ -108,7 +108,7 @@ Perform a scheduled sync using the provided event handlers
 
 #### Defined in
 
-[src/app/icloud-app.ts:87](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L87)
+[src/app/icloud-app.ts:89](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L89)
 
 ___
 
@@ -136,4 +136,4 @@ Once the job has been scheduled
 
 #### Defined in
 
-[src/app/icloud-app.ts:74](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L74)
+[src/app/icloud-app.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L76)

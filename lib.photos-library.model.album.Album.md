@@ -55,7 +55,7 @@ Constructs a new album
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:55](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L55)
+[src/lib/photos-library/model/album.ts:56](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L56)
 
 ## Properties
 
@@ -67,7 +67,7 @@ The name of this album
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L38)
+[src/lib/photos-library/model/album.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L39)
 
 ___
 
@@ -79,7 +79,7 @@ Album type of this album
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L34)
+[src/lib/photos-library/model/album.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L35)
 
 ___
 
@@ -91,7 +91,7 @@ Assets, where the key is the uuid & the value the filename
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L42)
+[src/lib/photos-library/model/album.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L43)
 
 ___
 
@@ -103,7 +103,7 @@ UUID of parent folder
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L46)
+[src/lib/photos-library/model/album.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L47)
 
 ___
 
@@ -115,7 +115,7 @@ UUID of this album
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L30)
+[src/lib/photos-library/model/album.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L31)
 
 ## Methods
 
@@ -143,7 +143,7 @@ This object with the applied properties
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:155](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L155)
+[src/lib/photos-library/model/album.ts:156](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L156)
 
 ___
 
@@ -167,7 +167,7 @@ True, if the assets are equal (order does not matter)
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:143](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L143)
+[src/lib/photos-library/model/album.ts:144](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L144)
 
 ___
 
@@ -193,7 +193,7 @@ True if provided album is equal to this instance (based on UUID, AlbumType, Albu
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:124](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L124)
+[src/lib/photos-library/model/album.ts:125](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L125)
 
 ___
 
@@ -213,7 +213,7 @@ The display name of this album instance
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L67)
+[src/lib/photos-library/model/album.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L68)
 
 ___
 
@@ -229,7 +229,7 @@ A valid filename, that will be used to store the album on disk
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:75](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L75)
+[src/lib/photos-library/model/album.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L76)
 
 ___
 
@@ -249,7 +249,7 @@ The UUID of this album instance
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L83)
+[src/lib/photos-library/model/album.ts:84](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L84)
 
 ___
 
@@ -274,7 +274,7 @@ True if potentialAncestor is part of this album's directory tree
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:170](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L170)
+[src/lib/photos-library/model/album.ts:171](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L171)
 
 ___
 
@@ -303,13 +303,13 @@ The number of albums between the given album and the root album
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:197](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L197)
+[src/lib/photos-library/model/album.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L198)
 
 ___
 
 ### fromCPL
 
-▸ `Static` **fromCPL**(`cplAlbum`): `Promise`<[`Album`](../wiki/lib.photos-library.model.album.Album)\>
+▸ `Static` **fromCPL**(`cplAlbum`): [`Album`](../wiki/lib.photos-library.model.album.Album)
 
 Creates an album form a CPLAlbum instance (as returned from the backend)
 
@@ -321,13 +321,13 @@ Creates an album form a CPLAlbum instance (as returned from the backend)
 
 #### Returns
 
-`Promise`<[`Album`](../wiki/lib.photos-library.model.album.Album)\>
+[`Album`](../wiki/lib.photos-library.model.album.Album)
 
 An Album based on the CPL object
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:92](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L92)
+[src/lib/photos-library/model/album.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L93)
 
 ___
 
@@ -345,7 +345,7 @@ The dummy root album
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:107](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L107)
+[src/lib/photos-library/model/album.ts:108](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L108)
 
 ___
 
@@ -363,4 +363,4 @@ The dummy stash album
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:115](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/photos-library/model/album.ts#L115)
+[src/lib/photos-library/model/album.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L116)

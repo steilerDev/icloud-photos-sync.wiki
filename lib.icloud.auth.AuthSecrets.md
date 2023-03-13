@@ -22,7 +22,7 @@ Apple session cookie during authentication
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L26)
+[src/lib/icloud/auth.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L28)
 
 ___
 
@@ -34,7 +34,7 @@ Apple provided header to identify requests during authentication
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L22)
+[src/lib/icloud/auth.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L24)
 
 ___
 
@@ -46,4 +46,4 @@ X-Apple-ID-Session-Id / X-Apple-Session-Token
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L18)
+[src/lib/icloud/auth.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L20)

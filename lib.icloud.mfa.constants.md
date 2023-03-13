@@ -27,4 +27,4 @@ Endpoint URI of MFA Server, all expect POST requests
 
 #### Defined in
 
-[src/lib/icloud/mfa/constants.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/mfa/constants.ts#L12)
+[src/lib/icloud/mfa/constants.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/constants.ts#L12)

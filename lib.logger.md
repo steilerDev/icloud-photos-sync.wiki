@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[src/lib/logger.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/logger.ts#L24)
+[src/lib/logger.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/logger.ts#L26)
 
 ## Functions
 
@@ -43,7 +43,7 @@ The class specific logger, unless it cannot be found, then the root logger is re
 
 #### Defined in
 
-[src/lib/logger.ts:81](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/logger.ts#L81)
+[src/lib/logger.ts:88](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/logger.ts#L88)
 
 ___
 
@@ -58,7 +58,7 @@ Should only be called once - has guard in place so this does not happen
 
 | Name | Type |
 | :------ | :------ |
-| `options` | `OptionValues` |
+| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) |
 
 #### Returns
 
@@ -66,4 +66,4 @@ Should only be called once - has guard in place so this does not happen
 
 #### Defined in
 
-[src/lib/logger.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/logger.ts#L31)
+[src/lib/logger.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/logger.ts#L33)

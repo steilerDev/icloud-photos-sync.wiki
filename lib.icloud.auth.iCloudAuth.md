@@ -31,12 +31,14 @@ This class holds all iCloud related authentication information
 - [processAuthSecrets](../wiki/lib.icloud.auth.iCloudAuth#processauthsecrets)
 - [processCloudSetupResponse](../wiki/lib.icloud.auth.iCloudAuth#processcloudsetupresponse)
 - [processPhotosSetupResponse](../wiki/lib.icloud.auth.iCloudAuth#processphotossetupresponse)
+- [sharedLibraryAvailable](../wiki/lib.icloud.auth.iCloudAuth#sharedlibraryavailable)
 - [storeTrustToken](../wiki/lib.icloud.auth.iCloudAuth#storetrusttoken)
 - [validateAccountSecrets](../wiki/lib.icloud.auth.iCloudAuth#validateaccountsecrets)
 - [validateAccountTokens](../wiki/lib.icloud.auth.iCloudAuth#validateaccounttokens)
 - [validateAuthSecrets](../wiki/lib.icloud.auth.iCloudAuth#validateauthsecrets)
 - [validateCloudCookies](../wiki/lib.icloud.auth.iCloudAuth#validatecloudcookies)
 - [validatePhotosAccount](../wiki/lib.icloud.auth.iCloudAuth#validatephotosaccount)
+- [validateZone](../wiki/lib.icloud.auth.iCloudAuth#validatezone)
 
 ## Constructors
 
@@ -55,7 +57,7 @@ This class holds all iCloud related authentication information
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:113](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L113)
+[src/lib/icloud/auth.ts:121](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L121)
 
 ## Properties
 
@@ -67,7 +69,7 @@ General Account secrets
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L94)
+[src/lib/icloud/auth.ts:101](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L101)
 
 ___
 
@@ -79,7 +81,7 @@ Account tokens
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:89](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L89)
+[src/lib/icloud/auth.ts:96](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L96)
 
 ___
 
@@ -91,7 +93,7 @@ Secrets required during authentication process
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:84](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L84)
+[src/lib/icloud/auth.ts:91](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L91)
 
 ___
 
@@ -103,7 +105,7 @@ Cookies required to access iCloud services
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:79](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L79)
+[src/lib/icloud/auth.ts:86](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L86)
 
 ___
 
@@ -115,7 +117,7 @@ Relevant account information for iCloud Photos Service
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:99](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L99)
+[src/lib/icloud/auth.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L106)
 
 ___
 
@@ -127,7 +129,7 @@ Default logger for this class
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:74](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L74)
+[src/lib/icloud/auth.ts:81](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L81)
 
 ___
 
@@ -139,7 +141,7 @@ File path to the location, where the trust token is persisted on disk to circumv
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:104](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L104)
+[src/lib/icloud/auth.ts:111](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L111)
 
 ## Methods
 
@@ -161,7 +163,7 @@ The cookie header string or an empty string (if cookies are not available)
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:277](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L277)
+[src/lib/icloud/auth.ts:280](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L280)
 
 ___
 
@@ -179,7 +181,7 @@ The header object for the request
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:196](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L196)
+[src/lib/icloud/auth.ts:196](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L196)
 
 ___
 
@@ -189,7 +191,7 @@ ___
 
 **`Throws`**
 
-An iCloudAuthError in case the returned headers would be exprired
+An iCloudAuthError in case the returned headers would be expired
 
 #### Returns
 
@@ -199,7 +201,7 @@ A fully authenticated header, to be used with the iCloud Photos Service
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:266](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L266)
+[src/lib/icloud/auth.ts:269](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L269)
 
 ___
 
@@ -215,7 +217,7 @@ Data required for iCloud setup request
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:222](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L222)
+[src/lib/icloud/auth.ts:222](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L222)
 
 ___
 
@@ -231,7 +233,7 @@ Tries loading the trust token from disk. Loading is done synchronously in order 
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:130](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L130)
+[src/lib/icloud/auth.ts:138](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L138)
 
 ___
 
@@ -257,7 +259,7 @@ A fatal error in case it failed
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:210](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L210)
+[src/lib/icloud/auth.ts:210](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L210)
 
 ___
 
@@ -280,7 +282,7 @@ Trying to extract X-Apple-Session-Token, scnt Header and aasp Cookie
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:170](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L170)
+[src/lib/icloud/auth.ts:170](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L170)
 
 ___
 
@@ -308,7 +310,7 @@ True if successful processing, false otherwise
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:235](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L235)
+[src/lib/icloud/auth.ts:235](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L235)
 
 ___
 
@@ -334,7 +336,23 @@ An iCloudAuthError in case the setup response cannot be processed
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:296](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L296)
+[src/lib/icloud/auth.ts:299](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L299)
+
+___
+
+### sharedLibraryAvailable
+
+▸ **sharedLibraryAvailable**(): `boolean`
+
+#### Returns
+
+`boolean`
+
+True if shared library is available, false otherwise
+
+#### Defined in
+
+[src/lib/icloud/auth.ts:499](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L499)
 
 ___
 
@@ -350,7 +368,7 @@ Tries to write the trust token to disk
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:145](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L145)
+[src/lib/icloud/auth.ts:153](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L153)
 
 ___
 
@@ -370,7 +388,7 @@ An iCloudAuthError, if the account secrets cannot be validated
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:360](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L360)
+[src/lib/icloud/auth.ts:443](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L443)
 
 ___
 
@@ -390,7 +408,7 @@ An iCloudAuthError, if account tokens cannot be validated
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:395](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L395)
+[src/lib/icloud/auth.ts:483](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L483)
 
 ___
 
@@ -410,7 +428,7 @@ An iCloudAuthError, if authentication secrets cannot be validated
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:374](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L374)
+[src/lib/icloud/auth.ts:459](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L459)
 
 ___
 
@@ -430,13 +448,13 @@ An iCloudAuthError, if the cloud cookies are no longer valid
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:308](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L308)
+[src/lib/icloud/auth.ts:337](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L337)
 
 ___
 
 ### validatePhotosAccount
 
-▸ **validatePhotosAccount**(): `void`
+▸ **validatePhotosAccount**(`zone?`): `void`
 
 Validates that the object holds all information required to perform actions against the photos service
 
@@ -444,10 +462,38 @@ Validates that the object holds all information required to perform actions agai
 
 An iCloudAuthError, if the photos account cannot be validated
 
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `zone?` | [`Zones`](../wiki/lib.icloud.icloud-photos.query-builder.Zones) | The zone to validate, undefined to validate both |
+
 #### Returns
 
 `void`
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:333](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L333)
+[src/lib/icloud/auth.ts:365](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L365)
+
+___
+
+### validateZone
+
+▸ **validateZone**(`zone`): `void`
+
+Validates a given zone
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `zone` | [`Zones`](../wiki/lib.icloud.icloud-photos.query-builder.Zones) |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[src/lib/icloud/auth.ts:385](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L385)

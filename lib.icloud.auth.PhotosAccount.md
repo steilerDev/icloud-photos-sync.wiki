@@ -8,22 +8,11 @@ Authentication information required to interact with the iCloud Photos backend
 
 ### Properties
 
-- [ownerName](../wiki/lib.icloud.auth.PhotosAccount#ownername)
 - [photosDomain](../wiki/lib.icloud.auth.PhotosAccount#photosdomain)
-- [zoneName](../wiki/lib.icloud.auth.PhotosAccount#zonename)
-- [zoneType](../wiki/lib.icloud.auth.PhotosAccount#zonetype)
+- [primary](../wiki/lib.icloud.auth.PhotosAccount#primary)
+- [shared](../wiki/lib.icloud.auth.PhotosAccount#shared)
 
 ## Properties
-
-### ownerName
-
-• `Optional` **ownerName**: `string`
-
-#### Defined in
-
-[src/lib/icloud/auth.ts:64](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L64)
-
-___
 
 ### photosDomain
 
@@ -31,24 +20,24 @@ ___
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L61)
+[src/lib/icloud/auth.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L69)
 
 ___
 
-### zoneName
+### primary
 
-• `Optional` **zoneName**: `string`
+• `Optional` **primary**: [`PhotosAccountZone`](../wiki/lib.icloud.auth.PhotosAccountZone)
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L62)
+[src/lib/icloud/auth.ts:70](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L70)
 
 ___
 
-### zoneType
+### shared
 
-• `Optional` **zoneType**: `string`
+• `Optional` **shared**: [`PhotosAccountZone`](../wiki/lib.icloud.auth.PhotosAccountZone)
 
 #### Defined in
 
-[src/lib/icloud/auth.ts:63](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/lib/icloud/auth.ts#L63)
+[src/lib/icloud/auth.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/auth.ts#L71)

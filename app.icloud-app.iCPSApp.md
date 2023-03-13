@@ -34,21 +34,21 @@
 
 | Name | Type |
 | :------ | :------ |
-| `options` | `OptionValues` |
+| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) |
 
 #### Defined in
 
-[src/app/icloud-app.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L26)
+[src/app/icloud-app.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L27)
 
 ## Properties
 
 ### options
 
-• **options**: `OptionValues`
+• **options**: [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions)
 
 #### Defined in
 
-[src/app/icloud-app.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L24)
+[src/app/icloud-app.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L25)
 
 ## Methods
 
@@ -70,4 +70,4 @@ Executes this app
 
 #### Defined in
 
-[src/app/icloud-app.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L36)
+[src/app/icloud-app.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L37)

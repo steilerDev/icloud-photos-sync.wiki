@@ -51,7 +51,8 @@ node_modules/@types/node/events.d.ts:111
 | `DONE` | `string` |
 | `RETRY` | `string` |
 | `SCHEDULED` | `string` |
+| `START` | `string` |
 
 #### Defined in
 
-[src/app/icloud-app.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/icloud-app.ts#L40)
+[src/app/icloud-app.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L41)

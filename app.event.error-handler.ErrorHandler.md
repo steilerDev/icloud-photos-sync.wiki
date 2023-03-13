@@ -23,12 +23,14 @@ This class handles errors thrown or `HANDLER_EVENT` emitted by classes of this a
 ### Properties
 
 - [btClient](../wiki/app.event.error-handler.ErrorHandler#btclient)
+- [verbose](../wiki/app.event.error-handler.ErrorHandler#verbose)
 
 ### Methods
 
 - [handle](../wiki/app.event.error-handler.ErrorHandler#handle)
 - [registerObjects](../wiki/app.event.error-handler.ErrorHandler#registerobjects)
 - [reportError](../wiki/app.event.error-handler.ErrorHandler#reporterror)
+- [reportSyncStart](../wiki/app.event.error-handler.ErrorHandler#reportsyncstart)
 - [cleanEnv](../wiki/app.event.error-handler.ErrorHandler#cleanenv)
 
 ## Constructors
@@ -41,7 +43,7 @@ This class handles errors thrown or `HANDLER_EVENT` emitted by classes of this a
 
 | Name | Type |
 | :------ | :------ |
-| `options` | `OptionValues` |
+| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) |
 
 #### Overrides
 
@@ -49,7 +51,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/app/event/error-handler.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L32)
+[src/app/event/error-handler.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L46)
 
 ## Properties
 
@@ -61,7 +63,19 @@ The error reporting client - if activated
 
 #### Defined in
 
-[src/app/event/error-handler.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L30)
+[src/app/event/error-handler.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L39)
+
+___
+
+### verbose
+
+• **verbose**: `boolean` = `false`
+
+Flag to indicate verbose error output
+
+#### Defined in
+
+[src/app/event/error-handler.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L44)
 
 ## Methods
 
@@ -83,7 +97,7 @@ Handles a given error. Report fatal errors and provide appropriate output.
 
 #### Defined in
 
-[src/app/event/error-handler.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L62)
+[src/app/event/error-handler.ts:81](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L81)
 
 ___
 
@@ -109,7 +123,7 @@ Registers an event listener for `HANDLER_EVENT` on the provided object.
 
 #### Defined in
 
-[src/app/event/error-handler.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L93)
+[src/app/event/error-handler.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L116)
 
 ___
 
@@ -123,7 +137,7 @@ Reports the provided error to the error reporting backend
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `err` | [`iCPSError`](../wiki/app.error-types.iCPSError) | The occurred error |
+| `err` | [`iCPSError`](../wiki/app.error.error.iCPSError) | The occurred error |
 
 #### Returns
 
@@ -133,7 +147,24 @@ Reports the provided error to the error reporting backend
 
 #### Defined in
 
-[src/app/event/error-handler.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L106)
+[src/app/event/error-handler.ts:134](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L134)
+
+___
+
+### reportSyncStart
+
+▸ **reportSyncStart**(): `Promise`<`void`\>
+
+Reports a scheduled sync start
+Only runs if this.btClient is defined (i.e. error reporting is enabled)
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/app/event/error-handler.ts:154](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L154)
 
 ___
 
@@ -141,7 +172,7 @@ ___
 
 ▸ `Static` **cleanEnv**(): `void`
 
-This function removes confidental data from the environment after parsing arguments, to make sure, nothing is collected.
+This function removes confidential data from the environment after parsing arguments, to make sure, nothing is collected.
 
 #### Returns
 
@@ -149,4 +180,4 @@ This function removes confidental data from the environment after parsing argume
 
 #### Defined in
 
-[src/app/event/error-handler.ts:130](https://github.com/steilerDev/icloud-photos-sync/blob/6ad248a/app/src/app/event/error-handler.ts#L130)
+[src/app/event/error-handler.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L165)
