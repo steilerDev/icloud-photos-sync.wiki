@@ -30,7 +30,7 @@ Desired keys, requested in queries in order for this application to be functioni
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-builder.ts#L43)
+[lib/icloud/icloud-photos/query-builder.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-builder.ts#L43)
 
 ___
 
@@ -55,7 +55,7 @@ All relevant record types for this application
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-builder.ts#L10)
+[lib/icloud/icloud-photos/query-builder.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-builder.ts#L10)
 
 ## Functions
 
@@ -79,7 +79,7 @@ The filter required to perform a query
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:107](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-builder.ts#L107)
+[lib/icloud/icloud-photos/query-builder.ts:101](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-builder.ts#L101)
 
 ___
 
@@ -103,7 +103,7 @@ The filter object
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:139](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-builder.ts#L139)
+[lib/icloud/icloud-photos/query-builder.ts:133](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-builder.ts#L133)
 
 ___
 
@@ -127,7 +127,7 @@ The formatted field
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:166](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-builder.ts#L166)
+[lib/icloud/icloud-photos/query-builder.ts:160](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-builder.ts#L160)
 
 ___
 
@@ -151,7 +151,7 @@ The filter required to perform a query
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:91](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-builder.ts#L91)
+[lib/icloud/icloud-photos/query-builder.ts:85](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-builder.ts#L85)
 
 ___
 
@@ -175,13 +175,13 @@ The filter object
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:123](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-builder.ts#L123)
+[lib/icloud/icloud-photos/query-builder.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-builder.ts#L117)
 
 ___
 
 ### getZoneID
 
-▸ **getZoneID**(`zone`, `auth`): `Object`
+▸ **getZoneID**(`zone`): [`PhotosAccountZone`](../wiki/lib.resources.resource-types#photosaccountzone)
 
 Returns the zoneID object needed as part of requests against the iCloudPhotos backend
 
@@ -190,18 +190,11 @@ Returns the zoneID object needed as part of requests against the iCloudPhotos ba
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `zone` | [`Zones`](../wiki/lib.icloud.icloud-photos.query-builder.Zones) | The zone details to get |
-| `auth` | [`iCloudAuth`](../wiki/lib.icloud.auth.iCloudAuth) | The auth object, holding zone information |
 
 #### Returns
 
-`Object`
-
-| Name | Type |
-| :------ | :------ |
-| `ownerRecordName` | `string` |
-| `zoneName` | `string` |
-| `zoneType` | `string` |
+[`PhotosAccountZone`](../wiki/lib.resources.resource-types#photosaccountzone)
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-builder.ts:70](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-builder.ts#L70)
+[lib/icloud/icloud-photos/query-builder.ts:72](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-builder.ts#L72)

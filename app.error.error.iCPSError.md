@@ -2,7 +2,7 @@
 
 [app/error/error](../wiki/app.error.error).iCPSError
 
-Base class for this tool's error type
+Custom error class
 
 ## Hierarchy
 
@@ -18,12 +18,12 @@ Base class for this tool's error type
 
 ### Properties
 
+- [btUUID](../wiki/app.error.error.iCPSError#btuuid)
 - [cause](../wiki/app.error.error.iCPSError#cause)
 - [code](../wiki/app.error.error.iCPSError#code)
 - [context](../wiki/app.error.error.iCPSError#context)
 - [message](../wiki/app.error.error.iCPSError#message)
 - [messages](../wiki/app.error.error.iCPSError#messages)
-- [sev](../wiki/app.error.error.iCPSError#sev)
 
 ### Methods
 
@@ -31,23 +31,23 @@ Base class for this tool's error type
 - [addContext](../wiki/app.error.error.iCPSError#addcontext)
 - [addMessage](../wiki/app.error.error.iCPSError#addmessage)
 - [getDescription](../wiki/app.error.error.iCPSError#getdescription)
+- [getErrorCodeStack](../wiki/app.error.error.iCPSError#geterrorcodestack)
 - [getRootErrorCode](../wiki/app.error.error.iCPSError#getrooterrorcode)
-- [setWarning](../wiki/app.error.error.iCPSError#setwarning)
 - [toiCPSError](../wiki/app.error.error.iCPSError#toicpserror)
 
 ## Constructors
 
 ### constructor
 
-• **new iCPSError**(`err`)
+• **new iCPSError**(`err?`)
 
-Creates an application specific error using the provided
+Creates an application specific error using the provided data
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `err` | [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct) | The error structure |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `err` | [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct) | `ERR_UNKNOWN` | The error structure |
 
 #### Overrides
 
@@ -55,9 +55,21 @@ Error.constructor
 
 #### Defined in
 
-[src/app/error/error.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L43)
+[app/error/error.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L41)
 
 ## Properties
+
+### btUUID
+
+• `Optional` **btUUID**: `string` = `undefined`
+
+If this error was reported, it will receive a UUID for future reference
+
+#### Defined in
+
+[app/error/error.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L35)
+
+___
 
 ### cause
 
@@ -71,7 +83,7 @@ Error.cause
 
 #### Defined in
 
-[src/app/error/error.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L22)
+[app/error/error.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L20)
 
 ___
 
@@ -83,7 +95,7 @@ The error code of this error
 
 #### Defined in
 
-[src/app/error/error.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L17)
+[app/error/error.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L15)
 
 ___
 
@@ -95,7 +107,7 @@ Additional 'free form' context - to be uploaded to error reporting solution
 
 #### Defined in
 
-[src/app/error/error.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L27)
+[app/error/error.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L25)
 
 ___
 
@@ -111,7 +123,7 @@ Error.message
 
 #### Defined in
 
-[src/app/error/error.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L12)
+[app/error/error.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L10)
 
 ___
 
@@ -123,19 +135,7 @@ Additional message, to be presented to the user
 
 #### Defined in
 
-[src/app/error/error.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L32)
-
-___
-
-### sev
-
-• **sev**: `Severity`
-
-The severity of this error - fatal by default
-
-#### Defined in
-
-[src/app/error/error.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L37)
+[app/error/error.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L30)
 
 ## Methods
 
@@ -159,7 +159,7 @@ This object for chaining convenience
 
 #### Defined in
 
-[src/app/error/error.ts:59](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L59)
+[app/error/error.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L57)
 
 ___
 
@@ -167,7 +167,7 @@ ___
 
 ▸ **addContext**(`key`, `ctx`): [`iCPSError`](../wiki/app.error.error.iCPSError)
 
-Adds a random object to this error as context for error reporting
+Adds any object to this error as context for error reporting
 
 #### Parameters
 
@@ -184,7 +184,7 @@ This object for chaining convenience
 
 #### Defined in
 
-[src/app/error/error.ts:78](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L78)
+[app/error/error.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L76)
 
 ___
 
@@ -208,7 +208,7 @@ This object for chaining convenience
 
 #### Defined in
 
-[src/app/error/error.ts:88](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L88)
+[app/error/error.ts:86](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L86)
 
 ___
 
@@ -224,41 +224,55 @@ A description for this error, containing its cause chain's description
 
 #### Defined in
 
-[src/app/error/error.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L106)
+[app/error/error.ts:95](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L95)
+
+___
+
+### getErrorCodeStack
+
+▸ **getErrorCodeStack**(`onlyICPSError?`): `string`[]
+
+Returns the list of error codes associated to this error.
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `onlyICPSError` | `boolean` | `false` | If set to true, will only take iCPS Errors into consideration |
+
+#### Returns
+
+`string`[]
+
+The stack of thrown errors, where 'last()' is the root cause
+
+#### Defined in
+
+[app/error/error.ts:133](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L133)
 
 ___
 
 ### getRootErrorCode
 
-▸ **getRootErrorCode**(): `string`
+▸ **getRootErrorCode**(`onlyICPSError?`): `string`
+
+Returns the root error code for this error.
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `onlyICPSError` | `boolean` | `false` | If set to true, will only take iCPS Errors into consideration |
 
 #### Returns
 
 `string`
 
-the error code for the first thrown iCPSError
+the error code for the first thrown error
 
 #### Defined in
 
-[src/app/error/error.ts:128](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L128)
-
-___
-
-### setWarning
-
-▸ **setWarning**(): [`iCPSError`](../wiki/app.error.error.iCPSError)
-
-Sets the severity of this error to warning
-
-#### Returns
-
-[`iCPSError`](../wiki/app.error.error.iCPSError)
-
-This object for chaining convenience
-
-#### Defined in
-
-[src/app/error/error.ts:97](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L97)
+[app/error/error.ts:123](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L123)
 
 ___
 
@@ -282,4 +296,4 @@ The error (if it already is an iCPSError), or a new iCPSError that attached the 
 
 #### Defined in
 
-[src/app/error/error.ts:149](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error.ts#L149)
+[app/error/error.ts:163](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L163)

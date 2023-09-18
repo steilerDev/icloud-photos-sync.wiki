@@ -2,11 +2,7 @@
 
 [lib/archive-engine/archive-engine](../wiki/lib.archive-engine.archive-engine).ArchiveEngine
 
-## Hierarchy
-
-- `EventEmitter`
-
-  ↳ **`ArchiveEngine`**
+This class handles the archiving of albums
 
 ## Table of contents
 
@@ -17,9 +13,7 @@
 ### Properties
 
 - [icloud](../wiki/lib.archive-engine.archive-engine.ArchiveEngine#icloud)
-- [logger](../wiki/lib.archive-engine.archive-engine.ArchiveEngine#logger)
 - [photosLibrary](../wiki/lib.archive-engine.archive-engine.ArchiveEngine#photoslibrary)
-- [remoteDelete](../wiki/lib.archive-engine.archive-engine.ArchiveEngine#remotedelete)
 
 ### Methods
 
@@ -31,7 +25,7 @@
 
 ### constructor
 
-• **new ArchiveEngine**(`app`)
+• **new ArchiveEngine**(`icloud`, `photosLibrary`)
 
 Creates a new Archive Engine object
 
@@ -39,15 +33,12 @@ Creates a new Archive Engine object
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `app` | [`ArchiveApp`](../wiki/app.icloud-app.ArchiveApp) | The application holding references to necessary objects (iCloud connection, Photos Library & CLI options) |
-
-#### Overrides
-
-EventEmitter.constructor
+| `icloud` | [`iCloud`](../wiki/lib.icloud.icloud.iCloud) | The iCloud connection |
+| `photosLibrary` | [`PhotosLibrary`](../wiki/lib.photos-library.photos-library.PhotosLibrary) | The local photos library |
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/archive-engine/archive-engine.ts#L40)
+[lib/archive-engine/archive-engine.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L31)
 
 ## Properties
 
@@ -59,19 +50,7 @@ The remote iCloud connection
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/archive-engine/archive-engine.ts#L34)
-
-___
-
-### logger
-
-• `Protected` **logger**: `Logger`
-
-Default logger for the class
-
-#### Defined in
-
-[src/lib/archive-engine/archive-engine.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/archive-engine/archive-engine.ts#L19)
+[lib/archive-engine/archive-engine.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L24)
 
 ___
 
@@ -83,19 +62,7 @@ The local photos library
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/archive-engine/archive-engine.ts#L29)
-
-___
-
-### remoteDelete
-
-• **remoteDelete**: `boolean`
-
-True if remote assets should be deleted upon archiving
-
-#### Defined in
-
-[src/lib/archive-engine/archive-engine.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/archive-engine/archive-engine.ts#L24)
+[lib/archive-engine/archive-engine.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L19)
 
 ## Methods
 
@@ -104,10 +71,6 @@ True if remote assets should be deleted upon archiving
 ▸ **archivePath**(`archivePath`, `assetList`): `Promise`<`void`\>
 
 This will archive an Album stored in the given location and delete it's remote representation, if remoteDelete is set
-
-**`Remarks`**
-
-This function expects the asset to be located in the primary zone - shared assets in folders is currently not supported by the api
 
 #### Parameters
 
@@ -122,9 +85,22 @@ This function expects the asset to be located in the primary zone - shared asset
 
 A Promise, that resolves once the path has been archived
 
+**`Remarks`**
+
+This function expects the asset to be located in the primary zone - shared assets in folders is currently not supported by the api
+
+**`Throws`**
+
+An iCPSError if the album could not be archived
+ ARCHIVE_START - When the archiving starts
+ PERSISTING_START - When the persisting starts
+ REMOTE_DELETE - When the remote deletion starts
+ ARCHIVE_DONE - When the archiving is done
+ ARCHIVE_ASSET_ERROR - When an error occurs while persisting an asset
+
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/archive-engine/archive-engine.ts#L54)
+[lib/archive-engine/archive-engine.ts:49](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L49)
 
 ___
 
@@ -145,11 +121,11 @@ Persists a locally cached asset in the proper folder - applying original files m
 
 `Promise`<`void`\>
 
-A Promise that resolves, once the file has been copied
+A Promise that resolves, once the file has been copied or rejects, in case there was an error
 
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:124](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/archive-engine/archive-engine.ts#L124)
+[lib/archive-engine/archive-engine.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L117)
 
 ___
 
@@ -158,10 +134,6 @@ ___
 ▸ **prepareForRemoteDeletion**(`assetPath`, `assetList`): `string`
 
 Prepares the asset for deletion
-
-**`Throws`**
-
-An ArchiveWarning if loading fails
 
 #### Parameters
 
@@ -176,6 +148,10 @@ An ArchiveWarning if loading fails
 
 A string containing the asset's recordName or undefined, if the asset should not be deleted
 
+**`Throws`**
+
+An iCPSError if loading fails
+
 #### Defined in
 
-[src/lib/archive-engine/archive-engine.ts:140](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/archive-engine/archive-engine.ts#L140)
+[lib/archive-engine/archive-engine.ts:133](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L133)

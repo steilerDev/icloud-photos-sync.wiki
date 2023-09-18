@@ -3,13 +3,6 @@
 [lib/icloud/mfa/mfa-server](../wiki/lib.icloud.mfa.mfa-server).MFAServer
 
 This objects starts a server, that will listen to incoming MFA codes and other MFA related commands
-todo - Implement re-request of MFA code
-
-## Hierarchy
-
-- `EventEmitter`
-
-  ↳ **`MFAServer`**
 
 ## Table of contents
 
@@ -19,9 +12,8 @@ todo - Implement re-request of MFA code
 
 ### Properties
 
-- [logger](../wiki/lib.icloud.mfa.mfa-server.MFAServer#logger)
 - [mfaMethod](../wiki/lib.icloud.mfa.mfa-server.MFAServer#mfamethod)
-- [port](../wiki/lib.icloud.mfa.mfa-server.MFAServer#port)
+- [mfaTimeout](../wiki/lib.icloud.mfa.mfa-server.MFAServer#mfatimeout)
 - [server](../wiki/lib.icloud.mfa.mfa-server.MFAServer#server)
 
 ### Methods
@@ -37,37 +29,16 @@ todo - Implement re-request of MFA code
 
 ### constructor
 
-• **new MFAServer**(`port?`)
+• **new MFAServer**()
 
 Creates the server object
-
-#### Parameters
-
-| Name | Type | Default value | Description |
-| :------ | :------ | :------ | :------ |
-| `port` | `number` | `80` | The port to listen on, defaults to 80 |
-
-#### Overrides
-
-EventEmitter.constructor
+ iCPSEventMFA.ERROR - When an error associated to the server occurs - Provides iCPSError as argument
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L40)
+[lib/icloud/mfa/mfa-server.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L45)
 
 ## Properties
-
-### logger
-
-• `Private` **logger**: `Logger`
-
-Default logger for this class
-
-#### Defined in
-
-[src/lib/icloud/mfa/mfa-server.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L19)
-
-___
 
 ### mfaMethod
 
@@ -77,19 +48,19 @@ Holds the MFA method used for this server
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L34)
+[lib/icloud/mfa/mfa-server.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L34)
 
 ___
 
-### port
+### mfaTimeout
 
-• **port**: `number`
+• **mfaTimeout**: `Timeout`
 
-Port to start server on
+Timer object to track timeout of MFA request
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L29)
+[lib/icloud/mfa/mfa-server.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L39)
 
 ___
 
@@ -101,7 +72,7 @@ The server object
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L24)
+[lib/icloud/mfa/mfa-server.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L29)
 
 ## Methods
 
@@ -109,14 +80,14 @@ The server object
 
 ▸ **handleMFACode**(`req`, `res`): `void`
 
-This function will handle requests send to the MFA Code Input Endpoint
+This function will handle requests send to the MFA code input endpoint
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `req` | `IncomingMessage` | The HTTP request object |
-| `res` | `ServerResponse`<`IncomingMessage`\> | The HTTP response object |
+| `res` | `ServerResponse`<`IncomingMessage`\> | The HTTP response object iCPSEventRuntimeWarning.MFA_ERROR - When the MFA code format is not as expected - Provides iCPSError as argument iCPSEventMFA.MFA_RECEIVED - When the MFA code was received - Provides MFA method and MFA code as arguments |
 
 #### Returns
 
@@ -124,7 +95,7 @@ This function will handle requests send to the MFA Code Input Endpoint
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:101](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L101)
+[lib/icloud/mfa/mfa-server.ts:127](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L127)
 
 ___
 
@@ -132,14 +103,14 @@ ___
 
 ▸ **handleMFAResend**(`req`, `res`): `void`
 
-This function will handle the request send to the MFA Code Resend Endpoint
+This function will handle the request send to the MFA code resend endpoint
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `req` | `IncomingMessage` | The HTTP request object |
-| `res` | `ServerResponse`<`IncomingMessage`\> | The HTTP response object |
+| `res` | `ServerResponse`<`IncomingMessage`\> | The HTTP response object iCPSEventRuntimeWarning.MFA_ERROR - When the MFA resend method is not as expected - Provides iCPSError as argument iCPSEventMFA.MFA_RESEND - When the MFA code resend was requested - Provides MFA method as argument |
 
 #### Returns
 
@@ -147,7 +118,7 @@ This function will handle the request send to the MFA Code Resend Endpoint
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:123](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L123)
+[lib/icloud/mfa/mfa-server.ts:150](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L150)
 
 ___
 
@@ -162,7 +133,7 @@ Handles incoming http requests
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `req` | `IncomingMessage` | The HTTP request object |
-| `res` | `ServerResponse`<`IncomingMessage`\> | The HTTP response object |
+| `res` | `ServerResponse`<`IncomingMessage`\> | The HTTP response object iCPSEventRuntimeWarning.MFA_ERROR - When the request method or endpoint of server could not be found - Provides iCPSError as argument |
 
 #### Returns
 
@@ -170,7 +141,7 @@ Handles incoming http requests
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L68)
+[lib/icloud/mfa/mfa-server.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L94)
 
 ___
 
@@ -194,7 +165,7 @@ This function will send a response, based on its input variables
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:152](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L152)
+[lib/icloud/mfa/mfa-server.ts:179](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L179)
 
 ___
 
@@ -203,6 +174,9 @@ ___
 ▸ **startServer**(): `void`
 
 Starts the server and listens for incoming requests to perform MFA actions
+ iCPSEventMFA.STARTED - When the server has started - Provides port number as argument
+ iCPSEventMFA.MFA_NOT_PROVIDED - When the MFA code was not provided within timeout period - Provides MFA method and iCPSError as arguments
+ iCPSEventMFA.ERROR - When an error associated to the server startup occurs - Provides iCPSError as argument
 
 #### Returns
 
@@ -210,7 +184,7 @@ Starts the server and listens for incoming requests to perform MFA actions
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L54)
+[lib/icloud/mfa/mfa-server.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L68)
 
 ___
 
@@ -218,7 +192,7 @@ ___
 
 ▸ **stopServer**(): `void`
 
-Stops the server
+Stops the server and clears any outstanding timeout
 
 #### Returns
 
@@ -226,4 +200,4 @@ Stops the server
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-server.ts:160](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-server.ts#L160)
+[lib/icloud/mfa/mfa-server.ts:187](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L187)

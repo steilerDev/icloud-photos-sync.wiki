@@ -18,9 +18,7 @@ This app will allow running in scheduled daemon mode - where a sync is executed 
 
 ### Properties
 
-- [event](../wiki/app.icloud-app.DaemonApp#event)
 - [job](../wiki/app.icloud-app.DaemonApp#job)
-- [options](../wiki/app.icloud-app.DaemonApp#options)
 
 ### Methods
 
@@ -31,75 +29,36 @@ This app will allow running in scheduled daemon mode - where a sync is executed 
 
 ### constructor
 
-• **new DaemonApp**(`options`)
+• **new DaemonApp**()
 
-Builds the app
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) | CLI Options for the app |
-
-#### Overrides
+#### Inherited from
 
 [iCPSApp](../wiki/app.icloud-app.iCPSApp).[constructor](../wiki/app.icloud-app.iCPSApp#constructor)
 
-#### Defined in
-
-[src/app/icloud-app.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L67)
-
 ## Properties
-
-### event
-
-• **event**: [`DaemonAppEvents`](../wiki/app.icloud-app.DaemonAppEvents)
-
-EventEmitter to notify EventHandlers
-
-#### Defined in
-
-[src/app/icloud-app.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L61)
-
-___
 
 ### job
 
-• `Optional` **job**: `Cron`
+• **job**: `Cron`
 
 Holds the cron job
 
 #### Defined in
 
-[src/app/icloud-app.ts:56](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L56)
-
-___
-
-### options
-
-• **options**: [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions)
-
-#### Inherited from
-
-[iCPSApp](../wiki/app.icloud-app.iCPSApp).[options](../wiki/app.icloud-app.iCPSApp#options)
-
-#### Defined in
-
-[src/app/icloud-app.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L25)
+[app/icloud-app.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L37)
 
 ## Methods
 
 ### performScheduledSync
 
-▸ **performScheduledSync**(`eventHandlers`, `syncApp?`): `Promise`<`void`\>
+▸ **performScheduledSync**(`syncApp?`): `Promise`<`void`\>
 
-Perform a scheduled sync using the provided event handlers
+Perform a scheduled sync
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `eventHandlers` | [`EventHandler`](../wiki/app.event.event-handler.EventHandler)[] | Event handlers of daemon app |
 | `syncApp` | [`SyncApp`](../wiki/app.icloud-app.SyncApp) | Parametrized for testability - will be freshly initiated if omitted |
 
 #### Returns
@@ -108,21 +67,15 @@ Perform a scheduled sync using the provided event handlers
 
 #### Defined in
 
-[src/app/icloud-app.ts:89](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L89)
+[app/icloud-app.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L54)
 
 ___
 
 ### run
 
-▸ **run**(`...eventHandlers`): `Promise`<`void`\>
+▸ **run**(): `Promise`<`void`\>
 
 Schedule the synchronization based on the provided cron string
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `...eventHandlers` | [`EventHandler`](../wiki/app.event.event-handler.EventHandler)[] |
 
 #### Returns
 
@@ -136,4 +89,4 @@ Once the job has been scheduled
 
 #### Defined in
 
-[src/app/icloud-app.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L76)
+[app/icloud-app.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L43)

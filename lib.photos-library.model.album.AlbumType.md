@@ -20,7 +20,7 @@ Potential AlbumTypes
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L12)
+[lib/photos-library/model/album.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/album.ts#L13)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:13](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L13)
+[lib/photos-library/model/album.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/album.ts#L14)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[src/lib/photos-library/model/album.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/album.ts#L11)
+[lib/photos-library/model/album.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/album.ts#L12)

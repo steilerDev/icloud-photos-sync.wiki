@@ -20,7 +20,7 @@ Indicating, which MFA method should be used
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-method.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-method.ts#L10)
+[lib/icloud/mfa/mfa-method.ts:7](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L7)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-method.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-method.ts#L11)
+[lib/icloud/mfa/mfa-method.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L8)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[src/lib/icloud/mfa/mfa-method.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/mfa/mfa-method.ts#L12)
+[lib/icloud/mfa/mfa-method.ts:9](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L9)

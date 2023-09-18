@@ -6,7 +6,7 @@ This application will perform a synchronization of the provided Photos Library u
 
 ## Hierarchy
 
-- [`iCloudApp`](../wiki/app.icloud-app.iCloudApp)
+- `iCloudApp`
 
   ↳ **`SyncApp`**
 
@@ -21,7 +21,6 @@ This application will perform a synchronization of the provided Photos Library u
 ### Properties
 
 - [icloud](../wiki/app.icloud-app.SyncApp#icloud)
-- [options](../wiki/app.icloud-app.SyncApp#options)
 - [photosLibrary](../wiki/app.icloud-app.SyncApp#photoslibrary)
 - [syncEngine](../wiki/app.icloud-app.SyncApp#syncengine)
 
@@ -36,23 +35,17 @@ This application will perform a synchronization of the provided Photos Library u
 
 ### constructor
 
-• **new SyncApp**(`options`)
+• **new SyncApp**()
 
 Creates and sets up the necessary infrastructure for this app
 
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) | The parsed CLI options |
-
 #### Overrides
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[constructor](../wiki/app.icloud-app.iCloudApp#constructor)
+iCloudApp.constructor
 
 #### Defined in
 
-[src/app/icloud-app.ts:246](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L246)
+[app/icloud-app.ts:221](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L221)
 
 ## Properties
 
@@ -64,25 +57,11 @@ This sessions' iCloud object
 
 #### Inherited from
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[icloud](../wiki/app.icloud-app.iCloudApp#icloud)
+iCloudApp.icloud
 
 #### Defined in
 
-[src/app/icloud-app.ts:110](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L110)
-
-___
-
-### options
-
-• **options**: [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions)
-
-#### Inherited from
-
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[options](../wiki/app.icloud-app.iCloudApp#options)
-
-#### Defined in
-
-[src/app/icloud-app.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L25)
+[app/icloud-app.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L76)
 
 ___
 
@@ -94,7 +73,7 @@ This sessions' Photos Library object
 
 #### Defined in
 
-[src/app/icloud-app.ts:235](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L235)
+[app/icloud-app.ts:211](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L211)
 
 ___
 
@@ -106,7 +85,7 @@ This sessions' Sync Engine object
 
 #### Defined in
 
-[src/app/icloud-app.ts:240](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L240)
+[app/icloud-app.ts:216](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L216)
 
 ## Methods
 
@@ -116,21 +95,21 @@ This sessions' Sync Engine object
 
 Tries to acquire the lock for the local library to execute a sync
 
-**`Throws`**
-
-A Library Error, if the lock could not be acquired
-
 #### Returns
 
 `Promise`<`void`\>
 
+**`Throws`**
+
+An iCPSError, if the lock could not be acquired
+
 #### Inherited from
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[acquireLibraryLock](../wiki/app.icloud-app.iCloudApp#acquirelibrarylock)
+iCloudApp.acquireLibraryLock
 
 #### Defined in
 
-[src/app/icloud-app.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L165)
+[app/icloud-app.ts:128](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L128)
 
 ___
 
@@ -146,11 +125,11 @@ Removes all established event listeners and releases the library lock
 
 #### Overrides
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[clean](../wiki/app.icloud-app.iCloudApp#clean)
+iCloudApp.clean
 
 #### Defined in
 
-[src/app/icloud-app.ts:277](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L277)
+[app/icloud-app.ts:254](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L254)
 
 ___
 
@@ -160,50 +139,44 @@ ___
 
 Tries to release the lock for the local library after completing a sync
 
-**`Throws`**
-
-A Library Error, if the lock could not be released
-
 #### Returns
 
 `Promise`<`void`\>
 
+**`Throws`**
+
+An iCPSError, if the lock could not be released
+
 #### Inherited from
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[releaseLibraryLock](../wiki/app.icloud-app.iCloudApp#releaselibrarylock)
+iCloudApp.releaseLibraryLock
 
 #### Defined in
 
-[src/app/icloud-app.ts:184](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L184)
+[app/icloud-app.ts:147](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L147)
 
 ___
 
 ### run
 
-▸ **run**(`...eventHandlers`): `Promise`<`unknown`\>
+▸ **run**(): `Promise`<`unknown`\>
 
 Runs the synchronization of the local Photo Library
-
-**`Throws`**
-
-A SyncError in case an error occurs
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `...eventHandlers` | [`EventHandler`](../wiki/app.event.event-handler.EventHandler)[] | A list of EventHandlers that will be registering relevant objects |
 
 #### Returns
 
 `Promise`<`unknown`\>
 
-A Promise that resolves to a tuple containing a list of assets as fetched from the remote state. It can be assumed that this reflects the local state (given a warning free execution of the sync).
+A Promise that resolves to a tuple containing containing the list of assets and albums as fetched from the remote state. The returned arrays might be empty, if the iCloud connection was not established successfully.
+
+**`Throws`**
+
+An iCPSError in case an error occurs
 
 #### Overrides
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[run](../wiki/app.icloud-app.iCloudApp#run)
+iCloudApp.run
 
 #### Defined in
 
-[src/app/icloud-app.ts:258](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L258)
+[app/icloud-app.ts:232](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L232)

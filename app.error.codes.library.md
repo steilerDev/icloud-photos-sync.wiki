@@ -7,16 +7,10 @@
 - [ASSET\_MODIFICATION\_TIME](../wiki/app.error.codes.library#asset_modification_time)
 - [ASSET\_NOT\_FOUND](../wiki/app.error.codes.library#asset_not_found)
 - [ASSET\_SIZE](../wiki/app.error.codes.library#asset_size)
-- [DEAD\_SYMLINK](../wiki/app.error.codes.library#dead_symlink)
 - [EXISTS](../wiki/app.error.codes.library#exists)
-- [EXTRANEOUS\_FILE](../wiki/app.error.codes.library#extraneous_file)
 - [FIND\_PATH](../wiki/app.error.codes.library#find_path)
-- [INVALID\_ASSET](../wiki/app.error.codes.library#invalid_asset)
-- [INVALID\_FILE](../wiki/app.error.codes.library#invalid_file)
-- [LINK](../wiki/app.error.codes.library#link)
 - [LOCKED](../wiki/app.error.codes.library#locked)
 - [LOCK\_ACQUISITION](../wiki/app.error.codes.library#lock_acquisition)
-- [LOCK\_RELEASE](../wiki/app.error.codes.library#lock_release)
 - [MULTIPLE\_MATCHES](../wiki/app.error.codes.library#multiple_matches)
 - [NOT\_EMPTY](../wiki/app.error.codes.library#not_empty)
 - [NO\_DISTANCE\_TO\_ROOT](../wiki/app.error.codes.library#no_distance_to_root)
@@ -24,6 +18,7 @@
 - [UNKNOWN\_FILETYPE\_DESCRIPTOR](../wiki/app.error.codes.library#unknown_filetype_descriptor)
 - [UNKNOWN\_FILETYPE\_EXTENSION](../wiki/app.error.codes.library#unknown_filetype_extension)
 - [UNKNOWN\_SYMLINK\_ERROR](../wiki/app.error.codes.library#unknown_symlink_error)
+- [VERSION\_MISMATCH](../wiki/app.error.codes.library#version_mismatch)
 
 ## Variables
 
@@ -33,7 +28,7 @@
 
 #### Defined in
 
-[src/app/error/codes/library.ts:78](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L78)
+[app/error/codes/library.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L54)
 
 ___
 
@@ -43,7 +38,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:74](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L74)
+[app/error/codes/library.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L50)
 
 ___
 
@@ -53,17 +48,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:82](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L82)
-
-___
-
-### DEAD\_SYMLINK
-
-• `Const` **DEAD\_SYMLINK**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
-
-#### Defined in
-
-[src/app/error/codes/library.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L22)
+[app/error/codes/library.ts:58](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L58)
 
 ___
 
@@ -73,17 +58,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L46)
-
-___
-
-### EXTRANEOUS\_FILE
-
-• `Const` **EXTRANEOUS\_FILE**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
-
-#### Defined in
-
-[src/app/error/codes/library.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L30)
+[app/error/codes/library.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L30)
 
 ___
 
@@ -93,37 +68,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L54)
-
-___
-
-### INVALID\_ASSET
-
-• `Const` **INVALID\_ASSET**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
-
-#### Defined in
-
-[src/app/error/codes/library.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L34)
-
-___
-
-### INVALID\_FILE
-
-• `Const` **INVALID\_FILE**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
-
-#### Defined in
-
-[src/app/error/codes/library.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L18)
-
-___
-
-### LINK
-
-• `Const` **LINK**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
-
-#### Defined in
-
-[src/app/error/codes/library.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L50)
+[app/error/codes/library.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L34)
 
 ___
 
@@ -133,7 +78,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:70](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L70)
+[app/error/codes/library.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L46)
 
 ___
 
@@ -143,17 +88,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L62)
-
-___
-
-### LOCK\_RELEASE
-
-• `Const` **LOCK\_RELEASE**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
-
-#### Defined in
-
-[src/app/error/codes/library.ts:66](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L66)
+[app/error/codes/library.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L42)
 
 ___
 
@@ -163,7 +98,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L42)
+[app/error/codes/library.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L26)
 
 ___
 
@@ -173,7 +108,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:58](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L58)
+[app/error/codes/library.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L38)
 
 ___
 
@@ -183,7 +118,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L6)
+[app/error/codes/library.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L6)
 
 ___
 
@@ -193,7 +128,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L38)
+[app/error/codes/library.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L22)
 
 ___
 
@@ -203,7 +138,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L10)
+[app/error/codes/library.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L10)
 
 ___
 
@@ -213,7 +148,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L14)
+[app/error/codes/library.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L14)
 
 ___
 
@@ -223,4 +158,14 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/library.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/library.ts#L26)
+[app/error/codes/library.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L18)
+
+___
+
+### VERSION\_MISMATCH
+
+• `Const` **VERSION\_MISMATCH**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
+
+#### Defined in
+
+[app/error/codes/library.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/library.ts#L62)

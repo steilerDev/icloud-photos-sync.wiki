@@ -6,11 +6,9 @@
 
 - [ArchiveApp](../wiki/app.icloud-app.ArchiveApp)
 - [DaemonApp](../wiki/app.icloud-app.DaemonApp)
-- [DaemonAppEvents](../wiki/app.icloud-app.DaemonAppEvents)
 - [SyncApp](../wiki/app.icloud-app.SyncApp)
 - [TokenApp](../wiki/app.icloud-app.TokenApp)
 - [iCPSApp](../wiki/app.icloud-app.iCPSApp)
-- [iCloudApp](../wiki/app.icloud-app.iCloudApp)
 
 ### Variables
 
@@ -26,4 +24,4 @@ Filename for library lock file located in DATA_DIR
 
 #### Defined in
 
-[src/app/icloud-app.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L22)
+[app/icloud-app.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L18)

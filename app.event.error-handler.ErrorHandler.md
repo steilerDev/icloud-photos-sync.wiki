@@ -2,17 +2,7 @@
 
 [app/event/error-handler](../wiki/app.event.error-handler).ErrorHandler
 
-This class handles errors thrown or `HANDLER_EVENT` emitted by classes of this application
-
-## Hierarchy
-
-- `EventEmitter`
-
-  ↳ **`ErrorHandler`**
-
-## Implements
-
-- [`EventHandler`](../wiki/app.event.event-handler.EventHandler)
+This class handles errors and error reporting
 
 ## Table of contents
 
@@ -23,35 +13,28 @@ This class handles errors thrown or `HANDLER_EVENT` emitted by classes of this a
 ### Properties
 
 - [btClient](../wiki/app.event.error-handler.ErrorHandler#btclient)
-- [verbose](../wiki/app.event.error-handler.ErrorHandler#verbose)
 
 ### Methods
 
-- [handle](../wiki/app.event.error-handler.ErrorHandler#handle)
-- [registerObjects](../wiki/app.event.error-handler.ErrorHandler#registerobjects)
+- [compressStream](../wiki/app.event.error-handler.ErrorHandler#compressstream)
+- [handleError](../wiki/app.event.error-handler.ErrorHandler#handleerror)
+- [handleFiletype](../wiki/app.event.error-handler.ErrorHandler#handlefiletype)
+- [prepareAttachments](../wiki/app.event.error-handler.ErrorHandler#prepareattachments)
+- [prepareHarFile](../wiki/app.event.error-handler.ErrorHandler#prepareharfile)
+- [prepareLogFile](../wiki/app.event.error-handler.ErrorHandler#preparelogfile)
+- [registerBreadcrumbs](../wiki/app.event.error-handler.ErrorHandler#registerbreadcrumbs)
 - [reportError](../wiki/app.event.error-handler.ErrorHandler#reporterror)
-- [reportSyncStart](../wiki/app.event.error-handler.ErrorHandler#reportsyncstart)
-- [cleanEnv](../wiki/app.event.error-handler.ErrorHandler#cleanenv)
+- [maskConfidentialData](../wiki/app.event.error-handler.ErrorHandler#maskconfidentialdata)
 
 ## Constructors
 
 ### constructor
 
-• **new ErrorHandler**(`options`)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) |
-
-#### Overrides
-
-EventEmitter.constructor
+• **new ErrorHandler**()
 
 #### Defined in
 
-[src/app/event/error-handler.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L46)
+[app/event/error-handler.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L46)
 
 ## Properties
 
@@ -63,33 +46,45 @@ The error reporting client - if activated
 
 #### Defined in
 
-[src/app/event/error-handler.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L39)
-
-___
-
-### verbose
-
-• **verbose**: `boolean` = `false`
-
-Flag to indicate verbose error output
-
-#### Defined in
-
-[src/app/event/error-handler.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L44)
+[app/event/error-handler.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L44)
 
 ## Methods
 
-### handle
+### compressStream
 
-▸ **handle**(`err`): `Promise`<`void`\>
+▸ **compressStream**(`data`): `Promise`<`Buffer`\>
 
-Handles a given error. Report fatal errors and provide appropriate output.
+Compresses the provided data stream into a Buffer object, using the brotli algorithm
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `err` | `unknown` | The occurred error |
+| `data` | `Readable` | A readable stream of uncompressed data |
+
+#### Returns
+
+`Promise`<`Buffer`\>
+
+A buffer containing the compressed data
+
+#### Defined in
+
+[app/event/error-handler.ts:442](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L442)
+
+___
+
+### handleError
+
+▸ **handleError**(`err`): `Promise`<`void`\>
+
+Handles a given error, by providing error reporting (if enabled)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `err` | `unknown` | The occurred error iCPSEventRuntimeError.HANDLED_ERROR - providing the handled iCPSError as argument once the error was handled |
 
 #### Returns
 
@@ -97,33 +92,101 @@ Handles a given error. Report fatal errors and provide appropriate output.
 
 #### Defined in
 
-[src/app/event/error-handler.ts:81](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L81)
+[app/event/error-handler.ts:118](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L118)
 
 ___
 
-### registerObjects
+### handleFiletype
 
-▸ **registerObjects**(`...objects`): `void`
+▸ **handleFiletype**(`_ext`, `_descriptor?`): `Promise`<`void`\>
 
-Registers an event listener for `HANDLER_EVENT` on the provided object.
+Creates a specific error report, in case an unknown filetype descriptor/extension is detected
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...objects` | `EventEmitter`[] | A list of EventEmitter, which will emit `HANDLER_EVENT` |
+| `_ext` | `string` | The unknown extension |
+| `_descriptor` | `string` | The unknown descriptor, can be empty |
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[app/event/error-handler.ts:137](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L137)
+
+___
+
+### prepareAttachments
+
+▸ **prepareAttachments**(): `Promise`<`BacktraceAttachment`<`unknown`\>[]\>
+
+Prepares and compresses the error attachments
+
+#### Returns
+
+`Promise`<`BacktraceAttachment`<`unknown`\>[]\>
+
+A promise that resolves to an array of buffer attachments
+
+#### Defined in
+
+[app/event/error-handler.ts:343](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L343)
+
+___
+
+### prepareHarFile
+
+▸ **prepareHarFile**(): `Promise`<`Buffer`\>
+
+Prepares the HAR file for submission
+
+#### Returns
+
+`Promise`<`Buffer`\>
+
+A promise that resolves to a Buffer holding the prepared HAR file, or undefined if no file is available - compressed using the brotli algorithm
+
+#### Defined in
+
+[app/event/error-handler.ts:417](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L417)
+
+___
+
+### prepareLogFile
+
+▸ **prepareLogFile**(): `Promise`<`Buffer`\>
+
+Prepares the log file for submission.
+This function extracts relevant parts of the log file, in order to streamline error reporting
+
+#### Returns
+
+`Promise`<`Buffer`\>
+
+A promise that resolves to a Buffer holding the prepared log file - compressed using the brotli algorithm
+
+#### Defined in
+
+[app/event/error-handler.ts:370](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L370)
+
+___
+
+### registerBreadcrumbs
+
+▸ **registerBreadcrumbs**(): `void`
+
+Registers event listeners to provide breadcrumbs
 
 #### Returns
 
 `void`
 
-#### Implementation of
-
-[EventHandler](../wiki/app.event.event-handler.EventHandler).[registerObjects](../wiki/app.event.event-handler.EventHandler#registerobjects)
-
 #### Defined in
 
-[src/app/event/error-handler.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L116)
+[app/event/error-handler.ts:158](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L158)
 
 ___
 
@@ -143,41 +206,32 @@ Reports the provided error to the error reporting backend
 
 `Promise`<`string`\>
 
-- An unique error code
+- An unique error code for tracing
 
 #### Defined in
 
-[src/app/event/error-handler.ts:134](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L134)
+[app/event/error-handler.ts:319](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L319)
 
 ___
 
-### reportSyncStart
+### maskConfidentialData
 
-▸ **reportSyncStart**(): `Promise`<`void`\>
+▸ `Static` **maskConfidentialData**(`input`): `string`
 
-Reports a scheduled sync start
-Only runs if this.btClient is defined (i.e. error reporting is enabled)
+This function masks confidential data from the provided input string
 
-#### Returns
+#### Parameters
 
-`Promise`<`void`\>
-
-#### Defined in
-
-[src/app/event/error-handler.ts:154](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L154)
-
-___
-
-### cleanEnv
-
-▸ `Static` **cleanEnv**(): `void`
-
-This function removes confidential data from the environment after parsing arguments, to make sure, nothing is collected.
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `input` | `string` | The input string to mask |
 
 #### Returns
 
-`void`
+`string`
+
+The string, with masked confidential data
 
 #### Defined in
 
-[src/app/event/error-handler.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/event/error-handler.ts#L165)
+[app/event/error-handler.ts:458](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L458)

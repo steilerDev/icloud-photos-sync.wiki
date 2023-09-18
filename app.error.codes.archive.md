@@ -6,6 +6,7 @@
 
 - [LOAD\_FAILED](../wiki/app.error.codes.archive#load_failed)
 - [NON\_ALBUM](../wiki/app.error.codes.archive#non_album)
+- [NO\_ASSETS](../wiki/app.error.codes.archive#no_assets)
 - [NO\_REMOTE\_ASSET](../wiki/app.error.codes.archive#no_remote_asset)
 - [NO\_REMOTE\_RECORD\_NAME](../wiki/app.error.codes.archive#no_remote_record_name)
 - [PERSIST\_FAILED](../wiki/app.error.codes.archive#persist_failed)
@@ -20,7 +21,7 @@
 
 #### Defined in
 
-[src/app/error/codes/archive.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/archive.ts#L14)
+[app/error/codes/archive.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/archive.ts#L18)
 
 ___
 
@@ -30,7 +31,17 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/archive.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/archive.ts#L10)
+[app/error/codes/archive.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/archive.ts#L14)
+
+___
+
+### NO\_ASSETS
+
+• `Const` **NO\_ASSETS**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
+
+#### Defined in
+
+[app/error/codes/archive.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/archive.ts#L6)
 
 ___
 
@@ -40,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/archive.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/archive.ts#L26)
+[app/error/codes/archive.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/archive.ts#L30)
 
 ___
 
@@ -50,7 +61,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/archive.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/archive.ts#L30)
+[app/error/codes/archive.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/archive.ts#L34)
 
 ___
 
@@ -60,7 +71,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/archive.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/archive.ts#L18)
+[app/error/codes/archive.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/archive.ts#L22)
 
 ___
 
@@ -70,7 +81,7 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/archive.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/archive.ts#L22)
+[app/error/codes/archive.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/archive.ts#L26)
 
 ___
 
@@ -80,4 +91,4 @@ ___
 
 #### Defined in
 
-[src/app/error/codes/archive.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/codes/archive.ts#L6)
+[app/error/codes/archive.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/archive.ts#L10)

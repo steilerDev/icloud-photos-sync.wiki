@@ -6,7 +6,7 @@ This application will print the locally stored token, acquire a new one (if nece
 
 ## Hierarchy
 
-- [`iCloudApp`](../wiki/app.icloud-app.iCloudApp)
+- `iCloudApp`
 
   ↳ **`TokenApp`**
 
@@ -19,7 +19,6 @@ This application will print the locally stored token, acquire a new one (if nece
 ### Properties
 
 - [icloud](../wiki/app.icloud-app.TokenApp#icloud)
-- [options](../wiki/app.icloud-app.TokenApp#options)
 
 ### Methods
 
@@ -32,23 +31,17 @@ This application will print the locally stored token, acquire a new one (if nece
 
 ### constructor
 
-• **new TokenApp**(`options`)
+• **new TokenApp**()
 
 Creates and sets up the necessary infrastructure
 
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) | The parsed CLI options |
-
 #### Inherited from
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[constructor](../wiki/app.icloud-app.iCloudApp#constructor)
+iCloudApp.constructor
 
 #### Defined in
 
-[src/app/icloud-app.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L116)
+[app/icloud-app.ts:81](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L81)
 
 ## Properties
 
@@ -60,25 +53,11 @@ This sessions' iCloud object
 
 #### Inherited from
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[icloud](../wiki/app.icloud-app.iCloudApp#icloud)
+iCloudApp.icloud
 
 #### Defined in
 
-[src/app/icloud-app.ts:110](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L110)
-
-___
-
-### options
-
-• **options**: [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions)
-
-#### Inherited from
-
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[options](../wiki/app.icloud-app.iCloudApp#options)
-
-#### Defined in
-
-[src/app/icloud-app.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L25)
+[app/icloud-app.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L76)
 
 ## Methods
 
@@ -88,21 +67,21 @@ ___
 
 Tries to acquire the lock for the local library to execute a sync
 
-**`Throws`**
-
-A Library Error, if the lock could not be acquired
-
 #### Returns
 
 `Promise`<`void`\>
 
+**`Throws`**
+
+An iCPSError, if the lock could not be acquired
+
 #### Inherited from
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[acquireLibraryLock](../wiki/app.icloud-app.iCloudApp#acquirelibrarylock)
+iCloudApp.acquireLibraryLock
 
 #### Defined in
 
-[src/app/icloud-app.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L165)
+[app/icloud-app.ts:128](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L128)
 
 ___
 
@@ -116,13 +95,13 @@ Removes all established event listeners and releases the library lock
 
 `Promise`<`void`\>
 
-#### Inherited from
+#### Overrides
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[clean](../wiki/app.icloud-app.iCloudApp#clean)
+iCloudApp.clean
 
 #### Defined in
 
-[src/app/icloud-app.ts:156](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L156)
+[app/icloud-app.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L198)
 
 ___
 
@@ -132,39 +111,29 @@ ___
 
 Tries to release the lock for the local library after completing a sync
 
-**`Throws`**
-
-A Library Error, if the lock could not be released
-
 #### Returns
 
 `Promise`<`void`\>
 
+**`Throws`**
+
+An iCPSError, if the lock could not be released
+
 #### Inherited from
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[releaseLibraryLock](../wiki/app.icloud-app.iCloudApp#releaselibrarylock)
+iCloudApp.releaseLibraryLock
 
 #### Defined in
 
-[src/app/icloud-app.ts:184](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L184)
+[app/icloud-app.ts:147](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L147)
 
 ___
 
 ### run
 
-▸ **run**(`...eventHandlers`): `Promise`<`unknown`\>
+▸ **run**(): `Promise`<`unknown`\>
 
 This function will validate the currently stored account token and print it afterwards
-
-**`Throws`**
-
-A TokenError in case an error occurs
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `...eventHandlers` | [`EventHandler`](../wiki/app.event.event-handler.EventHandler)[] | A list of EventHandlers that will be registering relevant objects |
 
 #### Returns
 
@@ -172,10 +141,16 @@ A TokenError in case an error occurs
 
 A promise that resolves once the operation has been completed
 
+**`Throws`**
+
+An iCPSError in case an error occurs
+ iCPSEventPhotos.READY - Once the token has been validated in order for the Promise to resolve
+ iCPSEventApp.TOKEN - Once the token has been validated in order for the CLI to print it
+
 #### Overrides
 
-[iCloudApp](../wiki/app.icloud-app.iCloudApp).[run](../wiki/app.icloud-app.iCloudApp#run)
+iCloudApp.run
 
 #### Defined in
 
-[src/app/icloud-app.ts:210](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L210)
+[app/icloud-app.ts:174](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L174)

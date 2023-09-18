@@ -41,7 +41,7 @@ Name of the application that made changes to the file
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:98](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-parser.ts#L98)
+[lib/icloud/icloud-photos/query-parser.ts:98](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L98)
 
 ___
 
@@ -53,7 +53,7 @@ If the resource is favorite, '1' if 'true'
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:114](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-parser.ts#L114)
+[lib/icloud/icloud-photos/query-parser.ts:114](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L114)
 
 ___
 
@@ -65,7 +65,7 @@ The hash of a CPLMaster record
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-parser.ts#L102)
+[lib/icloud/icloud-photos/query-parser.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L102)
 
 ___
 
@@ -77,7 +77,7 @@ Timestamp in nanoseconds since epoch
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:118](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-parser.ts#L118)
+[lib/icloud/icloud-photos/query-parser.ts:118](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L118)
 
 ___
 
@@ -89,7 +89,7 @@ UUID of the asset
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-parser.ts#L94)
+[lib/icloud/icloud-photos/query-parser.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L94)
 
 ___
 
@@ -101,7 +101,7 @@ The 'current' resource
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-parser.ts#L106)
+[lib/icloud/icloud-photos/query-parser.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L106)
 
 ___
 
@@ -113,7 +113,7 @@ The type of resource
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:110](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-parser.ts#L110)
+[lib/icloud/icloud-photos/query-parser.ts:110](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L110)
 
 ___
 
@@ -125,7 +125,7 @@ The zone name where the asset resides
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:123](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-parser.ts#L123)
+[lib/icloud/icloud-photos/query-parser.ts:123](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L123)
 
 ## Methods
 
@@ -147,4 +147,4 @@ Parses from a record sourced through the API
 
 #### Defined in
 
-[src/lib/icloud/icloud-photos/query-parser.ts:129](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud-photos/query-parser.ts#L129)
+[lib/icloud/icloud-photos/query-parser.ts:129](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L129)

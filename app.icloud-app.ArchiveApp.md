@@ -21,7 +21,6 @@ This application will first perform a synchronization and then archive a given l
 - [archiveEngine](../wiki/app.icloud-app.ArchiveApp#archiveengine)
 - [archivePath](../wiki/app.icloud-app.ArchiveApp#archivepath)
 - [icloud](../wiki/app.icloud-app.ArchiveApp#icloud)
-- [options](../wiki/app.icloud-app.ArchiveApp#options)
 - [photosLibrary](../wiki/app.icloud-app.ArchiveApp#photoslibrary)
 - [syncEngine](../wiki/app.icloud-app.ArchiveApp#syncengine)
 
@@ -36,7 +35,7 @@ This application will first perform a synchronization and then archive a given l
 
 ### constructor
 
-• **new ArchiveApp**(`options`, `archivePath`)
+• **new ArchiveApp**(`archivePath`)
 
 Creates and sets up the necessary infrastructure for this app
 
@@ -44,7 +43,6 @@ Creates and sets up the necessary infrastructure for this app
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `options` | [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions) | The parsed CLI options |
 | `archivePath` | `string` | The path to the folder that should get archived |
 
 #### Overrides
@@ -53,7 +51,7 @@ Creates and sets up the necessary infrastructure for this app
 
 #### Defined in
 
-[src/app/icloud-app.ts:302](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L302)
+[app/icloud-app.ts:277](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L277)
 
 ## Properties
 
@@ -65,7 +63,7 @@ This sessions' Archive Engine object
 
 #### Defined in
 
-[src/app/icloud-app.ts:290](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L290)
+[app/icloud-app.ts:266](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L266)
 
 ___
 
@@ -77,7 +75,7 @@ The local path to be archived
 
 #### Defined in
 
-[src/app/icloud-app.ts:295](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L295)
+[app/icloud-app.ts:271](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L271)
 
 ___
 
@@ -93,21 +91,7 @@ This sessions' iCloud object
 
 #### Defined in
 
-[src/app/icloud-app.ts:110](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L110)
-
-___
-
-### options
-
-• **options**: [`iCPSAppOptions`](../wiki/app.factory#icpsappoptions)
-
-#### Inherited from
-
-[SyncApp](../wiki/app.icloud-app.SyncApp).[options](../wiki/app.icloud-app.SyncApp#options)
-
-#### Defined in
-
-[src/app/icloud-app.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L25)
+[app/icloud-app.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L76)
 
 ___
 
@@ -123,7 +107,7 @@ This sessions' Photos Library object
 
 #### Defined in
 
-[src/app/icloud-app.ts:235](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L235)
+[app/icloud-app.ts:211](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L211)
 
 ___
 
@@ -139,7 +123,7 @@ This sessions' Sync Engine object
 
 #### Defined in
 
-[src/app/icloud-app.ts:240](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L240)
+[app/icloud-app.ts:216](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L216)
 
 ## Methods
 
@@ -149,13 +133,13 @@ This sessions' Sync Engine object
 
 Tries to acquire the lock for the local library to execute a sync
 
-**`Throws`**
-
-A Library Error, if the lock could not be acquired
-
 #### Returns
 
 `Promise`<`void`\>
+
+**`Throws`**
+
+An iCPSError, if the lock could not be acquired
 
 #### Inherited from
 
@@ -163,7 +147,7 @@ A Library Error, if the lock could not be acquired
 
 #### Defined in
 
-[src/app/icloud-app.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L165)
+[app/icloud-app.ts:128](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L128)
 
 ___
 
@@ -183,7 +167,7 @@ Removes all established event listeners and releases the library lock
 
 #### Defined in
 
-[src/app/icloud-app.ts:334](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L334)
+[app/icloud-app.ts:306](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L306)
 
 ___
 
@@ -193,13 +177,13 @@ ___
 
 Tries to release the lock for the local library after completing a sync
 
-**`Throws`**
-
-A Library Error, if the lock could not be released
-
 #### Returns
 
 `Promise`<`void`\>
+
+**`Throws`**
+
+An iCPSError, if the lock could not be released
 
 #### Inherited from
 
@@ -207,25 +191,15 @@ A Library Error, if the lock could not be released
 
 #### Defined in
 
-[src/app/icloud-app.ts:184](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L184)
+[app/icloud-app.ts:147](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L147)
 
 ___
 
 ### run
 
-▸ **run**(`...eventHandlers`): `Promise`<`unknown`\>
+▸ **run**(): `Promise`<`unknown`\>
 
 This function will first perform a synchronization run and then attempt to archive the provided path
-
-**`Throws`**
-
-An ArchiveError in case an error occurs
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `...eventHandlers` | [`EventHandler`](../wiki/app.event.event-handler.EventHandler)[] | A list of EventHandlers that will be registering relevant objects |
 
 #### Returns
 
@@ -233,10 +207,14 @@ An ArchiveError in case an error occurs
 
 A promise that resolves once the operation has finished
 
+**`Throws`**
+
+An ArchiveError in case an error occurs
+
 #### Overrides
 
 [SyncApp](../wiki/app.icloud-app.SyncApp).[run](../wiki/app.icloud-app.SyncApp#run)
 
 #### Defined in
 
-[src/app/icloud-app.ts:314](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/icloud-app.ts#L314)
+[app/icloud-app.ts:288](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L288)

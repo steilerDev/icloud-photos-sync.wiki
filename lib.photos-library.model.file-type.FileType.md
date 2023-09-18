@@ -37,7 +37,7 @@ Constructs a new FileType
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/file-type.ts#L53)
+[lib/photos-library/model/file-type.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L62)
 
 ## Properties
 
@@ -49,7 +49,7 @@ The descriptor, as provided by the backend
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/file-type.ts#L47)
+[lib/photos-library/model/file-type.ts:56](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L56)
 
 ## Methods
 
@@ -73,7 +73,7 @@ True, if the given FileType is equal to this instance
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:106](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/file-type.ts#L106)
+[lib/photos-library/model/file-type.ts:118](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L118)
 
 ___
 
@@ -89,7 +89,7 @@ The FileType as a file extension
 
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:97](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/file-type.ts#L97)
+[lib/photos-library/model/file-type.ts:109](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L109)
 
 ___
 
@@ -98,10 +98,6 @@ ___
 ▸ `Static` **fromAssetType**(`descriptor`, `ext`): [`FileType`](../wiki/lib.photos-library.model.file-type.FileType)
 
 Creates the file type from the backend
-
-**`Throws`**
-
-An Error, if the provided descriptor is unknown to the script
 
 #### Parameters
 
@@ -116,9 +112,13 @@ An Error, if the provided descriptor is unknown to the script
 
 The newly created FileType
 
+**`Throws`**
+
+An iCPSError, if the provided descriptor is unknown to the script
+
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:64](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/file-type.ts#L64)
+[lib/photos-library/model/file-type.ts:73](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L73)
 
 ___
 
@@ -127,10 +127,6 @@ ___
 ▸ `Static` **fromExtension**(`ext`): [`FileType`](../wiki/lib.photos-library.model.file-type.FileType)
 
 Creates a file type from a file extension
-
-**`Throws`**
-
-An error, if the provided extension is unknown to the script
 
 #### Parameters
 
@@ -144,6 +140,10 @@ An error, if the provided extension is unknown to the script
 
 The newly created FileType
 
+**`Throws`**
+
+An iCPSError, if the provided extension is unknown to the script
+
 #### Defined in
 
-[src/lib/photos-library/model/file-type.ts:79](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/photos-library/model/file-type.ts#L79)
+[lib/photos-library/model/file-type.ts:90](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L90)

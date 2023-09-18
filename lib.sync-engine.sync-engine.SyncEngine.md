@@ -4,12 +4,6 @@
 
 This class handles the photos sync
 
-## Hierarchy
-
-- `EventEmitter`
-
-  ↳ **`SyncEngine`**
-
 ## Table of contents
 
 ### Constructors
@@ -18,38 +12,26 @@ This class handles the photos sync
 
 ### Properties
 
-- [addAlbum](../wiki/lib.sync-engine.sync-engine.SyncEngine#addalbum)
-- [addAsset](../wiki/lib.sync-engine.sync-engine.SyncEngine#addasset)
-- [downloadCCY](../wiki/lib.sync-engine.sync-engine.SyncEngine#downloadccy)
-- [downloadQueue](../wiki/lib.sync-engine.sync-engine.SyncEngine#downloadqueue)
-- [getProcessingQueues](../wiki/lib.sync-engine.sync-engine.SyncEngine#getprocessingqueues)
 - [icloud](../wiki/lib.sync-engine.sync-engine.SyncEngine#icloud)
-- [logger](../wiki/lib.sync-engine.sync-engine.SyncEngine#logger)
-- [maxRetry](../wiki/lib.sync-engine.sync-engine.SyncEngine#maxretry)
 - [photosLibrary](../wiki/lib.sync-engine.sync-engine.SyncEngine#photoslibrary)
-- [removeAlbum](../wiki/lib.sync-engine.sync-engine.SyncEngine#removealbum)
-- [resolveHierarchicalDependencies](../wiki/lib.sync-engine.sync-engine.SyncEngine#resolvehierarchicaldependencies)
-- [sortQueue](../wiki/lib.sync-engine.sync-engine.SyncEngine#sortqueue)
-- [writeAlbums](../wiki/lib.sync-engine.sync-engine.SyncEngine#writealbums)
-- [writeAssets](../wiki/lib.sync-engine.sync-engine.SyncEngine#writeassets)
-- [compareQueueElements](../wiki/lib.sync-engine.sync-engine.SyncEngine#comparequeueelements)
-- [convertCPLAlbums](../wiki/lib.sync-engine.sync-engine.SyncEngine#convertcplalbums)
-- [convertCPLAssets](../wiki/lib.sync-engine.sync-engine.SyncEngine#convertcplassets)
 
 ### Methods
 
-- [checkFatalError](../wiki/lib.sync-engine.sync-engine.SyncEngine#checkfatalerror)
+- [addAlbum](../wiki/lib.sync-engine.sync-engine.SyncEngine#addalbum)
+- [addAsset](../wiki/lib.sync-engine.sync-engine.SyncEngine#addasset)
 - [diffState](../wiki/lib.sync-engine.sync-engine.SyncEngine#diffstate)
 - [fetchAndLoadState](../wiki/lib.sync-engine.sync-engine.SyncEngine#fetchandloadstate)
-- [prepareRetry](../wiki/lib.sync-engine.sync-engine.SyncEngine#prepareretry)
+- [removeAlbum](../wiki/lib.sync-engine.sync-engine.SyncEngine#removealbum)
 - [sync](../wiki/lib.sync-engine.sync-engine.SyncEngine#sync)
+- [writeAlbums](../wiki/lib.sync-engine.sync-engine.SyncEngine#writealbums)
+- [writeAssets](../wiki/lib.sync-engine.sync-engine.SyncEngine#writeassets)
 - [writeState](../wiki/lib.sync-engine.sync-engine.SyncEngine#writestate)
 
 ## Constructors
 
 ### constructor
 
-• **new SyncEngine**(`app`)
+• **new SyncEngine**(`icloud`, `photosLibrary`)
 
 Creates a new sync engine from the previously created objects and CLI options
 
@@ -57,137 +39,14 @@ Creates a new sync engine from the previously created objects and CLI options
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `app` | [`SyncApp`](../wiki/app.icloud-app.SyncApp) | The application object, holding references to the iCloud object, the Photos Library object and CLI options |
-
-#### Overrides
-
-EventEmitter.constructor
+| `icloud` | [`iCloud`](../wiki/lib.icloud.icloud.iCloud) | The iCloud object |
+| `photosLibrary` | [`PhotosLibrary`](../wiki/lib.photos-library.photos-library.PhotosLibrary) | The photos library object |
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:59](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L59)
+[lib/sync-engine/sync-engine.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L32)
 
 ## Properties
-
-### addAlbum
-
-• **addAlbum**: (`this`: [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine), `album`: [`Album`](../wiki/lib.photos-library.model.album.Album)) => `void` = `addAlbum`
-
-#### Type declaration
-
-▸ (`this`, `album`): `void`
-
-Writes the data structure of an album to disk. This includes:
-  * Create a hidden folder containing the UUID
-  * Create a link to the hidden folder, containing the real name of the album
-  * (If possible) link correct pictures from the assetFolder to the newly created album
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `album` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The album, that should be written to disk |
-
-##### Returns
-
-`void`
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:228](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L228)
-
-___
-
-### addAsset
-
-• **addAsset**: (`this`: [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine), `asset`: [`Asset`](../wiki/lib.photos-library.model.asset.Asset)) => `Promise`<`void`\> = `addAsset`
-
-#### Type declaration
-
-▸ (`this`, `asset`): `Promise`<`void`\>
-
-Downloads and stores a given asset, unless file is already present on disk
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `asset` | [`Asset`](../wiki/lib.photos-library.model.asset.Asset) | The asset that needs to be downloaded |
-
-##### Returns
-
-`Promise`<`void`\>
-
-A promise that resolves, once the file has been successfully written to disk
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:222](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L222)
-
-___
-
-### downloadCCY
-
-• **downloadCCY**: `number`
-
-The number of concurrent download threads
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L47)
-
-___
-
-### downloadQueue
-
-• **downloadQueue**: `default`<`default`, `QueueAddOptions`\>
-
-A queue containing all pending asset downloads, in order to limit download threads
-Initialized in writeAssets()
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L43)
-
-___
-
-### getProcessingQueues
-
-• **getProcessingQueues**: <T\>(`this`: [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine), `remoteEntities`: [`PEntity`](../wiki/lib.photos-library.model.photos-entity.PEntity)<`T`\>[], `_localEntities`: [`PLibraryEntities`](../wiki/lib.photos-library.model.photos-entity#plibraryentities)<`T`\>) => [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<`T`\> = `getProcessingQueues`
-
-#### Type declaration
-
-▸ <`T`\>(`this`, `remoteEntities`, `_localEntities`): [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<`T`\>
-
-This function diffs two entity arrays (can be either Albums or Assets) and returns the corresponding processing queue
-
-##### Type parameters
-
-| Name |
-| :------ |
-| `T` |
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `remoteEntities` | [`PEntity`](../wiki/lib.photos-library.model.photos-entity.PEntity)<`T`\>[] | The entities fetched from a remote state |
-| `_localEntities` | [`PLibraryEntities`](../wiki/lib.photos-library.model.photos-entity#plibraryentities)<`T`\> | The local entities as read from disk |
-
-##### Returns
-
-[`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<`T`\>
-
-A processing queue, containing the entities that needs to be deleted, added and kept. In the case of albums, this will not take hierarchical dependencies into consideration
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:197](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L197)
-
-___
 
 ### icloud
 
@@ -197,32 +56,7 @@ The iCloud connection
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L32)
-
-___
-
-### logger
-
-• `Protected` **logger**: `Logger`
-
-Default logger for the class
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L27)
-
-___
-
-### maxRetry
-
-• **maxRetry**: `number`
-
-If the sync experiences an expected / recoverable error (e.g. after 1hr the cookies need to be refreshed), how often should the tool retry
-Set this to -1 if retry should happen infinitely
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L53)
+[lib/sync-engine/sync-engine.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L20)
 
 ___
 
@@ -234,266 +68,63 @@ The local PhotosLibrary
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L37)
-
-___
-
-### removeAlbum
-
-• **removeAlbum**: (`this`: [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine), `album`: [`Album`](../wiki/lib.photos-library.model.album.Album)) => `void` = `removeAlbum`
-
-#### Type declaration
-
-▸ (`this`, `album`): `void`
-
-This will delete an album from disk and remove all associated symlinks
-Deletion will only happen if the album is 'empty'. This means it only contains symlinks or 'safe' files. Any other folder or file will result in the folder not being deleted.
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `album` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The album that needs to be deleted |
-
-##### Returns
-
-`void`
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:229](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L229)
-
-___
-
-### resolveHierarchicalDependencies
-
-• **resolveHierarchicalDependencies**: (`this`: [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine), `queues`: [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Album`](../wiki/lib.photos-library.model.album.Album)\>, `localAlbumEntities`: [`PLibraryEntities`](../wiki/lib.photos-library.model.photos-entity#plibraryentities)<[`Album`](../wiki/lib.photos-library.model.album.Album)\>) => [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Album`](../wiki/lib.photos-library.model.album.Album)\> = `resolveHierarchicalDependencies`
-
-#### Type declaration
-
-▸ (`this`, `queues`, `localAlbumEntities`): [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Album`](../wiki/lib.photos-library.model.album.Album)\>
-
-If an ancestor (not parent) of an Album is marked for deletion, the album needs to be moved (aka deleted & added), since it did not change from a diffing perspective (same parent)
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `queues` | [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Album`](../wiki/lib.photos-library.model.album.Album)\> | The album processing queue for the albums |
-| `localAlbumEntities` | [`PLibraryEntities`](../wiki/lib.photos-library.model.photos-entity#plibraryentities)<[`Album`](../wiki/lib.photos-library.model.album.Album)\> | The local state |
-
-##### Returns
-
-[`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Album`](../wiki/lib.photos-library.model.album.Album)\>
-
-Updated processing queues with resolved hierarchical dependencies, ready for processing
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:196](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L196)
-
-___
-
-### sortQueue
-
-• **sortQueue**: (`this`: [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine), `unsortedQueue`: [`Album`](../wiki/lib.photos-library.model.album.Album)[]) => [`Album`](../wiki/lib.photos-library.model.album.Album)[] = `sortQueue`
-
-#### Type declaration
-
-▸ (`this`, `unsortedQueue`): [`Album`](../wiki/lib.photos-library.model.album.Album)[]
-
-This function will sort a given queue. The sort is performed on a copy of the array, referencing the same objects.
-Order is defined as follows: For every album in the array, its parent's index (if exists) is always smaller than the index of the album (parent is 'in front' of all of its children)
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `unsortedQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | The unsorted queue. |
-
-##### Returns
-
-[`Album`](../wiki/lib.photos-library.model.album.Album)[]
-
-A sorted queue
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:226](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L226)
-
-___
-
-### writeAlbums
-
-• **writeAlbums**: (`this`: [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine), `processingQueue`: [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Album`](../wiki/lib.photos-library.model.album.Album)\>) => `Promise`<`void`\> = `writeAlbums`
-
-#### Type declaration
-
-▸ (`this`, `processingQueue`): `Promise`<`void`\>
-
-Writes the album changes defined in the processing queue to to disk
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `processingQueue` | [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Album`](../wiki/lib.photos-library.model.album.Album)\> | The album processing queue, expected to have resolved all hierarchical dependencies |
-
-##### Returns
-
-`Promise`<`void`\>
-
-A promise that settles, once all album changes have been written to disk
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:225](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L225)
-
-___
-
-### writeAssets
-
-• **writeAssets**: (`this`: [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine), `processingQueue`: [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Asset`](../wiki/lib.photos-library.model.asset.Asset)\>) => `Promise`<`void`\> = `writeAssets`
-
-#### Type declaration
-
-▸ (`this`, `processingQueue`): `Promise`<`void`\>
-
-Writes the asset changes defined in the processing queue to to disk (by downloading the asset or deleting it)
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `this` | [`SyncEngine`](../wiki/lib.sync-engine.sync-engine.SyncEngine) | - |
-| `processingQueue` | [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Asset`](../wiki/lib.photos-library.model.asset.Asset)\> | The asset processing queue |
-
-##### Returns
-
-`Promise`<`void`\>
-
-A promise that settles, once all asset changes have been written to disk
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:221](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L221)
-
-___
-
-### compareQueueElements
-
-▪ `Static` **compareQueueElements**: (`fullQueue`: [`Album`](../wiki/lib.photos-library.model.album.Album)[], `a`: [`Album`](../wiki/lib.photos-library.model.album.Album), `b`: [`Album`](../wiki/lib.photos-library.model.album.Album)) => `number` = `compareQueueElements`
-
-#### Type declaration
-
-▸ (`fullQueue`, `a`, `b`): `number`
-
-Compares two queue elements, based on the specification of compareFn of Array.sort
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `fullQueue` | [`Album`](../wiki/lib.photos-library.model.album.Album)[] | The full queue necessary to check for ancestors |
-| `a` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The first element |
-| `b` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The second element |
-
-##### Returns
-
-`number`
-
-- Returns a negative value if the first element is less than the second element, zero if they're equal, and a positive value otherwise.
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L227)
-
-___
-
-### convertCPLAlbums
-
-▪ `Static` **convertCPLAlbums**: (`cplAlbums`: [`CPLAlbum`](../wiki/lib.icloud.icloud-photos.query-parser.CPLAlbum)[]) => [`Album`](../wiki/lib.photos-library.model.album.Album)[] = `convertCPLAlbums`
-
-#### Type declaration
-
-▸ (`cplAlbums`): [`Album`](../wiki/lib.photos-library.model.album.Album)[]
-
-Transforms a CPLAlbum into an array of Albums
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `cplAlbums` | [`CPLAlbum`](../wiki/lib.icloud.icloud-photos.query-parser.CPLAlbum)[] | The given CPL Album |
-
-##### Returns
-
-[`Album`](../wiki/lib.photos-library.model.album.Album)[]
-
-Once settled, a completely populated Album array
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:172](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L172)
-
-___
-
-### convertCPLAssets
-
-▪ `Static` **convertCPLAssets**: (`cplAssets`: [`CPLAsset`](../wiki/lib.icloud.icloud-photos.query-parser.CPLAsset)[], `cplMasters`: [`CPLMaster`](../wiki/lib.icloud.icloud-photos.query-parser.CPLMaster)[]) => [`Asset`](../wiki/lib.photos-library.model.asset.Asset)[] = `convertCPLAssets`
-
-#### Type declaration
-
-▸ (`cplAssets`, `cplMasters`): [`Asset`](../wiki/lib.photos-library.model.asset.Asset)[]
-
-Matches CPLAsset/CPLMaster pairs and parses their associated Asset(s)
-
-##### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `cplAssets` | [`CPLAsset`](../wiki/lib.icloud.icloud-photos.query-parser.CPLAsset)[] | The given asset |
-| `cplMasters` | [`CPLMaster`](../wiki/lib.icloud.icloud-photos.query-parser.CPLMaster)[] | The given master |
-
-##### Returns
-
-[`Asset`](../wiki/lib.photos-library.model.asset.Asset)[]
-
-An array of all containing assets
-
-#### Defined in
-
-[src/lib/sync-engine/sync-engine.ts:173](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L173)
+[lib/sync-engine/sync-engine.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L25)
 
 ## Methods
 
-### checkFatalError
+### addAlbum
 
-▸ **checkFatalError**(`err`): `boolean`
+▸ **addAlbum**(`album`): `void`
 
-Checks if a given AxiosError can be seen as 'fatal' in the context of a sync
-
-**`Throws`**
-
-If a fatal error occurred that should NOT be retried
+Writes the data structure of an album to disk. This includes:
+  * Create a hidden folder containing the UUID
+  * Create a link to the hidden folder, containing the real name of the album
+  * (If possible) link correct pictures from the assetFolder to the newly created album
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `err` | `any` | An error that was thrown during 'writeState()' |
+| `album` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The album, that should be written to disk |
 
 #### Returns
 
-`boolean`
+`void`
+
+**`Throws`**
+
+An iCPSError, if an archived album could not be retrieved from the stash
+ iCPSEventRuntimeWarning.WRITE_ALBUM_ERROR - When an error occurs while writing the album to disk - The first argument is the iCPSError, the second argument is the album
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:108](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L108)
+[lib/sync-engine/sync-engine.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L227)
+
+___
+
+### addAsset
+
+▸ **addAsset**(`asset`): `Promise`<`void`\>
+
+Downloads and stores a given asset, unless file is already present on disk
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `asset` | [`Asset`](../wiki/lib.photos-library.model.asset.Asset) | The asset that needs to be downloaded |
+
+#### Returns
+
+`Promise`<`void`\>
+
+A promise that resolves, once the file has been successfully written to disk
+ iCPSEventSyncEngine.WRITE_ASSET_COMPLETED - When the asset has been written to disk - The first argument is the name of the asset
+ iCPSEventRuntimeWarning.WRITE_ASSET_ERROR - When an error occurs while writing the asset to disk - The first argument is the error, the second argument is the asset
+
+#### Defined in
+
+[lib/sync-engine/sync-engine.ts:180](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L180)
 
 ___
 
@@ -517,10 +148,12 @@ This function diffs the provided local state with the given remote state
 `Promise`<[[`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Asset`](../wiki/lib.photos-library.model.asset.Asset)\>, [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Album`](../wiki/lib.photos-library.model.album.Album)\>]\>
 
 A promise that, once resolved, will contain processing queues that can be used in order to sync the remote state.
+ iCPSEventSyncEngine.DIFF - When the diff starts
+ iCPSEventSyncEngine.DIFF_COMPLETED - When the diff is done
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:183](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L183)
+[lib/sync-engine/sync-engine.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L117)
 
 ___
 
@@ -535,26 +168,40 @@ This function fetches the remote state and loads the local state from disk
 `Promise`<[[`Asset`](../wiki/lib.photos-library.model.asset.Asset)[], [`Album`](../wiki/lib.photos-library.model.album.Album)[], [`PLibraryEntities`](../wiki/lib.photos-library.model.photos-entity#plibraryentities)<[`Asset`](../wiki/lib.photos-library.model.asset.Asset)\>, [`PLibraryEntities`](../wiki/lib.photos-library.model.photos-entity#plibraryentities)<[`Album`](../wiki/lib.photos-library.model.album.Album)\>]\>
 
 A promise that resolve once the fetch was completed, containing the remote & local state - remote album state is in order
+ iCPSEventSyncEngine.FETCH_N_LOAD - When the fetch & load starts
+ iCPSEventSyncEngine.FETCH_N_LOAD_COMPLETED - When the fetch & load is done - The first argument is the amount of remote assets, the second argument is the amount of remote albums, the third argument is the amount of local assets, the fourth argument is the amount of local albums
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:156](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L156)
+[lib/sync-engine/sync-engine.ts:92](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L92)
 
 ___
 
-### prepareRetry
+### removeAlbum
 
-▸ **prepareRetry**(): `Promise`<`void`\>
+▸ **removeAlbum**(`album`): `void`
 
-Prepares the sync engine for a retry, by emptying the queue and refreshing iCloud cookies
+This will delete an album from disk and remove all associated symlinks
+Deletion will only happen if the album is 'empty'. This means it only contains symlinks or 'safe' files. Any other folder or file will result in the folder not being deleted.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `album` | [`Album`](../wiki/lib.photos-library.model.album.Album) | The album that needs to be deleted |
 
 #### Returns
 
-`Promise`<`void`\>
+`void`
+
+**`Throws`**
+
+An iCPSError, if an archived album could not be stashed
+ iCPSEventRuntimeWarning.WRITE_ALBUM_ERROR - When an error occurs while writing the album to disk - The first argument is the iCPSError, the second argument is the album
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:131](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L131)
+[lib/sync-engine/sync-engine.ts:257](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L257)
 
 ___
 
@@ -562,17 +209,72 @@ ___
 
 ▸ **sync**(): `Promise`<[[`Asset`](../wiki/lib.photos-library.model.asset.Asset)[], [`Album`](../wiki/lib.photos-library.model.album.Album)[]]\>
 
-Performs the sync and handles all connections
+Performs the sync and handles all connections and retries
 
 #### Returns
 
 `Promise`<[[`Asset`](../wiki/lib.photos-library.model.asset.Asset)[], [`Album`](../wiki/lib.photos-library.model.album.Album)[]]\>
 
-A list of assets as fetched from the remote state. It can be assumed that this reflects the local state (given a warning free execution of the sync)
+A tuple consisting of assets and albums as fetched from the remote state. It can be assumed that this reflects the local state (given a warning free execution of the sync)
+
+**`Throws`**
+
+An iCPSError, in case the sync could not be completed within the amount of allowed retries
+ iCPSEventSyncEngine.START - When the sync starts
+ iCPSEventSyncEngine.DONE - When the sync is done
+ iCPSEventSyncEngine.RETRY - When the sync is retried - The first argument is the retry count, the second argument is the error that caused the retry
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L71)
+[lib/sync-engine/sync-engine.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L46)
+
+___
+
+### writeAlbums
+
+▸ **writeAlbums**(`processingQueue`): `Promise`<`void`\>
+
+Writes the album changes defined in the processing queue to to disk
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `processingQueue` | [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Album`](../wiki/lib.photos-library.model.album.Album)\> | The album processing queue, expected to have resolved all hierarchical dependencies |
+
+#### Returns
+
+`Promise`<`void`\>
+
+A promise that settles, once all album changes have been written to disk
+
+#### Defined in
+
+[lib/sync-engine/sync-engine.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L198)
+
+___
+
+### writeAssets
+
+▸ **writeAssets**(`processingQueue`): `Promise`<`void`\>
+
+Writes the asset changes defined in the processing queue to to disk (by downloading the asset or deleting it)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `processingQueue` | [`PLibraryProcessingQueues`](../wiki/lib.photos-library.model.photos-entity#plibraryprocessingqueues)<[`Asset`](../wiki/lib.photos-library.model.asset.Asset)\> | The asset processing queue |
+
+#### Returns
+
+`Promise`<`void`\>
+
+A promise that settles, once all asset changes have been written to disk
+
+#### Defined in
+
+[lib/sync-engine/sync-engine.ts:161](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L161)
 
 ___
 
@@ -594,7 +296,13 @@ Takes the processing queues and performs the necessary actions to write them to 
 `Promise`<`void`\>
 
 A promise that will settle, once the state has been written to disk
+ iCPSEventSyncEngine.WRITE - When the write starts
+ iCPSEventSyncEngine.WRITE_ASSETS - When the write of assets starts - The first argument is the amount of assets that need to be delete, the second argument is the amount of assets that need to be added, the third argument is the amount of assets that will be kept
+ iCPSEventSyncEngine.WRITE_ASSETS_COMPLETED - When the write of assets is done
+ iCPSEventSyncEngine.WRITE_ALBUMS - When the write of albums starts - The first argument is the amount of albums that need to be delete, the second argument is the amount of albums that need to be added, the third argument is the amount of albums that will be kept
+ iCPSEventSyncEngine.WRITE_ALBUMS_COMPLETED - When the write of albums is done
+ iCPSEventSyncEngine.WRITE_COMPLETED - When the write is done
 
 #### Defined in
 
-[src/lib/sync-engine/sync-engine.ts:205](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/sync-engine/sync-engine.ts#L205)
+[lib/sync-engine/sync-engine.ts:141](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L141)

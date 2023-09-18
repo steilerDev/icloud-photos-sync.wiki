@@ -3,13 +3,6 @@
 [lib/icloud/icloud](../wiki/lib.icloud.icloud).iCloud
 
 This class holds the iCloud connection
-The authentication flow -followed by this class- is documented in a [Miro Board](https://miro.com/app/board/uXjVOxcisIM=/?share_link_id=646572552229).
-
-## Hierarchy
-
-- `EventEmitter`
-
-  ↳ **`iCloud`**
 
 ## Table of contents
 
@@ -19,12 +12,8 @@ The authentication flow -followed by this class- is documented in a [Miro Board]
 
 ### Properties
 
-- [auth](../wiki/lib.icloud.icloud.iCloud#auth)
-- [axios](../wiki/lib.icloud.icloud.iCloud#axios)
-- [logger](../wiki/lib.icloud.icloud.iCloud#logger)
 - [mfaServer](../wiki/lib.icloud.icloud.iCloud#mfaserver)
 - [photos](../wiki/lib.icloud.icloud.iCloud#photos)
-- [ready](../wiki/lib.icloud.icloud.iCloud#ready)
 
 ### Methods
 
@@ -40,61 +29,16 @@ The authentication flow -followed by this class- is documented in a [Miro Board]
 
 ### constructor
 
-• **new iCloud**(`app`)
+• **new iCloud**()
 
 Creates a new iCloud Object
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `app` | [`iCloudApp`](../wiki/app.icloud-app.iCloudApp) | The app object holding CLI options containing username, password and MFA server port |
-
-#### Overrides
-
-EventEmitter.constructor
+ iCPSEventCloud.ERROR - If the MFA code is required and the failOnMfa flag is set - the iCPSError is provided as argument
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L54)
+[lib/icloud/icloud.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L31)
 
 ## Properties
-
-### auth
-
-• **auth**: [`iCloudAuth`](../wiki/lib.icloud.auth.iCloudAuth)
-
-Authentication object of the current iCloud session
-
-#### Defined in
-
-[src/lib/icloud/icloud.ts:28](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L28)
-
-___
-
-### axios
-
-• **axios**: `AxiosInstance`
-
-Local axios instance to handle network requests
-
-#### Defined in
-
-[src/lib/icloud/icloud.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L48)
-
-___
-
-### logger
-
-• **logger**: `Logger`
-
-Default logger for the class
-
-#### Defined in
-
-[src/lib/icloud/icloud.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L23)
-
-___
 
 ### mfaServer
 
@@ -104,48 +48,39 @@ Server object to input MFA code
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L33)
+[lib/icloud/icloud.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L20)
 
 ___
 
 ### photos
 
-• **photos**: [`iCloudPhotos`](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos) = `null`
+• **photos**: [`iCloudPhotos`](../wiki/lib.icloud.icloud-photos.icloud-photos.iCloudPhotos)
 
 Access to the iCloud Photos service
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L38)
-
-___
-
-### ready
-
-• **ready**: `Promise`<`void`\>
-
-A promise that will resolve, once the object is ready or reject, in case there is an error
-
-#### Defined in
-
-[src/lib/icloud/icloud.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L43)
+[lib/icloud/icloud.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L25)
 
 ## Methods
 
 ### authenticate
 
-▸ **authenticate**(): `Promise`<`void`\>
+▸ **authenticate**(): `Promise`<`boolean`\>
 
-Initiates authentication flow
-Tries to directly login using trustToken, otherwise starts MFA flow
+Initiates authentication flow. Tries to directly login using trustToken, otherwise starts MFA flow
+ iCPSEventCloud.AUTHENTICATION_STARTED - When authentication is started
+ iCPSEventCloud.MFA_REQUIRED - When MFA is required
+ iCPSEventCloud.TRUSTED - When device is trusted - provides trust token as argument
+ iCPSEventCloud.ERROR - When an error occurs - provides iCPSError as argument
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`<`boolean`\>
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:119](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L119)
+[lib/icloud/icloud.ts:90](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L90)
 
 ___
 
@@ -154,6 +89,7 @@ ___
 ▸ **getPhotosReady**(): `Promise`<`void`\>
 
 Creating iCloud Photos sub-class and linking it
+ iCPSEventCloud.ERROR - When an error occurs - provides iCPSError as argument
 
 #### Returns
 
@@ -161,23 +97,23 @@ Creating iCloud Photos sub-class and linking it
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:320](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L320)
+[lib/icloud/icloud.ts:291](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L291)
 
 ___
 
 ### getReady
 
-▸ **getReady**(): `Promise`<`void`\>
+▸ **getReady**(): `Promise`<`boolean`\>
 
 #### Returns
 
-`Promise`<`void`\>
+`Promise`<`boolean`\>
 
-- A promise, that will resolve once this objects emits 'READY' or reject if it emits 'ERROR'
+A promise that will resolve to true, if the connection was established successfully, false in case the MFA code was not provided in time or reject, in case there is an error
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:108](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L108)
+[lib/icloud/icloud.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L68)
 
 ___
 
@@ -186,6 +122,8 @@ ___
 ▸ **getTokens**(): `Promise`<`void`\>
 
 Acquires sessionToken and two factor trust token after successful authentication
+ iCPSEventCloud.TRUSTED - When trust token has been acquired - provides trust token as argument
+ iCPSEventCloud.ERROR - When an error occurs - provides iCPSError as argument
 
 #### Returns
 
@@ -193,7 +131,7 @@ Acquires sessionToken and two factor trust token after successful authentication
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:271](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L271)
+[lib/icloud/icloud.ts:234](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L234)
 
 ___
 
@@ -214,10 +152,11 @@ This function will ask the iCloud backend, to re-send the MFA token, using the p
 `Promise`<`void`\>
 
 A promise that resolves once all activity has been completed
+ iCPSEventRuntimeWarning.MFA_ERROR - When the resend failed - provides iCPSError as argument
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:208](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L208)
+[lib/icloud/icloud.ts:173](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L173)
 
 ___
 
@@ -225,8 +164,10 @@ ___
 
 ▸ **setupAccount**(): `Promise`<`void`\>
 
-Acquiring necessary cookies from trust and auth token for further processing & gets the user specific domain to interact with the Photos backend
-If trustToken has recently been acquired, this function can be used to reset the iCloud Connection
+Acquiring necessary cookies from trust and auth token for further processing. Also gets the user specific domain to interact with the Photos backend
+ iCPSEventCloud.ACCOUNT_READY - When account is ready to be used
+ iCPSEventCloud.SESSION_EXPIRED - When the session token has expired
+ iCPSEventCloud.ERROR - When an error occurs - provides iCPSError as argument
 
 #### Returns
 
@@ -234,7 +175,7 @@ If trustToken has recently been acquired, this function can be used to reset the
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:296](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L296)
+[lib/icloud/icloud.ts:260](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L260)
 
 ___
 
@@ -249,7 +190,7 @@ Enters and validates the MFA code in order to acquire necessary account tokens
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `method` | [`MFAMethod`](../wiki/lib.icloud.mfa.mfa-method.MFAMethod) | - |
-| `mfa` | `string` | The MFA code |
+| `mfa` | `string` | The MFA code iCPSEventCloud.AUTHENTICATED - When authentication is successful iCPSEventCloud.ERROR - When an error occurs - provides iCPSError as argument |
 
 #### Returns
 
@@ -257,4 +198,4 @@ Enters and validates the MFA code in order to acquire necessary account tokens
 
 #### Defined in
 
-[src/lib/icloud/icloud.ts:244](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/lib/icloud/icloud.ts#L244)
+[lib/icloud/icloud.ts:208](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L208)

@@ -11,7 +11,9 @@
 - [LIBRARY\_ERR](../wiki/app.error.error-codes#library_err)
 - [MFA\_ERR](../wiki/app.error.error-codes#mfa_err)
 - [QUERY\_PARSER\_ERR](../wiki/app.error.error-codes#query_parser_err)
+- [RESOURCES\_ERR](../wiki/app.error.error-codes#resources_err)
 - [SYNC\_ERR](../wiki/app.error.error-codes#sync_err)
+- [VALIDATOR\_ERR](../wiki/app.error.error-codes#validator_err)
 
 ### Type Aliases
 
@@ -22,6 +24,7 @@
 - [ERR\_SIGINT](../wiki/app.error.error-codes#err_sigint)
 - [ERR\_SIGTERM](../wiki/app.error.error-codes#err_sigterm)
 - [ERR\_UNKNOWN](../wiki/app.error.error-codes#err_unknown)
+- [FILETYPE\_REPORT](../wiki/app.error.error-codes#filetype_report)
 
 ### Functions
 
@@ -71,9 +74,21 @@ Renames and re-exports [app/error/codes/icloud-query-parser](../wiki/app.error.c
 
 ___
 
+### RESOURCES\_ERR
+
+Renames and re-exports [app/error/codes/resources](../wiki/app.error.codes.resources)
+
+___
+
 ### SYNC\_ERR
 
 Renames and re-exports [app/error/codes/sync](../wiki/app.error.codes.sync)
+
+___
+
+### VALIDATOR\_ERR
+
+Renames and re-exports [app/error/codes/validator](../wiki/app.error.codes.validator)
 
 ## Type Aliases
 
@@ -81,7 +96,7 @@ Renames and re-exports [app/error/codes/sync](../wiki/app.error.codes.sync)
 
 Ƭ **ErrorStruct**: `Object`
 
-Error structure
+Error structure for generating iCPSError objects
 
 #### Type declaration
 
@@ -93,7 +108,7 @@ Error structure
 
 #### Defined in
 
-[src/app/error/error-codes.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error-codes.ts#L19)
+[app/error/error-codes.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L22)
 
 ## Variables
 
@@ -103,7 +118,7 @@ Error structure
 
 #### Defined in
 
-[src/app/error/error-codes.ts:66](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error-codes.ts#L66)
+[app/error/error-codes.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L71)
 
 ___
 
@@ -113,7 +128,7 @@ ___
 
 #### Defined in
 
-[src/app/error/error-codes.ts:72](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error-codes.ts#L72)
+[app/error/error-codes.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L77)
 
 ___
 
@@ -123,7 +138,17 @@ ___
 
 #### Defined in
 
-[src/app/error/error-codes.ts:60](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error-codes.ts#L60)
+[app/error/error-codes.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L65)
+
+___
+
+### FILETYPE\_REPORT
+
+• `Const` **FILETYPE\_REPORT**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
+
+#### Defined in
+
+[app/error/error-codes.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L83)
 
 ## Functions
 
@@ -139,7 +164,7 @@ Builds an error struct using the provided parameters
 | :------ | :------ | :------ |
 | `name` | `ErrorName` | The error name |
 | `errorCodePrefix` | `string` | The error code prefix |
-| `errorCode` | `string` | The error code (combined with errorCodePrefix through '_') |
+| `errorCode` | `string` | The error code (will be combined with errorCodePrefix through '_') |
 | `message` | `string` | A readable message |
 
 #### Returns
@@ -150,4 +175,4 @@ The corresponding error construct
 
 #### Defined in
 
-[src/app/error/error-codes.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/e8cf488/app/src/app/error/error-codes.ts#L42)
+[app/error/error-codes.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L45)
