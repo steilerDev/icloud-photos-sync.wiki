@@ -43,7 +43,7 @@ The central event bus
 
 #### Defined in
 
-[lib/resources/event-manager.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L25)
+[lib/resources/event-manager.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L25)
 
 ___
 
@@ -55,7 +55,7 @@ Keeps track of the number of times an event was emitted
 
 #### Defined in
 
-[lib/resources/event-manager.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L36)
+[lib/resources/event-manager.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L36)
 
 ___
 
@@ -68,7 +68,7 @@ This maps object instances to an array of events they are listening to
 
 #### Defined in
 
-[lib/resources/event-manager.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L31)
+[lib/resources/event-manager.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L31)
 
 ## Methods
 
@@ -92,7 +92,7 @@ This functions registers the listener with the event registry
 
 #### Defined in
 
-[lib/resources/event-manager.ts:105](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L105)
+[lib/resources/event-manager.ts:105](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L105)
 
 ___
 
@@ -117,7 +117,7 @@ True if the event had listeners
 
 #### Defined in
 
-[lib/resources/event-manager.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L44)
+[lib/resources/event-manager.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L44)
 
 ___
 
@@ -139,7 +139,7 @@ The number of times an event was emitted since the last reset
 
 #### Defined in
 
-[lib/resources/event-manager.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L53)
+[lib/resources/event-manager.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L53)
 
 ___
 
@@ -161,7 +161,7 @@ Increases the event counter of the associated event by one
 
 #### Defined in
 
-[lib/resources/event-manager.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L61)
+[lib/resources/event-manager.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L61)
 
 ___
 
@@ -187,7 +187,7 @@ This instance for chaining
 
 #### Defined in
 
-[lib/resources/event-manager.ts:80](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L80)
+[lib/resources/event-manager.ts:80](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L80)
 
 ___
 
@@ -213,7 +213,7 @@ This instance for chaining
 
 #### Defined in
 
-[lib/resources/event-manager.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L93)
+[lib/resources/event-manager.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L93)
 
 ___
 
@@ -238,7 +238,7 @@ This instance for chaining
 
 #### Defined in
 
-[lib/resources/event-manager.ts:121](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L121)
+[lib/resources/event-manager.ts:121](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L121)
 
 ___
 
@@ -260,4 +260,4 @@ Resets the event counter of the associated event
 
 #### Defined in
 
-[lib/resources/event-manager.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L69)
+[lib/resources/event-manager.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L69)

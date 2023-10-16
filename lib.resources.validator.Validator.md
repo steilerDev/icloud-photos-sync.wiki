@@ -12,22 +12,26 @@ This class is responsible for validating 3rd party provided JSON based resources
 
 ### Properties
 
+- [\_pcsResponseValidator](../wiki/lib.resources.validator.Validator#_pcsresponsevalidator)
 - [\_photosSetupResponseValidator](../wiki/lib.resources.validator.Validator#_photossetupresponsevalidator)
 - [\_resendMFADeviceResponseValidator](../wiki/lib.resources.validator.Validator#_resendmfadeviceresponsevalidator)
 - [\_resendMFAPhoneResponseValidator](../wiki/lib.resources.validator.Validator#_resendmfaphoneresponsevalidator)
 - [\_resourceFileValidator](../wiki/lib.resources.validator.Validator#_resourcefilevalidator)
 - [\_setupResponseValidator](../wiki/lib.resources.validator.Validator#_setupresponsevalidator)
+- [\_signinInitResponseValidator](../wiki/lib.resources.validator.Validator#_signininitresponsevalidator)
 - [\_signinResponseValidator](../wiki/lib.resources.validator.Validator#_signinresponsevalidator)
 - [\_trustResponseValidator](../wiki/lib.resources.validator.Validator#_trustresponsevalidator)
 
 ### Methods
 
 - [validate](../wiki/lib.resources.validator.Validator#validate)
+- [validatePCSResponse](../wiki/lib.resources.validator.Validator#validatepcsresponse)
 - [validatePhotosSetupResponse](../wiki/lib.resources.validator.Validator#validatephotossetupresponse)
 - [validateResendMFADeviceResponse](../wiki/lib.resources.validator.Validator#validateresendmfadeviceresponse)
 - [validateResendMFAPhoneResponse](../wiki/lib.resources.validator.Validator#validateresendmfaphoneresponse)
 - [validateResourceFile](../wiki/lib.resources.validator.Validator#validateresourcefile)
 - [validateSetupResponse](../wiki/lib.resources.validator.Validator#validatesetupresponse)
+- [validateSigninInitResponse](../wiki/lib.resources.validator.Validator#validatesignininitresponse)
 - [validateSigninResponse](../wiki/lib.resources.validator.Validator#validatesigninresponse)
 - [validateTrustResponse](../wiki/lib.resources.validator.Validator#validatetrustresponse)
 
@@ -39,6 +43,18 @@ This class is responsible for validating 3rd party provided JSON based resources
 
 ## Properties
 
+### \_pcsResponseValidator
+
+• **\_pcsResponseValidator**: `ValidateFunction`<[`PCSResponse`](../wiki/lib.resources.network-types#pcsresponse)\>
+
+Validator for the PCS response schema
+
+#### Defined in
+
+[lib/resources/validator.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L67)
+
+___
+
 ### \_photosSetupResponseValidator
 
 • **\_photosSetupResponseValidator**: `ValidateFunction`<[`PhotosSetupResponse`](../wiki/lib.resources.network-types#photossetupresponse)\>
@@ -47,7 +63,7 @@ Validator for the iCloud photos setup response schema
 
 #### Defined in
 
-[lib/resources/validator.ts:60](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L60)
+[lib/resources/validator.ts:72](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L72)
 
 ___
 
@@ -59,7 +75,7 @@ Validator for MFA Device Response schema
 
 #### Defined in
 
-[lib/resources/validator.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L40)
+[lib/resources/validator.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L47)
 
 ___
 
@@ -71,7 +87,7 @@ Validator for MFA Phone Response schema
 
 #### Defined in
 
-[lib/resources/validator.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L45)
+[lib/resources/validator.ts:52](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L52)
 
 ___
 
@@ -83,7 +99,7 @@ Validator for the resource file schema
 
 #### Defined in
 
-[lib/resources/validator.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L30)
+[lib/resources/validator.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L32)
 
 ___
 
@@ -95,7 +111,19 @@ Validator for the iCloud setup response schema
 
 #### Defined in
 
-[lib/resources/validator.ts:55](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L55)
+[lib/resources/validator.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L62)
+
+___
+
+### \_signinInitResponseValidator
+
+• **\_signinInitResponseValidator**: `ValidateFunction`<[`SigninInitResponse`](../wiki/lib.resources.network-types#signininitresponse)\>
+
+Validator for the signin init response schema
+
+#### Defined in
+
+[lib/resources/validator.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L37)
 
 ___
 
@@ -107,7 +135,7 @@ Validator for the signin response schema
 
 #### Defined in
 
-[lib/resources/validator.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L35)
+[lib/resources/validator.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L42)
 
 ___
 
@@ -119,7 +147,7 @@ Validator for the trust response schema
 
 #### Defined in
 
-[lib/resources/validator.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L50)
+[lib/resources/validator.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L57)
 
 ## Methods
 
@@ -156,7 +184,35 @@ The error struct with context and message if validation fails
 
 #### Defined in
 
-[lib/resources/validator.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L71)
+[lib/resources/validator.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L83)
+
+___
+
+### validatePCSResponse
+
+▸ **validatePCSResponse**(`data`): [`PCSResponse`](../wiki/lib.resources.network-types#pcsresponse)
+
+Validates the response from the PCS acquisition request
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | `unknown` | The data to validate |
+
+#### Returns
+
+[`PCSResponse`](../wiki/lib.resources.network-types#pcsresponse)
+
+A validated PCSResponse object
+
+**`Throws`**
+
+An error if the data cannot be validated
+
+#### Defined in
+
+[lib/resources/validator.ts:205](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L205)
 
 ___
 
@@ -184,7 +240,7 @@ An error if the data cannot be validated
 
 #### Defined in
 
-[lib/resources/validator.ts:167](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L167)
+[lib/resources/validator.ts:220](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L220)
 
 ___
 
@@ -192,19 +248,27 @@ ___
 
 ▸ **validateResendMFADeviceResponse**(`data`): [`ResendMFADeviceResponse`](../wiki/lib.resources.network-types#resendmfadeviceresponse)
 
+Validates the response from resending the MFA code via a device
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `data` | `unknown` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | `unknown` | The data to validate |
 
 #### Returns
 
 [`ResendMFADeviceResponse`](../wiki/lib.resources.network-types#resendmfadeviceresponse)
 
+A validated ResendMFADeviceResponse object
+
+**`Throws`**
+
+An error if the data cannot be validated
+
 #### Defined in
 
-[lib/resources/validator.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L116)
+[lib/resources/validator.ts:148](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L148)
 
 ___
 
@@ -212,19 +276,27 @@ ___
 
 ▸ **validateResendMFAPhoneResponse**(`data`): [`ResendMFAPhoneResponse`](../wiki/lib.resources.network-types#resendmfaphoneresponse)
 
+Validates the response from resending the MFA code via a phone
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `data` | `unknown` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | `unknown` | The data to validate |
 
 #### Returns
 
 [`ResendMFAPhoneResponse`](../wiki/lib.resources.network-types#resendmfaphoneresponse)
 
+A validated ResendMFAPhoneResponse object
+
+**`Throws`**
+
+An error if the data cannot be validated
+
 #### Defined in
 
-[lib/resources/validator.ts:124](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L124)
+[lib/resources/validator.ts:162](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L162)
 
 ___
 
@@ -252,7 +324,7 @@ An error if the data cannot be parsed
 
 #### Defined in
 
-[lib/resources/validator.ts:93](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L93)
+[lib/resources/validator.ts:105](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L105)
 
 ___
 
@@ -280,7 +352,35 @@ An error if the data cannot be validated
 
 #### Defined in
 
-[lib/resources/validator.ts:152](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L152)
+[lib/resources/validator.ts:190](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L190)
+
+___
+
+### validateSigninInitResponse
+
+▸ **validateSigninInitResponse**(`data`): [`SigninInitResponse`](../wiki/lib.resources.network-types#signininitresponse)
+
+Validates the response from the signin init request
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `data` | `unknown` | The data to validate |
+
+#### Returns
+
+[`SigninInitResponse`](../wiki/lib.resources.network-types#signininitresponse)
+
+A validated SigninInitResponse object
+
+**`Throws`**
+
+An error if the data cannot be validated
+
+#### Defined in
+
+[lib/resources/validator.ts:119](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L119)
 
 ___
 
@@ -308,7 +408,7 @@ An error if the data cannot be validated
 
 #### Defined in
 
-[lib/resources/validator.ts:107](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L107)
+[lib/resources/validator.ts:133](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L133)
 
 ___
 
@@ -336,4 +436,4 @@ An error if the data cannot be validated
 
 #### Defined in
 
-[lib/resources/validator.ts:138](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/validator.ts#L138)
+[lib/resources/validator.ts:176](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/validator.ts#L176)

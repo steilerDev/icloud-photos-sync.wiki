@@ -70,7 +70,7 @@ Creates a new Asset object
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:98](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L98)
+[lib/photos-library/model/asset.ts:98](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L98)
 
 ## Properties
 
@@ -82,7 +82,7 @@ Shows which version of the asset this is
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L53)
+[lib/photos-library/model/asset.ts:53](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L53)
 
 ___
 
@@ -94,7 +94,7 @@ The download URL of this asset (only present if fetched from CPL)
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:75](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L75)
+[lib/photos-library/model/asset.ts:75](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L75)
 
 ___
 
@@ -106,7 +106,7 @@ Checksum of the asset
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L37)
+[lib/photos-library/model/asset.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L37)
 
 ___
 
@@ -118,7 +118,7 @@ The file type of this asset
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:49](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L49)
+[lib/photos-library/model/asset.ts:49](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L49)
 
 ___
 
@@ -130,7 +130,7 @@ Flag, if this asset is favorite
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L83)
+[lib/photos-library/model/asset.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L83)
 
 ___
 
@@ -142,7 +142,7 @@ Modified timestamp as epoch timestamp (ms since epoch)
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L45)
+[lib/photos-library/model/asset.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L45)
 
 ___
 
@@ -154,7 +154,7 @@ The original filename of this asset
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L57)
+[lib/photos-library/model/asset.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L57)
 
 ___
 
@@ -166,7 +166,7 @@ Record name of the associated CPL Asset
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:79](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L79)
+[lib/photos-library/model/asset.ts:79](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L79)
 
 ___
 
@@ -178,7 +178,7 @@ The reference checksum of this asset (unknown usage, taken from backend, only pr
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L71)
+[lib/photos-library/model/asset.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L71)
 
 ___
 
@@ -190,7 +190,7 @@ File size in bytes of this asset
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L41)
+[lib/photos-library/model/asset.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L41)
 
 ___
 
@@ -202,7 +202,7 @@ The wrapping key of this asset (unknown usage, taken from backend, only present 
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L67)
+[lib/photos-library/model/asset.ts:67](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L67)
 
 ___
 
@@ -214,7 +214,7 @@ The zone this file is belonging to
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L62)
+[lib/photos-library/model/asset.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L62)
 
 ## Methods
 
@@ -242,7 +242,7 @@ This object with the applied properties
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:178](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L178)
+[lib/photos-library/model/asset.ts:178](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L178)
 
 ___
 
@@ -270,7 +270,7 @@ True if provided asset matches this instance (based on fileChecksum, fileType, s
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L165)
+[lib/photos-library/model/asset.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L165)
 
 ___
 
@@ -286,7 +286,7 @@ The full asset file path under the provided directory
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:186](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L186)
+[lib/photos-library/model/asset.ts:186](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L186)
 
 ___
 
@@ -302,7 +302,7 @@ A filename safe-encoded UUID of this instance with the correct file extension
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:197](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L197)
+[lib/photos-library/model/asset.ts:197](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L197)
 
 ___
 
@@ -322,7 +322,7 @@ A display name for this instance
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:350](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L350)
+[lib/photos-library/model/asset.ts:350](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L350)
 
 ___
 
@@ -338,7 +338,7 @@ The human readable / pretty printed filename of this asset, based on the filenam
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:208](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L208)
+[lib/photos-library/model/asset.ts:208](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L208)
 
 ___
 
@@ -358,7 +358,7 @@ The UUID of this instance
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:219](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L219)
+[lib/photos-library/model/asset.ts:219](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L219)
 
 ___
 
@@ -380,7 +380,7 @@ An error, if verification fails
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:229](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L229)
+[lib/photos-library/model/asset.ts:229](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L229)
 
 ___
 
@@ -406,7 +406,7 @@ true if within range, false otherwise
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:261](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L261)
+[lib/photos-library/model/asset.ts:261](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L261)
 
 ___
 
@@ -442,7 +442,7 @@ An iCPSError, if the asset file descriptor is not supported
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:125](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L125)
+[lib/photos-library/model/asset.ts:125](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L125)
 
 ___
 
@@ -472,4 +472,4 @@ An iCPSError, if the asset file extension is not supported
 
 #### Defined in
 
-[lib/photos-library/model/asset.ts:150](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/asset.ts#L150)
+[lib/photos-library/model/asset.ts:150](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/asset.ts#L150)

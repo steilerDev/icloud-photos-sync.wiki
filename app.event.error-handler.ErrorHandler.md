@@ -34,7 +34,7 @@ This class handles errors and error reporting
 
 #### Defined in
 
-[app/event/error-handler.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L46)
+[app/event/error-handler.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L48)
 
 ## Properties
 
@@ -46,7 +46,7 @@ The error reporting client - if activated
 
 #### Defined in
 
-[app/event/error-handler.ts:44](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L44)
+[app/event/error-handler.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L46)
 
 ## Methods
 
@@ -70,7 +70,7 @@ A buffer containing the compressed data
 
 #### Defined in
 
-[app/event/error-handler.ts:442](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L442)
+[app/event/error-handler.ts:446](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L446)
 
 ___
 
@@ -92,7 +92,7 @@ Handles a given error, by providing error reporting (if enabled)
 
 #### Defined in
 
-[app/event/error-handler.ts:118](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L118)
+[app/event/error-handler.ts:120](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L120)
 
 ___
 
@@ -115,7 +115,7 @@ Creates a specific error report, in case an unknown filetype descriptor/extensio
 
 #### Defined in
 
-[app/event/error-handler.ts:137](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L137)
+[app/event/error-handler.ts:139](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L139)
 
 ___
 
@@ -133,7 +133,7 @@ A promise that resolves to an array of buffer attachments
 
 #### Defined in
 
-[app/event/error-handler.ts:343](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L343)
+[app/event/error-handler.ts:348](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L348)
 
 ___
 
@@ -151,7 +151,7 @@ A promise that resolves to a Buffer holding the prepared HAR file, or undefined 
 
 #### Defined in
 
-[app/event/error-handler.ts:417](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L417)
+[app/event/error-handler.ts:422](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L422)
 
 ___
 
@@ -170,7 +170,7 @@ A promise that resolves to a Buffer holding the prepared log file - compressed u
 
 #### Defined in
 
-[app/event/error-handler.ts:370](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L370)
+[app/event/error-handler.ts:375](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L375)
 
 ___
 
@@ -186,7 +186,7 @@ Registers event listeners to provide breadcrumbs
 
 #### Defined in
 
-[app/event/error-handler.ts:158](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L158)
+[app/event/error-handler.ts:160](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L160)
 
 ___
 
@@ -210,7 +210,7 @@ Reports the provided error to the error reporting backend
 
 #### Defined in
 
-[app/event/error-handler.ts:319](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L319)
+[app/event/error-handler.ts:324](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L324)
 
 ___
 
@@ -234,4 +234,4 @@ The string, with masked confidential data
 
 #### Defined in
 
-[app/event/error-handler.ts:458](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/error-handler.ts#L458)
+[app/event/error-handler.ts:462](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/error-handler.ts#L462)

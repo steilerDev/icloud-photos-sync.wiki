@@ -40,4 +40,4 @@ Executes this app
 
 #### Defined in
 
-[app/icloud-app.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L27)
+[app/icloud-app.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L21)

@@ -108,7 +108,7 @@ Error structure for generating iCPSError objects
 
 #### Defined in
 
-[app/error/error-codes.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L22)
+[app/error/error-codes.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error-codes.ts#L22)
 
 ## Variables
 
@@ -118,7 +118,7 @@ Error structure for generating iCPSError objects
 
 #### Defined in
 
-[app/error/error-codes.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L71)
+[app/error/error-codes.ts:71](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error-codes.ts#L71)
 
 ___
 
@@ -128,7 +128,7 @@ ___
 
 #### Defined in
 
-[app/error/error-codes.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L77)
+[app/error/error-codes.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error-codes.ts#L77)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[app/error/error-codes.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L65)
+[app/error/error-codes.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error-codes.ts#L65)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[app/error/error-codes.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L83)
+[app/error/error-codes.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error-codes.ts#L83)
 
 ## Functions
 
@@ -175,4 +175,4 @@ The corresponding error construct
 
 #### Defined in
 
-[app/error/error-codes.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error-codes.ts#L45)
+[app/error/error-codes.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error-codes.ts#L45)

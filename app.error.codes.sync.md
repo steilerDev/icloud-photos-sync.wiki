@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[app/error/codes/sync.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/sync.ts#L14)
+[app/error/codes/sync.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/sync.ts#L14)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/sync.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/sync.ts#L18)
+[app/error/codes/sync.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/sync.ts#L18)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/sync.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/sync.ts#L22)
+[app/error/codes/sync.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/sync.ts#L22)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/sync.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/sync.ts#L26)
+[app/error/codes/sync.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/sync.ts#L26)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/sync.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/sync.ts#L10)
+[app/error/codes/sync.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/sync.ts#L10)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/sync.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/sync.ts#L6)
+[app/error/codes/sync.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/sync.ts#L6)
 
 ___
 
@@ -80,4 +80,4 @@ ___
 
 #### Defined in
 
-[app/error/codes/sync.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/sync.ts#L30)
+[app/error/codes/sync.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/sync.ts#L30)

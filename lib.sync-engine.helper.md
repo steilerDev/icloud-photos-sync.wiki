@@ -27,4 +27,4 @@ This object exposes various static helpers required to perform a sync
 
 #### Defined in
 
-[lib/sync-engine/helper.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/helper.ts#L14)
+[lib/sync-engine/helper.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/helper.ts#L14)

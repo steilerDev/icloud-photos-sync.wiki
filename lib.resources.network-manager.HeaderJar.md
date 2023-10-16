@@ -39,7 +39,7 @@ Creates a new header jar with static header values applied
 
 #### Defined in
 
-[lib/resources/network-manager.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L57)
+[lib/resources/network-manager.ts:56](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L56)
 
 ## Properties
 
@@ -58,7 +58,7 @@ A regex to check if a URL is absolute:
 
 #### Defined in
 
-[lib/resources/network-manager.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L51)
+[lib/resources/network-manager.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L50)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[lib/resources/network-manager.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L39)
+[lib/resources/network-manager.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L38)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[lib/resources/network-manager.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L38)
+[lib/resources/network-manager.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L37)
 
 ## Methods
 
@@ -102,7 +102,7 @@ An adjusted request config containing relevant cookies and headers
 
 #### Defined in
 
-[lib/resources/network-manager.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L83)
+[lib/resources/network-manager.ts:83](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L83)
 
 ___
 
@@ -124,7 +124,7 @@ Clearing a header from the header jar
 
 #### Defined in
 
-[lib/resources/network-manager.ts:152](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L152)
+[lib/resources/network-manager.ts:152](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L152)
 
 ___
 
@@ -139,7 +139,7 @@ Checks if a given object is applicable to the axios request. Takes URL and base 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `config` | `InternalAxiosRequestConfig`<`any`\> | The axios request config |
-| `object` | [`Header`](../wiki/lib.resources.network-manager.Header) \| `Cookie` | The object to check |
+| `object` | `Cookie` \| [`Header`](../wiki/lib.resources.network-manager.Header) | The object to check |
 
 #### Returns
 
@@ -149,7 +149,7 @@ True if the object is applicable to the request, false otherwise
 
 #### Defined in
 
-[lib/resources/network-manager.ts:127](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L127)
+[lib/resources/network-manager.ts:127](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L127)
 
 ___
 
@@ -173,7 +173,7 @@ False if expired, true otherwise
 
 #### Defined in
 
-[lib/resources/network-manager.ts:107](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L107)
+[lib/resources/network-manager.ts:107](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L107)
 
 ___
 
@@ -195,7 +195,7 @@ Sets a cookie object in the header jar - overwrites existing cookies with the sa
 
 #### Defined in
 
-[lib/resources/network-manager.ts:160](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L160)
+[lib/resources/network-manager.ts:160](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L160)
 
 ___
 
@@ -217,4 +217,4 @@ Sets a header object in the header jar - overwrites existing headers with the sa
 
 #### Defined in
 
-[lib/resources/network-manager.ts:142](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L142)
+[lib/resources/network-manager.ts:142](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L142)

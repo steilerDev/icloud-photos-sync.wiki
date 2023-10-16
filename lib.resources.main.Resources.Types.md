@@ -6,6 +6,10 @@ Typing namespace
 
 ## Table of contents
 
+### Enumerations
+
+- [Region](../wiki/lib.resources.main.Resources.Types.Region)
+
 ### Type Aliases
 
 - [Events](../wiki/lib.resources.main.Resources.Types#events)
@@ -31,7 +35,7 @@ Interface to listener functions of the event bus, with a listener bound to it
 
 #### Defined in
 
-[lib/resources/main.ts:254](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L254)
+[lib/resources/main.ts:254](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L254)
 
 ___
 
@@ -52,7 +56,7 @@ Type holding all the singleton instances
 
 #### Defined in
 
-[lib/resources/main.ts:184](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L184)
+[lib/resources/main.ts:184](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L184)
 
 ___
 
@@ -74,7 +78,7 @@ Interface to logger event bus, with a source bound to it
 
 #### Defined in
 
-[lib/resources/main.ts:223](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L223)
+[lib/resources/main.ts:223](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L223)
 
 ___
 
@@ -94,4 +98,4 @@ Package Metadata
 
 #### Defined in
 
-[lib/resources/main.ts:206](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L206)
+[lib/resources/main.ts:206](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L206)

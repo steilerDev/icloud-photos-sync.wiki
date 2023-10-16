@@ -49,7 +49,7 @@ Creates a new MFAMethod object to hold status information
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L30)
+[lib/icloud/mfa/mfa-method.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L30)
 
 ## Properties
 
@@ -61,19 +61,19 @@ The id of the device used
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L23)
+[lib/icloud/mfa/mfa-method.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L23)
 
 ___
 
 ### type
 
-• **type**: [`MFAMethodType`](../wiki/lib.icloud.mfa.mfa-method.MFAMethodType)
+• **type**: `MFAMethodType`
 
 The type of MFA method used
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L19)
+[lib/icloud/mfa/mfa-method.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L19)
 
 ## Accessors
 
@@ -89,7 +89,7 @@ True, if the 'device' method is active
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L61)
+[lib/icloud/mfa/mfa-method.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L61)
 
 ___
 
@@ -105,7 +105,7 @@ True, if the 'sms' method is active
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L69)
+[lib/icloud/mfa/mfa-method.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L69)
 
 ___
 
@@ -121,7 +121,7 @@ True, if the 'voice' method is active
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L77)
+[lib/icloud/mfa/mfa-method.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L77)
 
 ## Methods
 
@@ -145,7 +145,7 @@ True, if the response was successful, based on the currently selected MFA Method
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:210](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L210)
+[lib/icloud/mfa/mfa-method.ts:210](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L210)
 
 ___
 
@@ -167,7 +167,7 @@ The appropriate payload for entering the code, given the currently selected MFA 
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:158](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L158)
+[lib/icloud/mfa/mfa-method.ts:158](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L158)
 
 ___
 
@@ -183,7 +183,7 @@ The appropriate URL endpoint for entering the code, given the currently selected
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:194](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L194)
+[lib/icloud/mfa/mfa-method.ts:194](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L194)
 
 ___
 
@@ -199,7 +199,7 @@ The appropriate payload for resending the code, given the currently selected MFA
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L116)
+[lib/icloud/mfa/mfa-method.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L116)
 
 ___
 
@@ -215,7 +215,7 @@ The appropriate URL endpoint for resending the code, given the currently selecte
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:101](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L101)
+[lib/icloud/mfa/mfa-method.ts:101](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L101)
 
 ___
 
@@ -239,7 +239,7 @@ True, if the response was successful, based on the currently selected MFA Method
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:143](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L143)
+[lib/icloud/mfa/mfa-method.ts:143](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L143)
 
 ___
 
@@ -255,7 +255,7 @@ A string representation of this object
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:85](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L85)
+[lib/icloud/mfa/mfa-method.ts:85](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L85)
 
 ___
 
@@ -278,4 +278,4 @@ Updates this object to the given method and number id
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-method.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-method.ts#L39)
+[lib/icloud/mfa/mfa-method.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-method.ts#L39)

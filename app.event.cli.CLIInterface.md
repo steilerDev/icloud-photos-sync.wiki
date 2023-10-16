@@ -32,7 +32,7 @@ Creates a new CLI interface based on the provided components
 
 #### Defined in
 
-[app/event/cli.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/cli.ts#L20)
+[app/event/cli.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/cli.ts#L20)
 
 ## Properties
 
@@ -44,7 +44,7 @@ The progress bar, shown while fetching remote assets
 
 #### Defined in
 
-[app/event/cli.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/cli.ts#L15)
+[app/event/cli.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/cli.ts#L15)
 
 ## Methods
 
@@ -66,7 +66,7 @@ A local date time string
 
 #### Defined in
 
-[app/event/cli.ts:282](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/cli.ts#L282)
+[app/event/cli.ts:285](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/cli.ts#L285)
 
 ___
 
@@ -82,7 +82,7 @@ A horizontal line of the width of the screen
 
 #### Defined in
 
-[app/event/cli.ts:274](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/cli.ts#L274)
+[app/event/cli.ts:277](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/cli.ts#L277)
 
 ___
 
@@ -104,7 +104,7 @@ Will print the message to the console
 
 #### Defined in
 
-[app/event/cli.ts:250](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/cli.ts#L250)
+[app/event/cli.ts:253](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/cli.ts#L253)
 
 ___
 
@@ -126,7 +126,7 @@ Prints an error
 
 #### Defined in
 
-[app/event/cli.ts:266](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/cli.ts#L266)
+[app/event/cli.ts:269](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/cli.ts#L269)
 
 ___
 
@@ -148,4 +148,4 @@ Prints a warning
 
 #### Defined in
 
-[app/event/cli.ts:258](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/cli.ts#L258)
+[app/event/cli.ts:261](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/cli.ts#L261)

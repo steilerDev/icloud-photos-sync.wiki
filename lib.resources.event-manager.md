@@ -34,4 +34,4 @@ Callback type for event listeners
 
 #### Defined in
 
-[lib/resources/event-manager.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/event-manager.ts#L8)
+[lib/resources/event-manager.ts:8](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/event-manager.ts#L8)

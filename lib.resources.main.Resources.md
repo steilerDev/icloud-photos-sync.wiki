@@ -37,7 +37,7 @@ Static package info
 
 #### Defined in
 
-[lib/resources/main.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L23)
+[lib/resources/main.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L23)
 
 ___
 
@@ -49,7 +49,7 @@ The singleton instances of the shared resources
 
 #### Defined in
 
-[lib/resources/main.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L18)
+[lib/resources/main.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L18)
 
 ## Functions
 
@@ -74,7 +74,7 @@ True if the event had listeners
 
 #### Defined in
 
-[lib/resources/main.ts:173](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L173)
+[lib/resources/main.ts:173](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L173)
 
 ___
 
@@ -94,7 +94,7 @@ If the function is called before the singleton is initiated
 
 #### Defined in
 
-[lib/resources/main.ts:66](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L66)
+[lib/resources/main.ts:66](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L66)
 
 ___
 
@@ -119,7 +119,7 @@ The events interface
 
 #### Defined in
 
-[lib/resources/main.ts:150](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L150)
+[lib/resources/main.ts:150](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L150)
 
 ___
 
@@ -139,7 +139,7 @@ If the function is called before the singleton is initiated
 
 #### Defined in
 
-[lib/resources/main.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L54)
+[lib/resources/main.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L54)
 
 ___
 
@@ -164,7 +164,7 @@ The logger interface
 
 #### Defined in
 
-[lib/resources/main.ts:120](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L120)
+[lib/resources/main.ts:120](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L120)
 
 ___
 
@@ -184,7 +184,7 @@ If the function is called before the singleton is initiated
 
 #### Defined in
 
-[lib/resources/main.ts:92](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L92)
+[lib/resources/main.ts:92](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L92)
 
 ___
 
@@ -204,7 +204,7 @@ If the function is called before the singleton is initiated
 
 #### Defined in
 
-[lib/resources/main.ts:79](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L79)
+[lib/resources/main.ts:79](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L79)
 
 ___
 
@@ -233,7 +233,7 @@ If the function is called with an already initiated singleton
 
 #### Defined in
 
-[lib/resources/main.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L36)
+[lib/resources/main.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L36)
 
 ___
 
@@ -253,4 +253,4 @@ If the function is called before the singleton is initiated
 
 #### Defined in
 
-[lib/resources/main.ts:105](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/main.ts#L105)
+[lib/resources/main.ts:105](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/main.ts#L105)

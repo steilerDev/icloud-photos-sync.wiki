@@ -38,7 +38,7 @@ The backend URL for this asset
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L36)
+[lib/icloud/icloud-photos/query-parser.ts:36](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/query-parser.ts#L36)
 
 ___
 
@@ -52,7 +52,7 @@ Unsure how this is computed
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L19)
+[lib/icloud/icloud-photos/query-parser.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/query-parser.ts#L19)
 
 ___
 
@@ -65,7 +65,7 @@ Probably base64 encoded
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L32)
+[lib/icloud/icloud-photos/query-parser.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/query-parser.ts#L32)
 
 ___
 
@@ -77,7 +77,7 @@ File size in bytes
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L23)
+[lib/icloud/icloud-photos/query-parser.ts:23](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/query-parser.ts#L23)
 
 ___
 
@@ -89,7 +89,7 @@ Probably base64 encoded
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L27)
+[lib/icloud/icloud-photos/query-parser.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/query-parser.ts#L27)
 
 ## Methods
 
@@ -111,4 +111,4 @@ Parses from a record sourced through the API
 
 #### Defined in
 
-[lib/icloud/icloud-photos/query-parser.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/query-parser.ts#L42)
+[lib/icloud/icloud-photos/query-parser.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/query-parser.ts#L42)

@@ -22,7 +22,7 @@ Emitted when the icloud photos library has experienced an error - provides an iC
 
 #### Defined in
 
-[lib/resources/events-types.ts:99](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L99)
+[lib/resources/events-types.ts:103](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L103)
 
 ___
 
@@ -34,7 +34,7 @@ Emitted when the photos library is ready to use
 
 #### Defined in
 
-[lib/resources/events-types.ts:95](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L95)
+[lib/resources/events-types.ts:99](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L99)
 
 ___
 
@@ -46,4 +46,4 @@ Emitted when the photos library has completed it's setup
 
 #### Defined in
 
-[lib/resources/events-types.ts:91](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L91)
+[lib/resources/events-types.ts:95](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L95)

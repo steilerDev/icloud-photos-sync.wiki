@@ -38,7 +38,7 @@ Creates a new Archive Engine object
 
 #### Defined in
 
-[lib/archive-engine/archive-engine.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L31)
+[lib/archive-engine/archive-engine.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/archive-engine/archive-engine.ts#L31)
 
 ## Properties
 
@@ -50,7 +50,7 @@ The remote iCloud connection
 
 #### Defined in
 
-[lib/archive-engine/archive-engine.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L24)
+[lib/archive-engine/archive-engine.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/archive-engine/archive-engine.ts#L24)
 
 ___
 
@@ -62,7 +62,7 @@ The local photos library
 
 #### Defined in
 
-[lib/archive-engine/archive-engine.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L19)
+[lib/archive-engine/archive-engine.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/archive-engine/archive-engine.ts#L19)
 
 ## Methods
 
@@ -100,7 +100,7 @@ An iCPSError if the album could not be archived
 
 #### Defined in
 
-[lib/archive-engine/archive-engine.ts:49](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L49)
+[lib/archive-engine/archive-engine.ts:49](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/archive-engine/archive-engine.ts#L49)
 
 ___
 
@@ -125,7 +125,7 @@ A Promise that resolves, once the file has been copied or rejects, in case there
 
 #### Defined in
 
-[lib/archive-engine/archive-engine.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L117)
+[lib/archive-engine/archive-engine.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/archive-engine/archive-engine.ts#L117)
 
 ___
 
@@ -154,4 +154,4 @@ An iCPSError if loading fails
 
 #### Defined in
 
-[lib/archive-engine/archive-engine.ts:133](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/archive-engine/archive-engine.ts#L133)
+[lib/archive-engine/archive-engine.ts:133](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/archive-engine/archive-engine.ts#L133)

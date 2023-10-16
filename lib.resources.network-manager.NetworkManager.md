@@ -28,12 +28,14 @@ This class is responsible for keeping track of the shared network connection
 
 ### Methods
 
+- [applyPCSResponse](../wiki/lib.resources.network-manager.NetworkManager#applypcsresponse)
 - [applyPhotosSetupResponse](../wiki/lib.resources.network-manager.NetworkManager#applyphotossetupresponse)
 - [applySetupResponse](../wiki/lib.resources.network-manager.NetworkManager#applysetupresponse)
 - [applySigninResponse](../wiki/lib.resources.network-manager.NetworkManager#applysigninresponse)
 - [applyTrustResponse](../wiki/lib.resources.network-manager.NetworkManager#applytrustresponse)
 - [downloadData](../wiki/lib.resources.network-manager.NetworkManager#downloaddata)
 - [get](../wiki/lib.resources.network-manager.NetworkManager#get)
+- [iCloudRegionUrl](../wiki/lib.resources.network-manager.NetworkManager#icloudregionurl)
 - [post](../wiki/lib.resources.network-manager.NetworkManager#post)
 - [put](../wiki/lib.resources.network-manager.NetworkManager#put)
 - [resetHarTracker](../wiki/lib.resources.network-manager.NetworkManager#resethartracker)
@@ -60,7 +62,7 @@ Should not be called directly, but through the static setup function.
 
 #### Defined in
 
-[lib/resources/network-manager.ts:208](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L208)
+[lib/resources/network-manager.ts:208](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L208)
 
 ## Properties
 
@@ -72,7 +74,7 @@ Local axios instance to handle network requests
 
 #### Defined in
 
-[lib/resources/network-manager.ts:175](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L175)
+[lib/resources/network-manager.ts:175](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L175)
 
 ___
 
@@ -84,7 +86,7 @@ Axios HAR tracker to capture network requests
 
 #### Defined in
 
-[lib/resources/network-manager.ts:201](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L201)
+[lib/resources/network-manager.ts:201](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L201)
 
 ___
 
@@ -96,7 +98,7 @@ Collection of header values and cookies that are applied based on the request
 
 #### Defined in
 
-[lib/resources/network-manager.ts:196](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L196)
+[lib/resources/network-manager.ts:196](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L196)
 
 ___
 
@@ -108,7 +110,7 @@ Queue to enable metadata rate limiting. Applied to regular (non-streaming) reque
 
 #### Defined in
 
-[lib/resources/network-manager.ts:180](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L180)
+[lib/resources/network-manager.ts:180](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L180)
 
 ___
 
@@ -121,7 +123,7 @@ This allows us to bypass har files for those big files - additionally HarTracker
 
 #### Defined in
 
-[lib/resources/network-manager.ts:186](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L186)
+[lib/resources/network-manager.ts:186](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L186)
 
 ___
 
@@ -133,7 +135,7 @@ Queue to enable CCY rate limiting. Applied to streaming requests
 
 #### Defined in
 
-[lib/resources/network-manager.ts:191](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L191)
+[lib/resources/network-manager.ts:191](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L191)
 
 ## Accessors
 
@@ -155,7 +157,7 @@ Sets the photos URL including the default path to be the default base url going 
 
 #### Defined in
 
-[lib/resources/network-manager.ts:371](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L371)
+[lib/resources/network-manager.ts:382](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L382)
 
 ___
 
@@ -177,7 +179,7 @@ Persists the scnt header required for the MFA flow and adds the relevant header 
 
 #### Defined in
 
-[lib/resources/network-manager.ts:344](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L344)
+[lib/resources/network-manager.ts:345](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L345)
 
 ___
 
@@ -199,7 +201,7 @@ Persists the X-Apple-Id-Session-Id header required for the MFA flow, stores it a
 
 #### Defined in
 
-[lib/resources/network-manager.ts:353](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L353)
+[lib/resources/network-manager.ts:354](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L354)
 
 ___
 
@@ -221,9 +223,31 @@ Persist the session token as session secret, required for setup
 
 #### Defined in
 
-[lib/resources/network-manager.ts:362](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L362)
+[lib/resources/network-manager.ts:363](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L363)
 
 ## Methods
+
+### applyPCSResponse
+
+▸ **applyPCSResponse**(`pcsResponse`): `void`
+
+Applies the acquired PCS cookies received from the PCS request to the header jar.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `pcsResponse` | [`PCSResponse`](../wiki/lib.resources.network-types#pcsresponse) | The response received from the server |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[lib/resources/network-manager.ts:433](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L433)
+
+___
 
 ### applyPhotosSetupResponse
 
@@ -243,13 +267,13 @@ Applies configurations from the response received after the photos setup request
 
 #### Defined in
 
-[lib/resources/network-manager.ts:415](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L415)
+[lib/resources/network-manager.ts:441](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L441)
 
 ___
 
 ### applySetupResponse
 
-▸ **applySetupResponse**(`setupResponse`): `void`
+▸ **applySetupResponse**(`setupResponse`): `boolean`
 
 Applies configurations from the response received after the setup request. This includes setting the photos URL and persisting the iCloud authentication cookies.
 
@@ -261,11 +285,13 @@ Applies configurations from the response received after the setup request. This 
 
 #### Returns
 
-`void`
+`boolean`
+
+True if necessary PCS cookies were found, false otherwise
 
 #### Defined in
 
-[lib/resources/network-manager.ts:406](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L406)
+[lib/resources/network-manager.ts:418](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L418)
 
 ___
 
@@ -287,7 +313,7 @@ Applies configurations from the response received if the MFA code is required. T
 
 #### Defined in
 
-[lib/resources/network-manager.ts:380](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L380)
+[lib/resources/network-manager.ts:391](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L391)
 
 ___
 
@@ -309,7 +335,7 @@ Applies configurations from the response received after the device was trusted. 
 
 #### Defined in
 
-[lib/resources/network-manager.ts:397](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L397)
+[lib/resources/network-manager.ts:408](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L408)
 
 ___
 
@@ -335,7 +361,7 @@ A promise, that resolves once the download has been completed, or rejects if the
 
 #### Defined in
 
-[lib/resources/network-manager.ts:475](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L475)
+[lib/resources/network-manager.ts:501](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L501)
 
 ___
 
@@ -369,7 +395,29 @@ A promise, that resolves once the request has been completed, or rejects if the 
 
 #### Defined in
 
-[lib/resources/network-manager.ts:452](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L452)
+[lib/resources/network-manager.ts:478](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L478)
+
+___
+
+### iCloudRegionUrl
+
+▸ **iCloudRegionUrl**(`region?`): ``"icloud.com.cn"`` \| ``"icloud.com"``
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `region` | [`Region`](../wiki/lib.resources.main.Resources.Types.Region) | The region to use, currently set region in resource manager is set as default |
+
+#### Returns
+
+``"icloud.com.cn"`` \| ``"icloud.com"``
+
+'icloud.com.cn' if region is set to 'china', 'icloud.com' otherwise
+
+#### Defined in
+
+[lib/resources/network-manager.ts:372](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L372)
 
 ___
 
@@ -404,7 +452,7 @@ A promise, that resolves once the request has been completed, or rejects if the 
 
 #### Defined in
 
-[lib/resources/network-manager.ts:441](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L441)
+[lib/resources/network-manager.ts:467](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L467)
 
 ___
 
@@ -439,7 +487,7 @@ A promise, that resolves once the request has been completed.
 
 #### Defined in
 
-[lib/resources/network-manager.ts:464](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L464)
+[lib/resources/network-manager.ts:490](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L490)
 
 ___
 
@@ -462,7 +510,7 @@ Unfortunately the relevant members are private, so we have to cast it to any
 
 #### Defined in
 
-[lib/resources/network-manager.ts:259](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L259)
+[lib/resources/network-manager.ts:260](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L260)
 
 ___
 
@@ -478,7 +526,7 @@ This closes the current session, clears resources that are not persisted and wri
 
 #### Defined in
 
-[lib/resources/network-manager.ts:239](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L239)
+[lib/resources/network-manager.ts:240](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L240)
 
 ___
 
@@ -498,7 +546,7 @@ Settles the CCY limiter queue
 
 #### Defined in
 
-[lib/resources/network-manager.ts:287](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L287)
+[lib/resources/network-manager.ts:288](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L288)
 
 ___
 
@@ -522,7 +570,7 @@ Pending jobs will be cancelled and running jobs will be awaited
 
 #### Defined in
 
-[lib/resources/network-manager.ts:297](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L297)
+[lib/resources/network-manager.ts:298](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L298)
 
 ___
 
@@ -542,7 +590,7 @@ Settles the rate limiter queue
 
 #### Defined in
 
-[lib/resources/network-manager.ts:278](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L278)
+[lib/resources/network-manager.ts:279](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L279)
 
 ___
 
@@ -560,4 +608,4 @@ Writes the HAR file to disk, if network capture was enabled
 
 #### Defined in
 
-[lib/resources/network-manager.ts:315](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L315)
+[lib/resources/network-manager.ts:316](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L316)

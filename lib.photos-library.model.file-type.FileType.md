@@ -37,7 +37,7 @@ Constructs a new FileType
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:62](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L62)
+[lib/photos-library/model/file-type.ts:66](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/file-type.ts#L66)
 
 ## Properties
 
@@ -49,7 +49,7 @@ The descriptor, as provided by the backend
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:56](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L56)
+[lib/photos-library/model/file-type.ts:60](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/file-type.ts#L60)
 
 ## Methods
 
@@ -73,7 +73,7 @@ True, if the given FileType is equal to this instance
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:118](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L118)
+[lib/photos-library/model/file-type.ts:122](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/file-type.ts#L122)
 
 ___
 
@@ -89,7 +89,7 @@ The FileType as a file extension
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:109](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L109)
+[lib/photos-library/model/file-type.ts:113](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/file-type.ts#L113)
 
 ___
 
@@ -118,7 +118,7 @@ An iCPSError, if the provided descriptor is unknown to the script
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:73](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L73)
+[lib/photos-library/model/file-type.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/file-type.ts#L77)
 
 ___
 
@@ -146,4 +146,4 @@ An iCPSError, if the provided extension is unknown to the script
 
 #### Defined in
 
-[lib/photos-library/model/file-type.ts:90](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/photos-library/model/file-type.ts#L90)
+[lib/photos-library/model/file-type.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/photos-library/model/file-type.ts#L94)

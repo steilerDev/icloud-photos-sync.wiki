@@ -27,6 +27,7 @@
 - [lib/icloud/icloud-photos/icloud-photos](../wiki/lib.icloud.icloud-photos.icloud-photos)
 - [lib/icloud/icloud-photos/query-builder](../wiki/lib.icloud.icloud-photos.query-builder)
 - [lib/icloud/icloud-photos/query-parser](../wiki/lib.icloud.icloud-photos.query-parser)
+- [lib/icloud/icloud.crypto](../wiki/lib.icloud.icloud.crypto)
 - [lib/icloud/mfa/mfa-method](../wiki/lib.icloud.mfa.mfa-method)
 - [lib/icloud/mfa/mfa-server](../wiki/lib.icloud.mfa.mfa-server)
 - [lib/photos-library/constants](../wiki/lib.photos-library.constants)

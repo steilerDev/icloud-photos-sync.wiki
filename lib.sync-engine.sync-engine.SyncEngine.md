@@ -44,7 +44,7 @@ Creates a new sync engine from the previously created objects and CLI options
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L32)
+[lib/sync-engine/sync-engine.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L32)
 
 ## Properties
 
@@ -56,7 +56,7 @@ The iCloud connection
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L20)
+[lib/sync-engine/sync-engine.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L20)
 
 ___
 
@@ -68,7 +68,7 @@ The local PhotosLibrary
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L25)
+[lib/sync-engine/sync-engine.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L25)
 
 ## Methods
 
@@ -98,7 +98,7 @@ An iCPSError, if an archived album could not be retrieved from the stash
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L227)
+[lib/sync-engine/sync-engine.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L227)
 
 ___
 
@@ -124,7 +124,7 @@ A promise that resolves, once the file has been successfully written to disk
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:180](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L180)
+[lib/sync-engine/sync-engine.ts:180](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L180)
 
 ___
 
@@ -153,7 +153,7 @@ A promise that, once resolved, will contain processing queues that can be used i
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L117)
+[lib/sync-engine/sync-engine.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L117)
 
 ___
 
@@ -173,7 +173,7 @@ A promise that resolve once the fetch was completed, containing the remote & loc
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:92](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L92)
+[lib/sync-engine/sync-engine.ts:92](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L92)
 
 ___
 
@@ -201,7 +201,7 @@ An iCPSError, if an archived album could not be stashed
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:257](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L257)
+[lib/sync-engine/sync-engine.ts:257](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L257)
 
 ___
 
@@ -226,7 +226,7 @@ An iCPSError, in case the sync could not be completed within the amount of allow
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L46)
+[lib/sync-engine/sync-engine.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L46)
 
 ___
 
@@ -250,7 +250,7 @@ A promise that settles, once all album changes have been written to disk
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L198)
+[lib/sync-engine/sync-engine.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L198)
 
 ___
 
@@ -274,7 +274,7 @@ A promise that settles, once all asset changes have been written to disk
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:161](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L161)
+[lib/sync-engine/sync-engine.ts:161](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L161)
 
 ___
 
@@ -305,4 +305,4 @@ A promise that will settle, once the state has been written to disk
 
 #### Defined in
 
-[lib/sync-engine/sync-engine.ts:141](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/sync-engine/sync-engine.ts#L141)
+[lib/sync-engine/sync-engine.ts:141](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/sync-engine/sync-engine.ts#L141)

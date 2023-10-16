@@ -34,7 +34,7 @@ Creates a new header object
 
 #### Defined in
 
-[lib/resources/network-manager.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L30)
+[lib/resources/network-manager.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L29)
 
 ## Properties
 
@@ -44,7 +44,7 @@ Creates a new header object
 
 #### Defined in
 
-[lib/resources/network-manager.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L22)
+[lib/resources/network-manager.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L21)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[lib/resources/network-manager.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L20)
+[lib/resources/network-manager.ts:19](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L19)
 
 ___
 
@@ -64,4 +64,4 @@ ___
 
 #### Defined in
 
-[lib/resources/network-manager.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-manager.ts#L21)
+[lib/resources/network-manager.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-manager.ts#L20)

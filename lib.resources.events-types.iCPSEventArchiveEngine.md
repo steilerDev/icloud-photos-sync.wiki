@@ -23,7 +23,7 @@ Emitted when the archive engine is done archiving a path
 
 #### Defined in
 
-[lib/resources/events-types.ts:251](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L251)
+[lib/resources/events-types.ts:253](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L253)
 
 ___
 
@@ -35,7 +35,7 @@ Emitted when the archive engine starts archiving a path - provides the path as a
 
 #### Defined in
 
-[lib/resources/events-types.ts:239](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L239)
+[lib/resources/events-types.ts:241](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L241)
 
 ___
 
@@ -47,7 +47,7 @@ Emitted when the archive engine starts persisting assets - provides the number o
 
 #### Defined in
 
-[lib/resources/events-types.ts:243](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L243)
+[lib/resources/events-types.ts:245](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L245)
 
 ___
 
@@ -59,4 +59,4 @@ Emitted when the archive engine starts deleting remote assets - provides the num
 
 #### Defined in
 
-[lib/resources/events-types.ts:247](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L247)
+[lib/resources/events-types.ts:249](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L249)

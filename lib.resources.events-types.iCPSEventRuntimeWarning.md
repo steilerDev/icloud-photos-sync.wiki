@@ -30,7 +30,7 @@ Emitted when an asset could not be archived - provides the error and errored ass
 
 #### Defined in
 
-[lib/resources/events-types.ts:147](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L147)
+[lib/resources/events-types.ts:149](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L149)
 
 ___
 
@@ -42,7 +42,7 @@ Emitted, if the number of remote assets is not matching our expectation during s
 
 #### Defined in
 
-[lib/resources/events-types.ts:109](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L109)
+[lib/resources/events-types.ts:113](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L113)
 
 ___
 
@@ -54,7 +54,7 @@ Emitted, if an extraneous file was found while loading the album tree - provides
 
 #### Defined in
 
-[lib/resources/events-types.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L117)
+[lib/resources/events-types.ts:121](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L121)
 
 ___
 
@@ -66,7 +66,7 @@ Emitted when a filetype is unknown to the script - provides the extension and de
 
 #### Defined in
 
-[lib/resources/events-types.ts:139](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L139)
+[lib/resources/events-types.ts:141](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L141)
 
 ___
 
@@ -78,7 +78,7 @@ Emitted, if an iCloud asset could not be loaded - provides the error, asset and 
 
 #### Defined in
 
-[lib/resources/events-types.ts:121](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L121)
+[lib/resources/events-types.ts:125](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L125)
 
 ___
 
@@ -90,7 +90,7 @@ Emitted, if a local asset could not be loaded - provides the error and file path
 
 #### Defined in
 
-[lib/resources/events-types.ts:113](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L113)
+[lib/resources/events-types.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L117)
 
 ___
 
@@ -102,7 +102,7 @@ Emitted when an asset cannot be linked to an album - provides the error, src and
 
 #### Defined in
 
-[lib/resources/events-types.ts:134](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L134)
+[lib/resources/events-types.ts:137](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L137)
 
 ___
 
@@ -114,7 +114,7 @@ Emitted when there is an error related to the MFA flow - provides an iCPS error 
 
 #### Defined in
 
-[lib/resources/events-types.ts:143](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L143)
+[lib/resources/events-types.ts:145](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L145)
 
 ___
 
@@ -126,7 +126,7 @@ Emitted when there is a problem reading/writing the resource file - provides the
 
 #### Defined in
 
-[lib/resources/events-types.ts:151](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L151)
+[lib/resources/events-types.ts:153](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L153)
 
 ___
 
@@ -138,7 +138,7 @@ Emitted when the write process has experienced an error while writing an album -
 
 #### Defined in
 
-[lib/resources/events-types.ts:130](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L130)
+[lib/resources/events-types.ts:133](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L133)
 
 ___
 
@@ -150,4 +150,4 @@ Emitted when the write process has experienced an error while verifying a writte
 
 #### Defined in
 
-[lib/resources/events-types.ts:126](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L126)
+[lib/resources/events-types.ts:129](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L129)

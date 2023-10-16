@@ -41,7 +41,7 @@ iCloudApp.constructor
 
 #### Defined in
 
-[app/icloud-app.ts:81](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L81)
+[app/icloud-app.ts:75](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L75)
 
 ## Properties
 
@@ -57,7 +57,7 @@ iCloudApp.icloud
 
 #### Defined in
 
-[app/icloud-app.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L76)
+[app/icloud-app.ts:70](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L70)
 
 ## Methods
 
@@ -81,7 +81,7 @@ iCloudApp.acquireLibraryLock
 
 #### Defined in
 
-[app/icloud-app.ts:128](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L128)
+[app/icloud-app.ts:122](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L122)
 
 ___
 
@@ -101,7 +101,7 @@ iCloudApp.clean
 
 #### Defined in
 
-[app/icloud-app.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L198)
+[app/icloud-app.ts:200](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L200)
 
 ___
 
@@ -125,7 +125,7 @@ iCloudApp.releaseLibraryLock
 
 #### Defined in
 
-[app/icloud-app.ts:147](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L147)
+[app/icloud-app.ts:145](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L145)
 
 ___
 
@@ -153,4 +153,4 @@ iCloudApp.run
 
 #### Defined in
 
-[app/icloud-app.ts:174](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L174)
+[app/icloud-app.ts:176](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L176)

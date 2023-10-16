@@ -24,7 +24,9 @@ This class handles access to the .icloud-photos-sync resource file and handles c
 - [failOnMfa](../wiki/lib.resources.resource-manager.ResourceManager#failonmfa)
 - [force](../wiki/lib.resources.resource-manager.ResourceManager#force)
 - [harFilePath](../wiki/lib.resources.resource-manager.ResourceManager#harfilepath)
+- [legacyLogin](../wiki/lib.resources.resource-manager.ResourceManager#legacylogin)
 - [libraryVersion](../wiki/lib.resources.resource-manager.ResourceManager#libraryversion)
+- [lockFilePath](../wiki/lib.resources.resource-manager.ResourceManager#lockfilepath)
 - [logFilePath](../wiki/lib.resources.resource-manager.ResourceManager#logfilepath)
 - [logLevel](../wiki/lib.resources.resource-manager.ResourceManager#loglevel)
 - [logToCli](../wiki/lib.resources.resource-manager.ResourceManager#logtocli)
@@ -34,6 +36,7 @@ This class handles access to the .icloud-photos-sync resource file and handles c
 - [mfaServerPort](../wiki/lib.resources.resource-manager.ResourceManager#mfaserverport)
 - [password](../wiki/lib.resources.resource-manager.ResourceManager#password)
 - [primaryZone](../wiki/lib.resources.resource-manager.ResourceManager#primaryzone)
+- [region](../wiki/lib.resources.resource-manager.ResourceManager#region)
 - [remoteDelete](../wiki/lib.resources.resource-manager.ResourceManager#remotedelete)
 - [resourceFilePath](../wiki/lib.resources.resource-manager.ResourceManager#resourcefilepath)
 - [schedule](../wiki/lib.resources.resource-manager.ResourceManager#schedule)
@@ -67,7 +70,7 @@ Should not be called directly, but through the static setup function.
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L27)
+[lib/resources/resource-manager.ts:27](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L27)
 
 ## Properties
 
@@ -79,7 +82,7 @@ The shared resources held by this instances of the icps application
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L20)
+[lib/resources/resource-manager.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L20)
 
 ## Accessors
 
@@ -95,7 +98,7 @@ The data dir read from the CLI Options
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:80](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L80)
+[lib/resources/resource-manager.ts:80](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L80)
 
 ___
 
@@ -111,7 +114,7 @@ The number of threads to use for downloading
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:195](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L195)
+[lib/resources/resource-manager.ts:193](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L193)
 
 ___
 
@@ -127,7 +130,7 @@ If the application should enable crash reporting
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:209](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L209)
+[lib/resources/resource-manager.ts:207](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L207)
 
 ___
 
@@ -143,7 +146,7 @@ If the application should capture network traffic
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:279](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L279)
+[lib/resources/resource-manager.ts:277](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L277)
 
 ___
 
@@ -159,7 +162,7 @@ If the application should export metrics
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:265](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L265)
+[lib/resources/resource-manager.ts:263](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L263)
 
 ___
 
@@ -175,7 +178,7 @@ If the application should fail on MFA requirement
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:216](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L216)
+[lib/resources/resource-manager.ts:214](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L214)
 
 ___
 
@@ -191,7 +194,7 @@ If an existing library lock should be forcefully removed
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:223](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L223)
+[lib/resources/resource-manager.ts:221](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L221)
 
 ___
 
@@ -203,11 +206,27 @@ ___
 
 `string`
 
-The path to the metrics file, or undefined if network capture is disabled
+The path to the har file
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:125](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L125)
+[lib/resources/resource-manager.ts:127](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L127)
+
+___
+
+### legacyLogin
+
+• `get` **legacyLogin**(): `boolean`
+
+#### Returns
+
+`boolean`
+
+True if legacy login should be used, false otherwise
+
+#### Defined in
+
+[lib/resources/resource-manager.ts:358](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L358)
 
 ___
 
@@ -225,7 +244,23 @@ The currently loaded libraries version
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:140](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L140)
+[lib/resources/resource-manager.ts:138](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L138)
+
+___
+
+### lockFilePath
+
+• `get` **lockFilePath**(): `string`
+
+#### Returns
+
+`string`
+
+The path to the library lock file
+
+#### Defined in
+
+[lib/resources/resource-manager.ts:107](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L107)
 
 ___
 
@@ -237,11 +272,11 @@ ___
 
 `string`
 
-The path to the log file, or undefined if logging to CLI is enabled
+The path to the log file
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:97](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L97)
+[lib/resources/resource-manager.ts:97](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L97)
 
 ___
 
@@ -257,7 +292,7 @@ The log level of the application
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:237](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L237)
+[lib/resources/resource-manager.ts:235](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L235)
 
 ___
 
@@ -273,7 +308,7 @@ If the application should log to the CLI
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:251](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L251)
+[lib/resources/resource-manager.ts:249](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L249)
 
 ___
 
@@ -289,7 +324,7 @@ The number of retries to use for downloading
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:188](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L188)
+[lib/resources/resource-manager.ts:186](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L186)
 
 ___
 
@@ -305,7 +340,7 @@ The rate at which the metadata should be downloaded
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:272](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L272)
+[lib/resources/resource-manager.ts:270](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L270)
 
 ___
 
@@ -317,11 +352,11 @@ ___
 
 `string`
 
-The path to the metrics file, or undefined if metrics are disabled
+The path to the metrics file
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:111](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L111)
+[lib/resources/resource-manager.ts:117](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L117)
 
 ___
 
@@ -337,7 +372,7 @@ The port to use for the MFA server
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:181](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L181)
+[lib/resources/resource-manager.ts:179](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L179)
 
 ___
 
@@ -353,7 +388,7 @@ The iCloud user password
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:174](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L174)
+[lib/resources/resource-manager.ts:172](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L172)
 
 ___
 
@@ -373,7 +408,7 @@ If no primary zone is set
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:307](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L307)
+[lib/resources/resource-manager.ts:312](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L312)
 
 • `set` **primaryZone**(`primaryZone`): `void`
 
@@ -391,7 +426,23 @@ Sets the primary zone of the account
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:319](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L319)
+[lib/resources/resource-manager.ts:324](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L324)
+
+___
+
+### region
+
+• `get` **region**(): [`Region`](../wiki/lib.resources.main.Resources.Types.Region)
+
+#### Returns
+
+[`Region`](../wiki/lib.resources.main.Resources.Types.Region)
+
+The region to be used for this app
+
+#### Defined in
+
+[lib/resources/resource-manager.ts:284](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L284)
 
 ___
 
@@ -407,7 +458,7 @@ If the application should delete remote files
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:230](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L230)
+[lib/resources/resource-manager.ts:228](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L228)
 
 ___
 
@@ -423,7 +474,7 @@ The path to the resource file
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:87](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L87)
+[lib/resources/resource-manager.ts:87](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L87)
 
 ___
 
@@ -439,7 +490,7 @@ The schedule of the application
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:202](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L202)
+[lib/resources/resource-manager.ts:200](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L200)
 
 ___
 
@@ -459,7 +510,7 @@ If no session secret is set
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:287](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L287)
+[lib/resources/resource-manager.ts:292](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L292)
 
 • `set` **sessionSecret**(`sessionSecret`): `void`
 
@@ -477,7 +528,7 @@ Sets the session secret of the account
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:299](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L299)
+[lib/resources/resource-manager.ts:304](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L304)
 
 ___
 
@@ -497,7 +548,7 @@ If no shared zone is set
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:327](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L327)
+[lib/resources/resource-manager.ts:332](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L332)
 
 • `set` **sharedZone**(`sharedZone`): `void`
 
@@ -515,7 +566,7 @@ Sets the shared zone of the account
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:339](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L339)
+[lib/resources/resource-manager.ts:344](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L344)
 
 ___
 
@@ -531,7 +582,7 @@ If the shared zone is available
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:346](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L346)
+[lib/resources/resource-manager.ts:351](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L351)
 
 ___
 
@@ -547,7 +598,7 @@ If the application should run in silent mode
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:244](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L244)
+[lib/resources/resource-manager.ts:242](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L242)
 
 ___
 
@@ -563,7 +614,7 @@ If the application should suppress warnings
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:258](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L258)
+[lib/resources/resource-manager.ts:256](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L256)
 
 ___
 
@@ -581,7 +632,7 @@ The currently used trust token, or undefined if none is set.
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:148](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L148)
+[lib/resources/resource-manager.ts:146](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L146)
 
 • `set` **trustToken**(`trustToken`): `void`
 
@@ -599,7 +650,7 @@ Sets the trust token and syncs the resource file.
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:159](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L159)
+[lib/resources/resource-manager.ts:157](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L157)
 
 ___
 
@@ -615,7 +666,7 @@ The iCloud username
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:167](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L167)
+[lib/resources/resource-manager.ts:165](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L165)
 
 ## Methods
 
@@ -631,7 +682,7 @@ Reads the resource file from disk and parses it
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L43)
+[lib/resources/resource-manager.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L43)
 
 ___
 
@@ -647,4 +698,4 @@ Writes the resources to the resource file
 
 #### Defined in
 
-[lib/resources/resource-manager.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/resource-manager.ts#L61)
+[lib/resources/resource-manager.ts:61](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/resource-manager.ts#L61)

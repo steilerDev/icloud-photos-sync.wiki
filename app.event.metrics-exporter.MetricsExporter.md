@@ -28,7 +28,7 @@ Creates the exporter and checks for the file
 
 #### Defined in
 
-[app/event/metrics-exporter.ts:299](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/metrics-exporter.ts#L299)
+[app/event/metrics-exporter.ts:300](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/metrics-exporter.ts#L300)
 
 ## Properties
 
@@ -40,7 +40,7 @@ The opened file descriptor of the metrics file
 
 #### Defined in
 
-[app/event/metrics-exporter.ts:293](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/metrics-exporter.ts#L293)
+[app/event/metrics-exporter.ts:294](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/metrics-exporter.ts#L294)
 
 ## Methods
 
@@ -62,4 +62,4 @@ Appends the data point to the metrics output file
 
 #### Defined in
 
-[app/event/metrics-exporter.ts:504](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/metrics-exporter.ts#L504)
+[app/event/metrics-exporter.ts:509](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/metrics-exporter.ts#L509)

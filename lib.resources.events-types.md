@@ -28,4 +28,4 @@ Possible events emitted by the event bus
 
 #### Defined in
 
-[lib/resources/events-types.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L4)
+[lib/resources/events-types.ts:4](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L4)

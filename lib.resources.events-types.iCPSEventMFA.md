@@ -24,7 +24,7 @@ Emitted when the MFA server has experienced an error - provides an iCPSError as 
 
 #### Defined in
 
-[lib/resources/events-types.ts:81](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L81)
+[lib/resources/events-types.ts:85](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L85)
 
 ___
 
@@ -36,7 +36,7 @@ Emitted when the MFA server has not received a valid MFA code within the timeout
 
 #### Defined in
 
-[lib/resources/events-types.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L77)
+[lib/resources/events-types.ts:81](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L81)
 
 ___
 
@@ -48,7 +48,7 @@ Emitted when the MFA server has received a valid MFA code - provides the method 
 
 #### Defined in
 
-[lib/resources/events-types.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L69)
+[lib/resources/events-types.ts:73](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L73)
 
 ___
 
@@ -60,7 +60,7 @@ Emitted when the MFA server has received a request to resend the MFA code - prov
 
 #### Defined in
 
-[lib/resources/events-types.ts:73](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L73)
+[lib/resources/events-types.ts:77](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L77)
 
 ___
 
@@ -72,4 +72,4 @@ Emitted when the MFA server has started - provides the port as argument
 
 #### Defined in
 
-[lib/resources/events-types.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L65)
+[lib/resources/events-types.ts:69](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L69)

@@ -28,7 +28,7 @@ Endpoint URI of MFA Server, all expect POST requests
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L17)
+[lib/icloud/mfa/mfa-server.ts:17](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L17)
 
 ___
 
@@ -40,4 +40,4 @@ The MFA timeout value in milliseconds
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L12)
+[lib/icloud/mfa/mfa-server.ts:12](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L12)

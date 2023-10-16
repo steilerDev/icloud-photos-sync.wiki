@@ -26,7 +26,7 @@ This class handles the input/output to a log file
 
 #### Defined in
 
-[app/event/log.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/log.ts#L26)
+[app/event/log.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/log.ts#L26)
 
 ## Properties
 
@@ -38,7 +38,7 @@ The opened file descriptor of the log file
 
 #### Defined in
 
-[app/event/log.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/log.ts#L24)
+[app/event/log.ts:24](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/log.ts#L24)
 
 ## Methods
 
@@ -62,4 +62,4 @@ Logs a message to the log file
 
 #### Defined in
 
-[app/event/log.ts:89](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/event/log.ts#L89)
+[app/event/log.ts:89](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/event/log.ts#L89)

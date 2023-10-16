@@ -44,7 +44,7 @@ Creates a new iCloud Photos Class
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L38)
+[lib/icloud/icloud-photos/icloud-photos.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L38)
 
 ## Properties
 
@@ -56,7 +56,7 @@ A promise that will resolve, once the object is ready or reject, in case there i
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L33)
+[lib/icloud/icloud-photos/icloud-photos.ts:33](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L33)
 
 ## Methods
 
@@ -84,7 +84,7 @@ Since the shared library currently does not support it's own directory tree / We
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:275](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L275)
+[lib/icloud/icloud-photos/icloud-photos.ts:275](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L275)
 
 ___
 
@@ -111,7 +111,7 @@ An array of Promises, that will resolve to arrays of picture records and the amo
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:382](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L382)
+[lib/icloud/icloud-photos/icloud-photos.ts:382](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L382)
 
 ___
 
@@ -139,7 +139,7 @@ If non-completed indexing state is found
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:108](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L108)
+[lib/icloud/icloud-photos/icloud-photos.ts:108](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L108)
 
 ___
 
@@ -158,7 +158,7 @@ Will emit READY, or ERROR
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:88](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L88)
+[lib/icloud/icloud-photos/icloud-photos.ts:88](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L88)
 
 ___
 
@@ -190,7 +190,7 @@ An iCPSError, in case the records could not be deleted
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:579](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L579)
+[lib/icloud/icloud-photos/icloud-photos.ts:579](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L579)
 
 ___
 
@@ -218,7 +218,7 @@ An error, in case the asset could not be downloaded
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:566](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L566)
+[lib/icloud/icloud-photos/icloud-photos.ts:566](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L566)
 
 ___
 
@@ -244,7 +244,7 @@ An iCPSError if fetching fails
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:238](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L238)
+[lib/icloud/icloud-photos/icloud-photos.ts:238](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L238)
 
 ___
 
@@ -273,7 +273,7 @@ An iCPSError, in case the records could not be fetched
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:491](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L491)
+[lib/icloud/icloud-photos/icloud-photos.ts:491](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L491)
 
 ___
 
@@ -298,7 +298,7 @@ A tuple containing the plain records as returned by the backend and the expected
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:467](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L467)
+[lib/icloud/icloud-photos/icloud-photos.ts:467](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L467)
 
 ___
 
@@ -326,7 +326,7 @@ Since the shared library currently does not support it's own directory tree / We
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:317](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L317)
+[lib/icloud/icloud-photos/icloud-photos.ts:317](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L317)
 
 ___
 
@@ -352,7 +352,7 @@ An iCPSError, in case the provided record should be ignored
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:290](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L290)
+[lib/icloud/icloud-photos/icloud-photos.ts:290](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L290)
 
 ___
 
@@ -379,7 +379,7 @@ An iCPSError, in case the provided record should be ignored
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:430](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L430)
+[lib/icloud/icloud-photos/icloud-photos.ts:430](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L430)
 
 ___
 
@@ -409,7 +409,7 @@ An iCPSError in case the count cannot be obtained
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:358](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L358)
+[lib/icloud/icloud-photos/icloud-photos.ts:358](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L358)
 
 ___
 
@@ -425,7 +425,7 @@ ___
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L50)
+[lib/icloud/icloud-photos/icloud-photos.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L50)
 
 ___
 
@@ -452,7 +452,7 @@ An array of records that have been altered
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L198)
+[lib/icloud/icloud-photos/icloud-photos.ts:198](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L198)
 
 ___
 
@@ -484,7 +484,7 @@ An iCPSError if the query fails
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:153](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L153)
+[lib/icloud/icloud-photos/icloud-photos.ts:153](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L153)
 
 ___
 
@@ -505,4 +505,4 @@ A promise, that will resolve once the service is available or reject in case of 
 
 #### Defined in
 
-[lib/icloud/icloud-photos/icloud-photos.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L65)
+[lib/icloud/icloud-photos/icloud-photos.ts:65](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud-photos/icloud-photos.ts#L65)

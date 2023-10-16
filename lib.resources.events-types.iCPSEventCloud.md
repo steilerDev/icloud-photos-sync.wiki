@@ -13,6 +13,7 @@ Possible iCloud events
 - [AUTHENTICATION\_STARTED](../wiki/lib.resources.events-types.iCPSEventCloud#authentication_started)
 - [ERROR](../wiki/lib.resources.events-types.iCPSEventCloud#error)
 - [MFA\_REQUIRED](../wiki/lib.resources.events-types.iCPSEventCloud#mfa_required)
+- [PCS\_REQUIRED](../wiki/lib.resources.events-types.iCPSEventCloud#pcs_required)
 - [SESSION\_EXPIRED](../wiki/lib.resources.events-types.iCPSEventCloud#session_expired)
 - [TRUSTED](../wiki/lib.resources.events-types.iCPSEventCloud#trusted)
 
@@ -26,7 +27,7 @@ Emitted when the iCloud account information have been retrieved
 
 #### Defined in
 
-[lib/resources/events-types.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L47)
+[lib/resources/events-types.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L51)
 
 ___
 
@@ -38,7 +39,7 @@ Emitted when the iCloud authentication process has completed after the MFA code 
 
 #### Defined in
 
-[lib/resources/events-types.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L39)
+[lib/resources/events-types.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L39)
 
 ___
 
@@ -50,7 +51,7 @@ Emitted when the iCloud authentication process has started
 
 #### Defined in
 
-[lib/resources/events-types.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L31)
+[lib/resources/events-types.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L31)
 
 ___
 
@@ -62,7 +63,7 @@ Emitted when the iCloud connection has experienced an error - provides an iCPSEr
 
 #### Defined in
 
-[lib/resources/events-types.ts:55](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L55)
+[lib/resources/events-types.ts:59](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L59)
 
 ___
 
@@ -74,7 +75,19 @@ Emitted when the iCloud authentication process requires MFA input
 
 #### Defined in
 
-[lib/resources/events-types.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L35)
+[lib/resources/events-types.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L35)
+
+___
+
+### PCS\_REQUIRED
+
+• **PCS\_REQUIRED** = ``"icloud-pcs_req"``
+
+Emitted when ADP is enabled and PCS Cookies are required
+
+#### Defined in
+
+[lib/resources/events-types.ts:47](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L47)
 
 ___
 
@@ -86,7 +99,7 @@ Emitted if the session token expired
 
 #### Defined in
 
-[lib/resources/events-types.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L51)
+[lib/resources/events-types.ts:55](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L55)
 
 ___
 
@@ -98,4 +111,4 @@ Emitted when the iCloud authentication trusted this device and stored the trust 
 
 #### Defined in
 
-[lib/resources/events-types.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L43)
+[lib/resources/events-types.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L43)

@@ -17,9 +17,12 @@ This class holds the iCloud connection
 
 ### Methods
 
+- [acquirePCSCookies](../wiki/lib.icloud.icloud.iCloud#acquirepcscookies)
 - [authenticate](../wiki/lib.icloud.icloud.iCloud#authenticate)
+- [getLegacyLogin](../wiki/lib.icloud.icloud.iCloud#getlegacylogin)
 - [getPhotosReady](../wiki/lib.icloud.icloud.iCloud#getphotosready)
 - [getReady](../wiki/lib.icloud.icloud.iCloud#getready)
+- [getSRPLogin](../wiki/lib.icloud.icloud.iCloud#getsrplogin)
 - [getTokens](../wiki/lib.icloud.icloud.iCloud#gettokens)
 - [resendMFA](../wiki/lib.icloud.icloud.iCloud#resendmfa)
 - [setupAccount](../wiki/lib.icloud.icloud.iCloud#setupaccount)
@@ -36,7 +39,7 @@ Creates a new iCloud Object
 
 #### Defined in
 
-[lib/icloud/icloud.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L31)
+[lib/icloud/icloud.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L32)
 
 ## Properties
 
@@ -48,7 +51,7 @@ Server object to input MFA code
 
 #### Defined in
 
-[lib/icloud/icloud.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L20)
+[lib/icloud/icloud.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L21)
 
 ___
 
@@ -60,9 +63,27 @@ Access to the iCloud Photos service
 
 #### Defined in
 
-[lib/icloud/icloud.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L25)
+[lib/icloud/icloud.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L26)
 
 ## Methods
+
+### acquirePCSCookies
+
+▸ **acquirePCSCookies**(): `Promise`<`void`\>
+
+Acquires PCS cookies for ADP accounts
+ iCPSEventCloud.ACCOUNT_READY - When account is ready to be used
+ iCPSEventCloud.ERROR - When an error occurs - provides iCPSError as argument
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[lib/icloud/icloud.ts:360](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L360)
+
+___
 
 ### authenticate
 
@@ -80,7 +101,25 @@ Initiates authentication flow. Tries to directly login using trustToken, otherwi
 
 #### Defined in
 
-[lib/icloud/icloud.ts:90](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L90)
+[lib/icloud/icloud.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L94)
+
+___
+
+### getLegacyLogin
+
+▸ **getLegacyLogin**(): [url: string, payload: any]
+
+Generates the legacy plain-text login payload and url
+
+#### Returns
+
+[url: string, payload: any]
+
+A tuple containing the url and payload required for the legacy login method
+
+#### Defined in
+
+[lib/icloud/icloud.ts:169](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L169)
 
 ___
 
@@ -97,7 +136,7 @@ Creating iCloud Photos sub-class and linking it
 
 #### Defined in
 
-[lib/icloud/icloud.ts:291](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L291)
+[lib/icloud/icloud.ts:385](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L385)
 
 ___
 
@@ -113,7 +152,31 @@ A promise that will resolve to true, if the connection was established successfu
 
 #### Defined in
 
-[lib/icloud/icloud.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L68)
+[lib/icloud/icloud.ts:72](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L72)
+
+___
+
+### getSRPLogin
+
+▸ **getSRPLogin**(`authenticator?`): `Promise`<[url: string, payload: any]\>
+
+Generates the SRP login payload and url from the iCloud server challenge
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `authenticator` | [`iCloudCrypto`](../wiki/lib.icloud.icloud.crypto.iCloudCrypto) | The authenticator crypto instance for generating the SRP proof - parameterized for testing purposes, will be initiated by default |
+
+#### Returns
+
+`Promise`<[url: string, payload: any]\>
+
+A tuple containing the url and payload required for the SRP login method
+
+#### Defined in
+
+[lib/icloud/icloud.ts:188](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L188)
 
 ___
 
@@ -131,7 +194,7 @@ Acquires sessionToken and two factor trust token after successful authentication
 
 #### Defined in
 
-[lib/icloud/icloud.ts:234](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L234)
+[lib/icloud/icloud.ts:299](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L299)
 
 ___
 
@@ -156,7 +219,7 @@ A promise that resolves once all activity has been completed
 
 #### Defined in
 
-[lib/icloud/icloud.ts:173](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L173)
+[lib/icloud/icloud.ts:228](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L228)
 
 ___
 
@@ -167,6 +230,7 @@ ___
 Acquiring necessary cookies from trust and auth token for further processing. Also gets the user specific domain to interact with the Photos backend
  iCPSEventCloud.ACCOUNT_READY - When account is ready to be used
  iCPSEventCloud.SESSION_EXPIRED - When the session token has expired
+ iCPSEventCloud.PCS_REQUIRED - When the account is setup using ADP and PCS cookies are required
  iCPSEventCloud.ERROR - When an error occurs - provides iCPSError as argument
 
 #### Returns
@@ -175,7 +239,7 @@ Acquiring necessary cookies from trust and auth token for further processing. Al
 
 #### Defined in
 
-[lib/icloud/icloud.ts:260](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L260)
+[lib/icloud/icloud.ts:326](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L326)
 
 ___
 
@@ -198,4 +262,4 @@ Enters and validates the MFA code in order to acquire necessary account tokens
 
 #### Defined in
 
-[lib/icloud/icloud.ts:208](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/icloud.ts#L208)
+[lib/icloud/icloud.ts:263](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/icloud.ts#L263)

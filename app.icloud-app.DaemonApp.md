@@ -45,7 +45,7 @@ Holds the cron job
 
 #### Defined in
 
-[app/icloud-app.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L37)
+[app/icloud-app.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L31)
 
 ## Methods
 
@@ -67,7 +67,7 @@ Perform a scheduled sync
 
 #### Defined in
 
-[app/icloud-app.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L54)
+[app/icloud-app.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L48)
 
 ___
 
@@ -89,4 +89,4 @@ Once the job has been scheduled
 
 #### Defined in
 
-[app/icloud-app.ts:43](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/icloud-app.ts#L43)
+[app/icloud-app.ts:37](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/icloud-app.ts#L37)

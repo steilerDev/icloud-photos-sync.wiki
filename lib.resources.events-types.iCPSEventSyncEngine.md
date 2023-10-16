@@ -33,7 +33,7 @@ Emitted when the diff process has started
 
 #### Defined in
 
-[lib/resources/events-types.ts:189](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L189)
+[lib/resources/events-types.ts:191](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L191)
 
 ___
 
@@ -45,7 +45,7 @@ Emitted when the diff process has completed
 
 #### Defined in
 
-[lib/resources/events-types.ts:193](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L193)
+[lib/resources/events-types.ts:195](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L195)
 
 ___
 
@@ -57,7 +57,7 @@ Emitted when the sync process has completed
 
 #### Defined in
 
-[lib/resources/events-types.ts:225](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L225)
+[lib/resources/events-types.ts:227](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L227)
 
 ___
 
@@ -69,7 +69,7 @@ Emitted when the fetch and load process has started
 
 #### Defined in
 
-[lib/resources/events-types.ts:181](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L181)
+[lib/resources/events-types.ts:183](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L183)
 
 ___
 
@@ -81,7 +81,7 @@ Emitted when the fetch and load process has completed - provides the number of r
 
 #### Defined in
 
-[lib/resources/events-types.ts:185](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L185)
+[lib/resources/events-types.ts:187](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L187)
 
 ___
 
@@ -93,7 +93,7 @@ Emitted when the sync process has experienced an error and will retry - provides
 
 #### Defined in
 
-[lib/resources/events-types.ts:229](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L229)
+[lib/resources/events-types.ts:231](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L231)
 
 ___
 
@@ -105,7 +105,7 @@ Emitted when the sync process has started
 
 #### Defined in
 
-[lib/resources/events-types.ts:177](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L177)
+[lib/resources/events-types.ts:179](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L179)
 
 ___
 
@@ -117,7 +117,7 @@ Emitted when the write process has started
 
 #### Defined in
 
-[lib/resources/events-types.ts:197](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L197)
+[lib/resources/events-types.ts:199](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L199)
 
 ___
 
@@ -129,7 +129,7 @@ Emitted when the write process has started writing albums - provides the number 
 
 #### Defined in
 
-[lib/resources/events-types.ts:213](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L213)
+[lib/resources/events-types.ts:215](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L215)
 
 ___
 
@@ -141,7 +141,7 @@ Emitted when the write process has completed writing all albums
 
 #### Defined in
 
-[lib/resources/events-types.ts:217](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L217)
+[lib/resources/events-types.ts:219](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L219)
 
 ___
 
@@ -153,7 +153,7 @@ Emitted when the write process has started writing assets - provides the number 
 
 #### Defined in
 
-[lib/resources/events-types.ts:201](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L201)
+[lib/resources/events-types.ts:203](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L203)
 
 ___
 
@@ -165,7 +165,7 @@ Emitted when the write process has completed writing all assets
 
 #### Defined in
 
-[lib/resources/events-types.ts:209](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L209)
+[lib/resources/events-types.ts:211](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L211)
 
 ___
 
@@ -177,7 +177,7 @@ Emitted when the write process has completed writing an asset - provides the ass
 
 #### Defined in
 
-[lib/resources/events-types.ts:205](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L205)
+[lib/resources/events-types.ts:207](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L207)
 
 ___
 
@@ -189,4 +189,4 @@ Emitted when the write process has completed
 
 #### Defined in
 
-[lib/resources/events-types.ts:221](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L221)
+[lib/resources/events-types.ts:223](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L223)

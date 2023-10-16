@@ -55,7 +55,7 @@ Error.constructor
 
 #### Defined in
 
-[app/error/error.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L41)
+[app/error/error.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L41)
 
 ## Properties
 
@@ -67,7 +67,7 @@ If this error was reported, it will receive a UUID for future reference
 
 #### Defined in
 
-[app/error/error.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L35)
+[app/error/error.ts:35](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L35)
 
 ___
 
@@ -83,7 +83,7 @@ Error.cause
 
 #### Defined in
 
-[app/error/error.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L20)
+[app/error/error.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L20)
 
 ___
 
@@ -95,7 +95,7 @@ The error code of this error
 
 #### Defined in
 
-[app/error/error.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L15)
+[app/error/error.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L15)
 
 ___
 
@@ -107,7 +107,7 @@ Additional 'free form' context - to be uploaded to error reporting solution
 
 #### Defined in
 
-[app/error/error.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L25)
+[app/error/error.ts:25](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L25)
 
 ___
 
@@ -123,7 +123,7 @@ Error.message
 
 #### Defined in
 
-[app/error/error.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L10)
+[app/error/error.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L10)
 
 ___
 
@@ -135,7 +135,7 @@ Additional message, to be presented to the user
 
 #### Defined in
 
-[app/error/error.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L30)
+[app/error/error.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L30)
 
 ## Methods
 
@@ -159,7 +159,7 @@ This object for chaining convenience
 
 #### Defined in
 
-[app/error/error.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L57)
+[app/error/error.ts:57](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L57)
 
 ___
 
@@ -184,13 +184,13 @@ This object for chaining convenience
 
 #### Defined in
 
-[app/error/error.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L76)
+[app/error/error.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L76)
 
 ___
 
 ### addMessage
 
-▸ **addMessage**(`msg`): [`iCPSError`](../wiki/app.error.error.iCPSError)
+▸ **addMessage**(`...msg`): [`iCPSError`](../wiki/app.error.error.iCPSError)
 
 Adds an additional message to this error's message to provide the user with more information
 
@@ -198,7 +198,7 @@ Adds an additional message to this error's message to provide the user with more
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `msg` | `string` | The message to be added |
+| `...msg` | `string`[] | The message to be added |
 
 #### Returns
 
@@ -208,7 +208,7 @@ This object for chaining convenience
 
 #### Defined in
 
-[app/error/error.ts:86](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L86)
+[app/error/error.ts:86](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L86)
 
 ___
 
@@ -224,7 +224,7 @@ A description for this error, containing its cause chain's description
 
 #### Defined in
 
-[app/error/error.ts:95](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L95)
+[app/error/error.ts:95](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L95)
 
 ___
 
@@ -248,7 +248,7 @@ The stack of thrown errors, where 'last()' is the root cause
 
 #### Defined in
 
-[app/error/error.ts:133](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L133)
+[app/error/error.ts:133](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L133)
 
 ___
 
@@ -272,7 +272,7 @@ the error code for the first thrown error
 
 #### Defined in
 
-[app/error/error.ts:123](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L123)
+[app/error/error.ts:123](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L123)
 
 ___
 
@@ -296,4 +296,4 @@ The error (if it already is an iCPSError), or a new iCPSError that attached the 
 
 #### Defined in
 
-[app/error/error.ts:163](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/error.ts#L163)
+[app/error/error.ts:163](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/error.ts#L163)

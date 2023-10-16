@@ -36,7 +36,7 @@ Creates the server object
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L45)
+[lib/icloud/mfa/mfa-server.ts:45](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L45)
 
 ## Properties
 
@@ -48,7 +48,7 @@ Holds the MFA method used for this server
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L34)
+[lib/icloud/mfa/mfa-server.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L34)
 
 ___
 
@@ -60,7 +60,7 @@ Timer object to track timeout of MFA request
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L39)
+[lib/icloud/mfa/mfa-server.ts:39](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L39)
 
 ___
 
@@ -72,7 +72,7 @@ The server object
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L29)
+[lib/icloud/mfa/mfa-server.ts:29](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L29)
 
 ## Methods
 
@@ -95,7 +95,7 @@ This function will handle requests send to the MFA code input endpoint
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:127](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L127)
+[lib/icloud/mfa/mfa-server.ts:135](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L135)
 
 ___
 
@@ -118,7 +118,7 @@ This function will handle the request send to the MFA code resend endpoint
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:150](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L150)
+[lib/icloud/mfa/mfa-server.ts:158](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L158)
 
 ___
 
@@ -141,7 +141,7 @@ Handles incoming http requests
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:94](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L94)
+[lib/icloud/mfa/mfa-server.ts:102](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L102)
 
 ___
 
@@ -165,7 +165,7 @@ This function will send a response, based on its input variables
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:179](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L179)
+[lib/icloud/mfa/mfa-server.ts:187](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L187)
 
 ___
 
@@ -184,7 +184,7 @@ Starts the server and listens for incoming requests to perform MFA actions
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:68](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L68)
+[lib/icloud/mfa/mfa-server.ts:76](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L76)
 
 ___
 
@@ -200,4 +200,4 @@ Stops the server and clears any outstanding timeout
 
 #### Defined in
 
-[lib/icloud/mfa/mfa-server.ts:187](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/icloud/mfa/mfa-server.ts#L187)
+[lib/icloud/mfa/mfa-server.ts:195](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/icloud/mfa/mfa-server.ts#L195)

@@ -22,7 +22,7 @@ Should be used to log/print fatal errors
 
 #### Defined in
 
-[lib/resources/events-types.ts:167](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L167)
+[lib/resources/events-types.ts:169](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L169)
 
 ___
 
@@ -35,4 +35,4 @@ Should only be handled by the error handler
 
 #### Defined in
 
-[lib/resources/events-types.ts:162](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L162)
+[lib/resources/events-types.ts:164](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L164)

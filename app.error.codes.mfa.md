@@ -6,7 +6,9 @@
 
 - [ADDR\_IN\_USE\_ERR](../wiki/app.error.codes.mfa#addr_in_use_err)
 - [CODE\_FORMAT](../wiki/app.error.codes.mfa#code_format)
+- [CODE\_REJECTED](../wiki/app.error.codes.mfa#code_rejected)
 - [FAIL\_ON\_MFA](../wiki/app.error.codes.mfa#fail_on_mfa)
+- [INSUFFICIENT\_PRIVILEGES](../wiki/app.error.codes.mfa#insufficient_privileges)
 - [METHOD\_NOT\_FOUND](../wiki/app.error.codes.mfa#method_not_found)
 - [RESEND\_FAILED](../wiki/app.error.codes.mfa#resend_failed)
 - [RESEND\_METHOD\_FORMAT](../wiki/app.error.codes.mfa#resend_method_format)
@@ -24,7 +26,7 @@
 
 #### Defined in
 
-[app/error/codes/mfa.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L22)
+[app/error/codes/mfa.ts:22](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L22)
 
 ___
 
@@ -34,7 +36,17 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L34)
+[app/error/codes/mfa.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L42)
+
+___
+
+### CODE\_REJECTED
+
+• `Const` **CODE\_REJECTED**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
+
+#### Defined in
+
+[app/error/codes/mfa.ts:34](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L34)
 
 ___
 
@@ -44,7 +56,17 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L6)
+[app/error/codes/mfa.ts:6](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L6)
+
+___
+
+### INSUFFICIENT\_PRIVILEGES
+
+• `Const` **INSUFFICIENT\_PRIVILEGES**: [`ErrorStruct`](../wiki/app.error.error-codes#errorstruct)
+
+#### Defined in
+
+[app/error/codes/mfa.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L26)
 
 ___
 
@@ -54,7 +76,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L46)
+[app/error/codes/mfa.ts:54](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L54)
 
 ___
 
@@ -64,7 +86,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L30)
+[app/error/codes/mfa.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L38)
 
 ___
 
@@ -74,7 +96,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:38](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L38)
+[app/error/codes/mfa.ts:46](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L46)
 
 ___
 
@@ -84,7 +106,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:42](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L42)
+[app/error/codes/mfa.ts:50](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L50)
 
 ___
 
@@ -94,7 +116,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L14)
+[app/error/codes/mfa.ts:14](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L14)
 
 ___
 
@@ -104,7 +126,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L18)
+[app/error/codes/mfa.ts:18](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L18)
 
 ___
 
@@ -114,7 +136,7 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L10)
+[app/error/codes/mfa.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L10)
 
 ___
 
@@ -124,4 +146,4 @@ ___
 
 #### Defined in
 
-[app/error/codes/mfa.ts:26](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/error/codes/mfa.ts#L26)
+[app/error/codes/mfa.ts:30](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/error/codes/mfa.ts#L30)

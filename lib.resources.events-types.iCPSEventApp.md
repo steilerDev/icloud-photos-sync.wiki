@@ -24,7 +24,7 @@ Emitted when the app has scheduled the next execution, but has not have previous
 
 #### Defined in
 
-[lib/resources/events-types.ts:261](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L261)
+[lib/resources/events-types.ts:263](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L263)
 
 ___
 
@@ -36,7 +36,7 @@ Emitted when the app has successfully completed an execution - provides a date o
 
 #### Defined in
 
-[lib/resources/events-types.ts:269](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L269)
+[lib/resources/events-types.ts:271](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L271)
 
 ___
 
@@ -48,7 +48,7 @@ Emitted when the app has experienced an error and will retry - provides a date o
 
 #### Defined in
 
-[lib/resources/events-types.ts:273](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L273)
+[lib/resources/events-types.ts:275](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L275)
 
 ___
 
@@ -60,7 +60,7 @@ Emitted when the app has started the next execution
 
 #### Defined in
 
-[lib/resources/events-types.ts:265](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L265)
+[lib/resources/events-types.ts:267](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L267)
 
 ___
 
@@ -72,4 +72,4 @@ Emitted when the app should display the latest acquired token - provides the tok
 
 #### Defined in
 
-[lib/resources/events-types.ts:277](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/events-types.ts#L277)
+[lib/resources/events-types.ts:279](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/events-types.ts#L279)

@@ -31,6 +31,7 @@ Typed available app options
 | `exportMetrics` | `boolean` |
 | `failOnMfa` | `boolean` |
 | `force` | `boolean` |
+| `legacyLogin` | `boolean` |
 | `logLevel` | [`LogLevel`](../wiki/app.event.log.LogLevel) |
 | `logToCli` | `boolean` |
 | `maxRetries` | `number` |
@@ -38,6 +39,7 @@ Typed available app options
 | `password` | `string` |
 | `port` | `number` |
 | `refreshToken` | `boolean` |
+| `region` | [`Region`](../wiki/lib.resources.main.Resources.Types.Region) |
 | `remoteDelete` | `boolean` |
 | `schedule` | `string` |
 | `silent` | `boolean` |
@@ -47,7 +49,7 @@ Typed available app options
 
 #### Defined in
 
-[app/factory.ts:87](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/factory.ts#L87)
+[app/factory.ts:109](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/factory.ts#L109)
 
 ## Functions
 
@@ -71,7 +73,7 @@ This function will parse the provided string array and environment variables and
 
 #### Defined in
 
-[app/factory.ts:233](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/factory.ts#L233)
+[app/factory.ts:270](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/factory.ts#L270)
 
 ___
 
@@ -95,4 +97,4 @@ The commander command object, awaiting .parse() to be called
 
 #### Defined in
 
-[app/factory.ts:116](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/app/factory.ts#L116)
+[app/factory.ts:141](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/app/factory.ts#L141)

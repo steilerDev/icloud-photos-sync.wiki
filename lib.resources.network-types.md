@@ -4,10 +4,13 @@
 
 ### Type Aliases
 
+- [PCSResponse](../wiki/lib.resources.network-types#pcsresponse)
 - [PhotosSetupResponse](../wiki/lib.resources.network-types#photossetupresponse)
 - [ResendMFADeviceResponse](../wiki/lib.resources.network-types#resendmfadeviceresponse)
 - [ResendMFAPhoneResponse](../wiki/lib.resources.network-types#resendmfaphoneresponse)
+- [SRPProtocol](../wiki/lib.resources.network-types#srpprotocol)
 - [SetupResponse](../wiki/lib.resources.network-types#setupresponse)
+- [SigninInitResponse](../wiki/lib.resources.network-types#signininitresponse)
 - [SigninResponse](../wiki/lib.resources.network-types#signinresponse)
 - [TrustResponse](../wiki/lib.resources.network-types#trustresponse)
 
@@ -21,6 +24,31 @@
 - [USER\_AGENT](../wiki/lib.resources.network-types#user_agent)
 
 ## Type Aliases
+
+### PCSResponse
+
+Ƭ **PCSResponse**: `Object`
+
+The expected response when trying to acquire PCS cookies
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `data` | { `deviceConsentForPCSExpiry`: `number` ; `isDeviceConsentedForPCS`: ``true`` ; `isWebAccessAllowed`: ``true`` ; `message`: ``"Cookies attached."`` \| ``"Cookies already present."`` ; `status`: ``"success"``  } |
+| `data.deviceConsentForPCSExpiry` | `number` |
+| `data.isDeviceConsentedForPCS` | ``true`` |
+| `data.isWebAccessAllowed` | ``true`` |
+| `data.message` | ``"Cookies attached."`` \| ``"Cookies already present."`` |
+| `data.status` | ``"success"`` |
+| `headers` | { `set-cookie`: `string`[]  } |
+| `headers.set-cookie` | `string`[] |
+
+#### Defined in
+
+[lib/resources/network-types.ts:338](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L338)
+
+___
 
 ### PhotosSetupResponse
 
@@ -39,7 +67,7 @@ The expected response format for the photos setup request
 
 #### Defined in
 
-[lib/resources/network-types.ts:279](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L279)
+[lib/resources/network-types.ts:373](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L373)
 
 ___
 
@@ -51,7 +79,7 @@ The expected response format for the MFA resend request on a trusted device
 
 **`See`**
 
-[DEVICE_RESEND](../wiki/lib.resources.network-types#device_resend)
+[ENDPOINTS.AUTH.PATH.MFA.DEVICE_RESEND](../wiki/lib.resources.network-types#device_resend)
 
 #### Type declaration
 
@@ -64,7 +92,7 @@ The expected response format for the MFA resend request on a trusted device
 
 #### Defined in
 
-[lib/resources/network-types.ts:138](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L138)
+[lib/resources/network-types.ts:193](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L193)
 
 ___
 
@@ -76,7 +104,7 @@ The expected response format for the MFA resend request on a trusted phone numbe
 
 **`See`**
 
-[PHONE_RESEND](../wiki/lib.resources.network-types#phone_resend)
+[ENDPOINTS.AUTH.PATH.MFA.PHONE_RESEND](../wiki/lib.resources.network-types#phone_resend)
 
 #### Type declaration
 
@@ -86,7 +114,19 @@ The expected response format for the MFA resend request on a trusted phone numbe
 
 #### Defined in
 
-[lib/resources/network-types.ts:160](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L160)
+[lib/resources/network-types.ts:215](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L215)
+
+___
+
+### SRPProtocol
+
+Ƭ **SRPProtocol**: ``"s2k"`` \| ``"s2k_fo"``
+
+Currently supported SRP password hashing protocols
+
+#### Defined in
+
+[lib/resources/network-types.ts:148](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L148)
 
 ___
 
@@ -98,17 +138,18 @@ The expected response format for the account setup request
 
 **`See`**
 
-[ACCOUNT](../wiki/lib.resources.network-types#account)
+ENDPOINTS.SETUP.PATH.ACCOUNT
 
 #### Type declaration
 
 | Name | Type |
 | :------ | :------ |
-| `data` | { `dsInfo`: { `isWebAccessAllowed`: ``true``  } ; `webservices`: { `ckdatabasews`: { `status`: ``"active"`` ; `url`: `string`  }  }  } |
+| `data` | { `dsInfo`: { `isWebAccessAllowed`: ``true``  } ; `webservices`: { `ckdatabasews`: { `pcsRequired?`: `boolean` ; `status`: ``"active"`` ; `url`: `string`  }  }  } |
 | `data.dsInfo` | { `isWebAccessAllowed`: ``true``  } |
 | `data.dsInfo.isWebAccessAllowed` | ``true`` |
-| `data.webservices` | { `ckdatabasews`: { `status`: ``"active"`` ; `url`: `string`  }  } |
-| `data.webservices.ckdatabasews` | { `status`: ``"active"`` ; `url`: `string`  } |
+| `data.webservices` | { `ckdatabasews`: { `pcsRequired?`: `boolean` ; `status`: ``"active"`` ; `url`: `string`  }  } |
+| `data.webservices.ckdatabasews` | { `pcsRequired?`: `boolean` ; `status`: ``"active"`` ; `url`: `string`  } |
+| `data.webservices.ckdatabasews.pcsRequired?` | `boolean` |
 | `data.webservices.ckdatabasews.status` | ``"active"`` |
 | `data.webservices.ckdatabasews.url` | `string` |
 | `headers` | { `set-cookie`: `string`[]  } |
@@ -116,7 +157,36 @@ The expected response format for the account setup request
 
 #### Defined in
 
-[lib/resources/network-types.ts:240](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L240)
+[lib/resources/network-types.ts:295](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L295)
+
+___
+
+### SigninInitResponse
+
+Ƭ **SigninInitResponse**: `Object`
+
+The expected response format for the signin init request
+
+**`See`**
+
+[ENDPOINTS.AUTH.PATH.SIGNIN.INIT](../wiki/lib.resources.network-types#init)
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `data` | { `b`: `string` ; `c`: `string` ; `iteration`: `number` ; `protocol`: [`SRPProtocol`](../wiki/lib.resources.network-types#srpprotocol) ; `salt`: `string`  } |
+| `data.b` | `string` |
+| `data.c` | `string` |
+| `data.iteration` | `number` |
+| `data.protocol` | [`SRPProtocol`](../wiki/lib.resources.network-types#srpprotocol) |
+| `data.salt` | `string` |
+| `headers` | { `scnt`: `string`  } |
+| `headers.scnt` | `string` |
+
+#### Defined in
+
+[lib/resources/network-types.ts:154](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L154)
 
 ___
 
@@ -128,7 +198,8 @@ The expected response format for the signin request
 
 **`See`**
 
-[SIGNIN](../wiki/lib.resources.network-types#signin)
+ - [ENDPOINTS.AUTH.PATH.SIGNIN.LEGACY](../wiki/lib.resources.network-types#legacy)
+ - [ENDPOINTS.AUTH.PATH.SIGNIN.COMPLETE](../wiki/lib.resources.network-types#complete)
 
 #### Type declaration
 
@@ -143,7 +214,7 @@ The expected response format for the signin request
 
 #### Defined in
 
-[lib/resources/network-types.ts:108](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L108)
+[lib/resources/network-types.ts:119](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L119)
 
 ___
 
@@ -155,7 +226,7 @@ The expected response format for the device trust request
 
 **`See`**
 
-[TRUST](../wiki/lib.resources.network-types#trust)
+[ENDPOINTS.AUTH.PATH.TRUST](../wiki/lib.resources.network-types#trust)
 
 #### Type declaration
 
@@ -167,7 +238,7 @@ The expected response format for the device trust request
 
 #### Defined in
 
-[lib/resources/network-types.ts:221](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L221)
+[lib/resources/network-types.ts:276](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L276)
 
 ## Variables
 
@@ -179,7 +250,7 @@ Hard coded client id, extracted from previous requests
 
 #### Defined in
 
-[lib/resources/network-types.ts:10](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L10)
+[lib/resources/network-types.ts:11](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L11)
 
 ___
 
@@ -191,7 +262,7 @@ Client information shared with the iCloud backend based on the user agent
 
 #### Defined in
 
-[lib/resources/network-types.ts:20](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L20)
+[lib/resources/network-types.ts:21](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L21)
 
 ___
 
@@ -206,11 +277,13 @@ Keys for dynamic cookie values
 | Name | Type |
 | :------ | :------ |
 | `AASP` | `string` |
+| `PCS_PHOTOS` | `string` |
+| `PCS_SHARING` | `string` |
 | `X_APPLE` | `string` |
 
 #### Defined in
 
-[lib/resources/network-types.ts:40](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L40)
+[lib/resources/network-types.ts:41](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L41)
 
 ___
 
@@ -224,15 +297,18 @@ List of endpoints used in this application
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `AUTH` | { `BASE`: `string` ; `PATH`: { `MFA`: { `DEVICE_ENTER`: `string` ; `DEVICE_RESEND`: `string` ; `PHONE_ENTER`: `string` ; `PHONE_RESEND`: `string`  } ; `SIGNIN`: `string` ; `TRUST`: `string`  }  } | Authentication endpoints needed to acquire the session secret and two trust token |
+| `AUTH` | { `BASE`: `string` ; `PATH`: { `MFA`: { `DEVICE_ENTER`: `string` ; `DEVICE_RESEND`: `string` ; `PHONE_ENTER`: `string` ; `PHONE_RESEND`: `string`  } ; `SIGNIN`: { `COMPLETE`: `string` ; `INIT`: `string` ; `LEGACY`: `string`  } ; `TRUST`: `string`  }  } | Authentication endpoints needed to acquire the session secret and two trust token |
 | `AUTH.BASE` | `string` | - |
-| `AUTH.PATH` | { `MFA`: { `DEVICE_ENTER`: `string` ; `DEVICE_RESEND`: `string` ; `PHONE_ENTER`: `string` ; `PHONE_RESEND`: `string`  } ; `SIGNIN`: `string` ; `TRUST`: `string`  } | - |
+| `AUTH.PATH` | { `MFA`: { `DEVICE_ENTER`: `string` ; `DEVICE_RESEND`: `string` ; `PHONE_ENTER`: `string` ; `PHONE_RESEND`: `string`  } ; `SIGNIN`: { `COMPLETE`: `string` ; `INIT`: `string` ; `LEGACY`: `string`  } ; `TRUST`: `string`  } | - |
 | `AUTH.PATH.MFA` | { `DEVICE_ENTER`: `string` ; `DEVICE_RESEND`: `string` ; `PHONE_ENTER`: `string` ; `PHONE_RESEND`: `string`  } | - |
 | `AUTH.PATH.MFA.DEVICE_ENTER` | `string` | - |
 | `AUTH.PATH.MFA.DEVICE_RESEND` | `string` | - |
 | `AUTH.PATH.MFA.PHONE_ENTER` | `string` | - |
 | `AUTH.PATH.MFA.PHONE_RESEND` | `string` | - |
-| `AUTH.PATH.SIGNIN` | `string` | - |
+| `AUTH.PATH.SIGNIN` | { `COMPLETE`: `string` ; `INIT`: `string` ; `LEGACY`: `string`  } | - |
+| `AUTH.PATH.SIGNIN.COMPLETE` | `string` | - |
+| `AUTH.PATH.SIGNIN.INIT` | `string` | - |
+| `AUTH.PATH.SIGNIN.LEGACY` | `string` | - |
 | `AUTH.PATH.TRUST` | `string` | - |
 | `PHOTOS` | { `BASE_PATH`: `string` ; `PATH`: { `MODIFY`: `string` ; `QUERY`: `string` ; `ZONES`: `string`  }  } | Photos endpoints needed to access the photos library |
 | `PHOTOS.BASE_PATH` | `string` | Base URL for photos requests is dynamic - the path is static |
@@ -240,14 +316,15 @@ List of endpoints used in this application
 | `PHOTOS.PATH.MODIFY` | `string` | - |
 | `PHOTOS.PATH.QUERY` | `string` | - |
 | `PHOTOS.PATH.ZONES` | `string` | - |
-| `SETUP` | { `BASE`: `string` ; `PATH`: { `ACCOUNT`: `string`  }  } | Setup endpoints needed to acquire cookies and Photos URL |
-| `SETUP.BASE` | `string` | - |
-| `SETUP.PATH` | { `ACCOUNT`: `string`  } | - |
-| `SETUP.PATH.ACCOUNT` | `string` | - |
+| `SETUP` | { `PATH`: { `ACCOUNT_LOGIN`: `string` ; `REQUEST_PCS`: `string`  } ; `BASE`: () => `string`  } | Setup endpoints needed to acquire cookies and Photos URL |
+| `SETUP.PATH` | { `ACCOUNT_LOGIN`: `string` ; `REQUEST_PCS`: `string`  } | - |
+| `SETUP.PATH.ACCOUNT_LOGIN` | `string` | - |
+| `SETUP.PATH.REQUEST_PCS` | `string` | - |
+| `SETUP.BASE` | [object Object] | - |
 
 #### Defined in
 
-[lib/resources/network-types.ts:48](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L48)
+[lib/resources/network-types.ts:51](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L51)
 
 ___
 
@@ -267,7 +344,7 @@ Keys for dynamic header values
 
 #### Defined in
 
-[lib/resources/network-types.ts:31](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L31)
+[lib/resources/network-types.ts:32](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L32)
 
 ___
 
@@ -279,4 +356,4 @@ User Agent this CLI is using. Emulating a Firefox Browser
 
 #### Defined in
 
-[lib/resources/network-types.ts:15](https://github.com/steilerDev/icloud-photos-sync/blob/43a728c/app/src/lib/resources/network-types.ts#L15)
+[lib/resources/network-types.ts:16](https://github.com/steilerDev/icloud-photos-sync/blob/f26620d/app/src/lib/resources/network-types.ts#L16)
